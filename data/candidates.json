@@ -1,5 +1,5 @@
 {
-  "discovered_at": "2026-11-22T14:44:39Z",
+  "discovered_at": "2026-11-29T15:43:39Z",
   "pages_queried": 20,
   "min_installs": 1000,
   "method": "Popular endpoint; 250 per page; >=1000 published installs; >=730 days without updates. Sample only; closed plugins may not appear.",
@@ -295,6 +295,25 @@
       "closure_reason": null
     },
     {
+      "slug": "temporary-login",
+      "tags": [
+        "login",
+        "passwordless login",
+        "temporary access",
+        "temporary login"
+      ],
+      "name": "Temporary Login",
+      "version": "1.3.0",
+      "active_installs": 30000,
+      "last_updated": "2024-11-26T16:13:00Z",
+      "tested": "6.7.12",
+      "requires": "6.2",
+      "requires_php": "7.4",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
       "slug": "upload-max-file-size",
       "tags": [
         "increase file size limit",
@@ -427,25 +446,6 @@
       "tested": "6.6.12",
       "requires": "5.3",
       "requires_php": "5.6.20",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
-      "slug": "um-recaptcha",
-      "tags": [
-        "community",
-        "member",
-        "membership",
-        "user profile"
-      ],
-      "name": "Ultimate Member – reCAPTCHA",
-      "version": "2.3.8",
-      "active_installs": 20000,
-      "last_updated": "2024-11-20T00:18:00Z",
-      "tested": "6.7.12",
-      "requires": "5.5",
-      "requires_php": "5.6",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null
@@ -891,6 +891,26 @@
       "closure_reason": null
     },
     {
+      "slug": "block-builder",
+      "tags": [
+        "block",
+        "Block Builder",
+        "design",
+        "elementor",
+        "gutenberg"
+      ],
+      "name": "Elementor Blocks for Gutenberg",
+      "version": "1.1.5",
+      "active_installs": 9000,
+      "last_updated": "2024-11-26T16:23:00Z",
+      "tested": "6.7.12",
+      "requires": "5.6",
+      "requires_php": "7.0",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
       "slug": "qty-increment-buttons-for-woocommerce",
       "tags": [
         "buttons",
@@ -1030,26 +1050,6 @@
       "closure_reason": null
     },
     {
-      "slug": "international-telephone-input-for-contact-form-7",
-      "tags": [
-        "cf7 international phone input",
-        "contact form 7",
-        "country code",
-        "international phone input",
-        "telephone flags input"
-      ],
-      "name": "International Telephone Input for Contact Form 7",
-      "version": "1.5.7",
-      "active_installs": 8000,
-      "last_updated": "2022-02-21T04:53:00Z",
-      "tested": "5.9.21",
-      "requires": "4.0",
-      "requires_php": "7.0",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
       "slug": "max-upload-filesize",
       "tags": [
         "filesize",
@@ -1109,26 +1109,6 @@
       "closure_reason": null
     },
     {
-      "slug": "sold-out-badge-for-woocommerce",
-      "tags": [
-        "badge",
-        "out of stock",
-        "sold out",
-        "wcsob",
-        "woocommerce"
-      ],
-      "name": "Sold Out Badge for WooCommerce",
-      "version": "4.4.0",
-      "active_installs": 8000,
-      "last_updated": "2023-05-30T19:26:00Z",
-      "tested": "6.2.16",
-      "requires": "5.2",
-      "requires_php": "7.2",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
       "slug": "taxonomy-images",
       "tags": [
         "category",
@@ -1144,26 +1124,6 @@
       "tested": "6.4.15",
       "requires": "4.4",
       "requires_php": "5.3",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
-      "slug": "wp-custom-cursors",
-      "tags": [
-        "cursor",
-        "cursor plugin",
-        "custom cursor",
-        "mouse plugin",
-        "wordpress cursor"
-      ],
-      "name": "WP Custom Cursors | WordPress Cursor Plugin",
-      "version": "3.3",
-      "active_installs": 8000,
-      "last_updated": "2024-03-03T07:00:00Z",
-      "tested": "6.4.15",
-      "requires": "6.2",
-      "requires_php": "7.2",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null
@@ -1283,6 +1243,26 @@
       "closure_reason": null
     },
     {
+      "slug": "international-telephone-input-for-contact-form-7",
+      "tags": [
+        "cf7 international phone input",
+        "contact form 7",
+        "country code",
+        "international phone input",
+        "telephone flags input"
+      ],
+      "name": "International Telephone Input for Contact Form 7",
+      "version": "1.5.7",
+      "active_installs": 7000,
+      "last_updated": "2022-02-21T04:53:00Z",
+      "tested": "5.9.21",
+      "requires": "4.0",
+      "requires_php": "7.0",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
       "slug": "jquery-manager",
       "tags": [
         "jquery",
@@ -1362,6 +1342,26 @@
       "closure_reason": null
     },
     {
+      "slug": "sold-out-badge-for-woocommerce",
+      "tags": [
+        "badge",
+        "out of stock",
+        "sold out",
+        "wcsob",
+        "woocommerce"
+      ],
+      "name": "Sold Out Badge for WooCommerce",
+      "version": "4.4.0",
+      "active_installs": 7000,
+      "last_updated": "2023-05-30T19:26:00Z",
+      "tested": "6.2.16",
+      "requires": "5.2",
+      "requires_php": "7.2",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
       "slug": "template-kit-export",
       "tags": [
         "elementor",
@@ -1380,21 +1380,21 @@
       "closure_reason": null
     },
     {
-      "slug": "who-stole-the-text-justify-button",
+      "slug": "wp-custom-cursors",
       "tags": [
-        "4.7",
-        "justification",
-        "justifier",
-        "justify",
-        "tinyMCE"
+        "cursor",
+        "cursor plugin",
+        "custom cursor",
+        "mouse plugin",
+        "wordpress cursor"
       ],
-      "name": "Who Stole the Text Justify Button ?!",
-      "version": "1.0",
+      "name": "WP Custom Cursors | WordPress Cursor Plugin",
+      "version": "3.3",
       "active_installs": 7000,
-      "last_updated": "2019-10-23T07:46:00Z",
-      "tested": "5.3.28",
-      "requires": "4.7",
-      "requires_php": "5.6",
+      "last_updated": "2024-03-03T07:00:00Z",
+      "tested": "6.4.15",
+      "requires": "6.2",
+      "requires_php": "7.2",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null
@@ -1500,24 +1500,6 @@
       "closure_reason": null
     },
     {
-      "slug": "rest-api-meta-support",
-      "tags": [
-        "meta",
-        "rest",
-        "wp-api"
-      ],
-      "name": "REST API Meta Support",
-      "version": "1.0.0",
-      "active_installs": 6000,
-      "last_updated": "2020-05-29T18:33:00Z",
-      "tested": "5.4.26",
-      "requires": "1.0",
-      "requires_php": "7.0",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
       "slug": "simple-iframe",
       "tags": [
         "block",
@@ -1536,26 +1518,6 @@
       "closure_reason": null
     },
     {
-      "slug": "themezee-toolkit",
-      "tags": [
-        "infinite scroll",
-        "ThemeZee",
-        "toolkit",
-        "widget logic",
-        "widget visibility"
-      ],
-      "name": "ThemeZee Toolkit",
-      "version": "1.3",
-      "active_installs": 6000,
-      "last_updated": "2021-06-06T17:13:00Z",
-      "tested": "5.8.20",
-      "requires": "4.7",
-      "requires_php": "5.6",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
       "slug": "ultimate-410",
       "tags": [
         "410",
@@ -1568,6 +1530,26 @@
       "tested": "6.6.12",
       "requires": "5.1",
       "requires_php": "7.0",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
+      "slug": "who-stole-the-text-justify-button",
+      "tags": [
+        "4.7",
+        "justification",
+        "justifier",
+        "justify",
+        "tinyMCE"
+      ],
+      "name": "Who Stole the Text Justify Button ?!",
+      "version": "1.0",
+      "active_installs": 6000,
+      "last_updated": "2019-10-23T07:46:00Z",
+      "tested": "5.3.28",
+      "requires": "4.7",
+      "requires_php": "5.6",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null
@@ -1605,26 +1587,6 @@
       "tested": "5.9.21",
       "requires": "3.0.1",
       "requires_php": "5.8",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
-      "slug": "bst-dsgvo-cookie",
-      "tags": [
-        "cookie",
-        "cookie banner",
-        "cookie notice",
-        "cookie pop up",
-        "dsgvo"
-      ],
-      "name": "BST DSGVO Cookie",
-      "version": "1.2.9",
-      "active_installs": 5000,
-      "last_updated": "2021-09-19T17:13:00Z",
-      "tested": "5.8.20",
-      "requires": "5.0",
-      "requires_php": "7.2",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null
@@ -1845,20 +1807,18 @@
       "closure_reason": null
     },
     {
-      "slug": "sitemap-by-click5",
+      "slug": "rest-api-meta-support",
       "tags": [
-        "click5",
-        "google sitemap",
-        "html sitemap",
-        "sitemap",
-        "xml sitemap"
+        "meta",
+        "rest",
+        "wp-api"
       ],
-      "name": "Sitemap by click5",
-      "version": "1.0.42",
+      "name": "REST API Meta Support",
+      "version": "1.0.0",
       "active_installs": 5000,
-      "last_updated": "2023-09-28T16:41:00Z",
-      "tested": "6.3.15",
-      "requires": "5.3",
+      "last_updated": "2020-05-29T18:33:00Z",
+      "tested": "5.4.26",
+      "requires": "1.0",
       "requires_php": "7.0",
       "directory_status": "open",
       "closed_date": null,
@@ -1917,6 +1877,26 @@
       "tested": "5.9.21",
       "requires": "4.0",
       "requires_php": "7.0",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
+      "slug": "themezee-toolkit",
+      "tags": [
+        "infinite scroll",
+        "ThemeZee",
+        "toolkit",
+        "widget logic",
+        "widget visibility"
+      ],
+      "name": "ThemeZee Toolkit",
+      "version": "1.3",
+      "active_installs": 5000,
+      "last_updated": "2021-06-06T17:13:00Z",
+      "tested": "5.8.20",
+      "requires": "4.7",
+      "requires_php": "5.6",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null
@@ -2054,6 +2034,26 @@
       "tested": "6.5.15",
       "requires": "5.8",
       "requires_php": "7.4",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
+      "slug": "bst-dsgvo-cookie",
+      "tags": [
+        "cookie",
+        "cookie banner",
+        "cookie notice",
+        "cookie pop up",
+        "dsgvo"
+      ],
+      "name": "BST DSGVO Cookie",
+      "version": "1.2.9",
+      "active_installs": 4000,
+      "last_updated": "2021-09-19T17:13:00Z",
+      "tested": "5.8.20",
+      "requires": "5.0",
+      "requires_php": "7.2",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null
@@ -2226,6 +2226,46 @@
       "tested": "6.5.15",
       "requires": "5.0",
       "requires_php": "5.6",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
+      "slug": "jetgridbuilder",
+      "tags": [
+        "custom post grid",
+        "grid",
+        "justify layout",
+        "masonry layout",
+        "posts grid"
+      ],
+      "name": "JetGridBuilder — Grid Builder for Elementor and Gutenberg",
+      "version": "1.1.5",
+      "active_installs": 4000,
+      "last_updated": "2024-11-29T13:42:00Z",
+      "tested": "6.7.12",
+      "requires": "5.4",
+      "requires_php": "7.2",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
+      "slug": "leadster-marketing-conversacional",
+      "tags": [
+        "geração de leads",
+        "leads",
+        "leadster",
+        "marketing",
+        "marketing conversacional"
+      ],
+      "name": "Leadster",
+      "version": "1.3.2",
+      "active_installs": 4000,
+      "last_updated": "2024-11-26T14:07:00Z",
+      "tested": "6.7.12",
+      "requires": "5.0",
+      "requires_php": "7.0",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null
@@ -2542,24 +2582,6 @@
       "closure_reason": null
     },
     {
-      "slug": "instant-page",
-      "tags": [
-        "flying pages",
-        "instant",
-        "performance"
-      ],
-      "name": "instant.page",
-      "version": "5.7.0",
-      "active_installs": 3000,
-      "last_updated": "2023-08-10T16:17:00Z",
-      "tested": "6.3.15",
-      "requires": "4.7",
-      "requires_php": "5.2.4",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
       "slug": "lazy-load-optimizer",
       "tags": [
         "image lazy load",
@@ -2734,25 +2756,6 @@
       "closure_reason": null
     },
     {
-      "slug": "um-online",
-      "tags": [
-        "community",
-        "member",
-        "membership",
-        "user profile"
-      ],
-      "name": "Ultimate Member – Online Users",
-      "version": "2.2.2",
-      "active_installs": 3000,
-      "last_updated": "2024-11-15T16:47:00Z",
-      "tested": "6.7.12",
-      "requires": "5.5",
-      "requires_php": "5.6",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
       "slug": "wp-gatsby",
       "tags": [
         "gatsby",
@@ -2824,6 +2827,23 @@
       "last_updated": "2023-01-04T16:37:00Z",
       "tested": "6.1.17",
       "requires": "4.7",
+      "requires_php": "5.6",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
+      "slug": "admin-bar-user-switching",
+      "tags": [
+        "user switching",
+        "users"
+      ],
+      "name": "Admin Bar User Switching",
+      "version": "1.4",
+      "active_installs": 2000,
+      "last_updated": "2022-05-24T09:29:00Z",
+      "tested": "6.0.19",
+      "requires": "3.1",
       "requires_php": "5.6",
       "directory_status": "open",
       "closed_date": null,
@@ -3017,6 +3037,25 @@
       "closure_reason": null
     },
     {
+      "slug": "disable-recaptcha-cf7",
+      "tags": [
+        "cf7",
+        "contact from 7",
+        "disable recaptcha",
+        "recaptcha"
+      ],
+      "name": "Disable Recaptcha – CF7",
+      "version": "1.2",
+      "active_installs": 2000,
+      "last_updated": "2022-11-18T12:48:00Z",
+      "tested": "6.1.17",
+      "requires": "4.5",
+      "requires_php": "5.6",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
       "slug": "duplicate-term",
       "tags": [
         "clone taxonomy",
@@ -3051,26 +3090,6 @@
       "tested": "5.5.25",
       "requires": "4.7",
       "requires_php": "7.0",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
-      "slug": "easy-swipebox",
-      "tags": [
-        "fancybox",
-        "gallery",
-        "image",
-        "swipebox",
-        "video"
-      ],
-      "name": "Easy SwipeBox",
-      "version": "1.1.2",
-      "active_installs": 2000,
-      "last_updated": "2021-02-26T17:23:00Z",
-      "tested": "5.6.24",
-      "requires": "3.0.1",
-      "requires_php": "5.6",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null
@@ -3250,6 +3269,24 @@
       "tested": "5.4.26",
       "requires": "5.4",
       "requires_php": "7.0",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
+      "slug": "instant-page",
+      "tags": [
+        "flying pages",
+        "instant",
+        "performance"
+      ],
+      "name": "instant.page",
+      "version": "5.7.0",
+      "active_installs": 2000,
+      "last_updated": "2023-08-10T16:17:00Z",
+      "tested": "6.3.15",
+      "requires": "4.7",
+      "requires_php": "5.2.4",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null
@@ -3707,6 +3744,24 @@
       "closure_reason": null
     },
     {
+      "slug": "user-export-with-their-meta-data",
+      "tags": [
+        "export",
+        "meta",
+        "users"
+      ],
+      "name": "Export Users With Meta",
+      "version": "0.6.10",
+      "active_installs": 2000,
+      "last_updated": "2022-11-19T04:08:00Z",
+      "tested": "6.1.17",
+      "requires": "4.5",
+      "requires_php": "7.4",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
       "slug": "webflow-pages",
       "tags": [
         "visual builder"
@@ -3758,6 +3813,26 @@
       "tested": "6.6.12",
       "requires": "2.2",
       "requires_php": "5.0",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
+      "slug": "wp-mail-debugger",
+      "tags": [
+        "debug",
+        "email",
+        "email log",
+        "troubleshooting",
+        "wp-mail"
+      ],
+      "name": "WP Mail Debugger",
+      "version": "1.1",
+      "active_installs": 2000,
+      "last_updated": "2024-07-22T02:23:00Z",
+      "tested": "6.6.12",
+      "requires": "6.3.0",
+      "requires_php": "7.2.0",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null

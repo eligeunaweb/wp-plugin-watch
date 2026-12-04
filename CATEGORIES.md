@@ -19,7 +19,7 @@ Categorías automáticas orientativas / Heuristic categories, not reviewed.
 <a id="commerce"></a>
 ## Comercio electrónico
 
-Última consulta: **2026-12-03T07:54:50Z** · Errores: **0**
+Última consulta: **2026-12-04T15:07:44Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -44,7 +44,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="forms"></a>
 ## Formularios
 
-Última consulta: **2026-12-03T07:54:50Z** · Errores: **0**
+Última consulta: **2026-12-04T15:07:44Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -72,7 +72,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="seo"></a>
 ## SEO y analítica
 
-Última consulta: **2026-12-03T07:54:50Z** · Errores: **0**
+Última consulta: **2026-12-04T15:07:44Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -85,11 +85,11 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 | [CHL-Change HTML Lang](https://wordpress.org/plugins/chl-change-html-lang/) | 7000+ | 2024-05-17T17:46:00Z | 6.6.12 | Sin actualizar ≥730 días | OK |
 | [FAQ Schema For Pages And Posts](https://wordpress.org/plugins/faq-schema-for-pages-and-posts/) | 6000+ | 2022-02-21T20:46:00Z | 5.9.21 | Sin actualizar ≥730 días | OK |
 | [Sitemap by click5](https://wordpress.org/plugins/sitemap-by-click5/) | 5000+ | 2026-11-27T10:30:00Z | 7.1.5 | Actualizado hace <730 días | OK |
-| [Turn Rank Math FAQ Block to Accordion](https://wordpress.org/plugins/turn-rank-math-faq-block-to-accordion/) | 5000+ | 2024-05-21T21:17:00Z | 6.5.15 | Sin actualizar ≥730 días | OK |
 | [UserHeat Plugin](https://wordpress.org/plugins/userheat/) | 5000+ | 2024-04-01T07:58:00Z | 5.6.24 | Sin actualizar ≥730 días | OK |
 | [Wppao Sitemap](https://wordpress.org/plugins/wppao-sitemap/) | 5000+ | 2020-05-26T09:55:00Z | 5.4.26 | Sin actualizar ≥730 días | OK |
 | [DCO Insert Analytics Code](https://wordpress.org/plugins/dco-insert-analytics-code/) | 4000+ | 2021-07-28T12:29:00Z | 5.8.20 | Sin actualizar ≥730 días | OK |
 | [Google Analytics Opt-Out](https://wordpress.org/plugins/google-analytics-opt-out/) | 4000+ | 2023-06-30T12:37:00Z | 6.2.16 | Sin actualizar ≥730 días | OK |
+| [Turn Rank Math FAQ Block to Accordion](https://wordpress.org/plugins/turn-rank-math-faq-block-to-accordion/) | 4000+ | 2024-05-21T21:17:00Z | 6.5.15 | Sin actualizar ≥730 días | OK |
 | [Turn Yoast SEO FAQ Block to Accordion](https://wordpress.org/plugins/faq-schema-block-to-accordion/) | 2000+ | 2024-05-21T21:10:00Z | 6.5.15 | Sin actualizar ≥730 días | OK |
 
 ¹ Cifras publicadas por WordPress.org, no conteos exactos. Hist.: último valor conocido, no actual.
@@ -101,7 +101,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="security"></a>
 ## Seguridad y acceso
 
-Última consulta: **2026-12-03T07:54:50Z** · Errores: **0**
+Última consulta: **2026-12-04T15:07:44Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -133,20 +133,20 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="backup"></a>
 ## Copias y migración
 
-Última consulta: **2026-12-03T07:54:50Z** · Errores: **0**
+Última consulta: **2026-12-04T15:07:44Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
 | [Add From Server](https://wordpress.org/plugins/add-from-server/) | 50000+ | 2020-12-11T07:32:00Z | 5.5.25 | Sin actualizar ≥730 días | OK |
 | [Export Media Library](https://wordpress.org/plugins/export-media-library/) | 30000+ | 2023-04-05T15:30:00Z | 6.2.16 | Sin actualizar ≥730 días | OK |
-| [Cyclone Demo Importer](https://wordpress.org/plugins/cyclone-demo-importer/) | 10000+ | 2024-06-18T09:59:00Z | 6.5.15 | Sin actualizar ≥730 días | OK |
+| [Cyclone Demo Importer](https://wordpress.org/plugins/cyclone-demo-importer/) | 9000+ | 2024-06-18T09:59:00Z | 6.5.15 | Sin actualizar ≥730 días | OK |
 | [Template Kit – Export](https://wordpress.org/plugins/template-kit-export/) | 7000+ | 2024-08-01T01:44:00Z | 6.5.15 | Sin actualizar ≥730 días | OK |
 | [Duplicate Pages, Posts and CPT](https://wordpress.org/plugins/duplicate-pages-posts/) | 5000+ | 2024-06-13T15:43:00Z | 6.5.15 | Sin actualizar ≥730 días | OK |
 | [Sparkle Demo Importer](https://wordpress.org/plugins/sparkle-demo-importer/) | 5000+ | 2024-06-20T05:11:00Z | 6.2.16 | Sin actualizar ≥730 días | OK |
 | [Duplicate Taxonomy Term](https://wordpress.org/plugins/duplicate-term/) | 2000+ | 2023-04-09T12:22:00Z | 6.2.16 | Sin actualizar ≥730 días | OK |
 | [EnvoThemes Demo Import](https://wordpress.org/plugins/envothemes-demo-import/) | 2000+ | 2022-12-09T12:24:00Z | 6.1.17 | Sin actualizar ≥730 días | OK |
 | [Export Plugin Details](https://wordpress.org/plugins/export-plugin-details/) | 2000+ | 2024-07-31T07:27:00Z | 6.6.12 | Sin actualizar ≥730 días | OK |
-| [Export Users With Meta](https://wordpress.org/plugins/user-export-with-their-meta-data/) | 2000+ | 2022-11-19T04:08:00Z | 6.1.17 | Sin actualizar ≥730 días | OK |
+| [Export Users With Meta](https://wordpress.org/plugins/user-export-with-their-meta-data/) | 1000+ | 2022-11-19T04:08:00Z | 6.1.17 | Sin actualizar ≥730 días | OK |
 
 ¹ Cifras publicadas por WordPress.org, no conteos exactos. Hist.: último valor conocido, no actual.
 ² Declaración del autor; no hemos probado esa compatibilidad.
@@ -157,13 +157,13 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="performance"></a>
 ## Rendimiento
 
-Última consulta: **2026-12-03T07:54:50Z** · Errores: **0**
+Última consulta: **2026-12-04T15:07:44Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
 | [Heartbeat Control](https://wordpress.org/plugins/heartbeat-control/) | 70000+ | 2023-08-31T13:23:00Z | 6.3.15 | Sin actualizar ≥730 días | OK |
 | [Link Juice Optimizer](https://wordpress.org/plugins/link-juice-optimizer/) | 5000+ | 2024-01-16T18:16:00Z | 6.4.15 | Sin actualizar ≥730 días | OK |
-| [PageSpeed Ninja – Cache, Minify, Defer CSS JavaScript, Critical CSS, Optimize Images, Convert WebP](https://wordpress.org/plugins/psn-pagespeed-ninja/) | 5000+ | 2024-09-26T12:19:00Z | 6.6.12 | Sin actualizar ≥730 días | OK |
+| [PageSpeed Ninja – Cache, Minify, Defer CSS JavaScript, Critical CSS, Optimize Images, Convert WebP](https://wordpress.org/plugins/psn-pagespeed-ninja/) | 4000+ | 2024-09-26T12:19:00Z | 6.6.12 | Sin actualizar ≥730 días | OK |
 | [Image Optimizer by 10web – Image Optimizer and Compression plugin](https://wordpress.org/plugins/image-optimizer-wd/) | 3000+ | 2024-11-13T12:02:00Z | 6.7.12 | Sin actualizar ≥730 días | OK |
 | [Lazy Load Optimizer](https://wordpress.org/plugins/lazy-load-optimizer/) | 3000+ | 2021-01-16T23:25:00Z | 5.6.24 | Sin actualizar ≥730 días | OK |
 | [Static 404](https://wordpress.org/plugins/static-404/) | 3000+ | 2026-11-19T22:11:00Z | 7.1.5 | Actualizado hace <730 días | OK |
@@ -178,7 +178,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="media"></a>
 ## Multimedia
 
-Última consulta: **2026-12-03T07:54:50Z** · Errores: **0**
+Última consulta: **2026-12-04T15:07:44Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -196,8 +196,8 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 | [Custom links in Elementor Image Carousel](https://wordpress.org/plugins/custom-links-in-elementor-image-carousel/) | 5000+ | 2022-11-09T21:57:00Z | 6.1.17 | Sin actualizar ≥730 días | OK |
 | [DCO Comment Attachment](https://wordpress.org/plugins/dco-comment-attachment/) | 5000+ | 2022-10-02T22:41:00Z | 6.0.19 | Sin actualizar ≥730 días | OK |
 | [Multiple Featured Images](https://wordpress.org/plugins/multiple-featured-images/) | 5000+ | 2020-08-20T08:32:00Z | 5.5.25 | Sin actualizar ≥730 días | OK |
-| [PageSpeed Ninja – Cache, Minify, Defer CSS JavaScript, Critical CSS, Optimize Images, Convert WebP](https://wordpress.org/plugins/psn-pagespeed-ninja/) | 5000+ | 2024-09-26T12:19:00Z | 6.6.12 | Sin actualizar ≥730 días | OK |
 | [Hide featured image on all single page/post](https://wordpress.org/plugins/hide-featured-image-on-all-single-pagepost/) | 4000+ | 2022-02-04T21:15:00Z | 5.9.21 | Sin actualizar ≥730 días | OK |
+| [PageSpeed Ninja – Cache, Minify, Defer CSS JavaScript, Critical CSS, Optimize Images, Convert WebP](https://wordpress.org/plugins/psn-pagespeed-ninja/) | 4000+ | 2024-09-26T12:19:00Z | 6.6.12 | Sin actualizar ≥730 días | OK |
 | [Block Slider – Responsive Image Slider, Video Slider &amp; Post Slider](https://wordpress.org/plugins/block-slider/) | 3000+ | 2024-02-21T09:46:00Z | 6.4.15 | Sin actualizar ≥730 días | OK |
 | [Customize Login Image](https://wordpress.org/plugins/customize-login-image/) | 3000+ | 2023-09-23T06:15:00Z | 6.3.15 | Sin actualizar ≥730 días | OK |
 | [Featured Galleries](https://wordpress.org/plugins/featured-galleries/) | 3000+ | 2018-08-02T22:31:00Z | 4.9.36 | Sin actualizar ≥730 días | OK |
@@ -223,7 +223,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="design"></a>
 ## Diseño y edición
 
-Última consulta: **2026-12-03T07:54:50Z** · Errores: **0**
+Última consulta: **2026-12-04T15:07:44Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -257,15 +257,15 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 | [Call Now and Chat Buttons](https://wordpress.org/plugins/call-now-and-chat-buttons/) | 5000+ | 2024-11-20T18:20:00Z | 6.7.12 | Sin actualizar ≥730 días | OK |
 | [Custom links in Elementor Image Carousel](https://wordpress.org/plugins/custom-links-in-elementor-image-carousel/) | 5000+ | 2022-11-09T21:57:00Z | 6.1.17 | Sin actualizar ≥730 días | OK |
 | [Embed Google Fonts](https://wordpress.org/plugins/embed-google-fonts/) | 5000+ | 2024-05-02T08:28:00Z | 6.5.15 | Sin actualizar ≥730 días | OK |
-| [PageSpeed Ninja – Cache, Minify, Defer CSS JavaScript, Critical CSS, Optimize Images, Convert WebP](https://wordpress.org/plugins/psn-pagespeed-ninja/) | 5000+ | 2024-09-26T12:19:00Z | 6.6.12 | Sin actualizar ≥730 días | OK |
 | [Remove noreferrer](https://wordpress.org/plugins/remove-noreferrer/) | 5000+ | 2021-01-04T11:56:00Z | 5.6.24 | Sin actualizar ≥730 días | OK |
 | [ThemeZee Toolkit](https://wordpress.org/plugins/themezee-toolkit/) | 5000+ | 2021-06-06T17:13:00Z | 5.8.20 | Sin actualizar ≥730 días | OK |
-| [Turn Rank Math FAQ Block to Accordion](https://wordpress.org/plugins/turn-rank-math-faq-block-to-accordion/) | 5000+ | 2024-05-21T21:17:00Z | 6.5.15 | Sin actualizar ≥730 días | OK |
 | [Embed Code – Headers &amp; Footers by DesignBombs](https://wordpress.org/plugins/embed-code/) | 4000+ | 2021-08-04T08:03:00Z | 5.8.20 | Sin actualizar ≥730 días | OK |
 | [Find My Blocks – Locate blocks on your site](https://wordpress.org/plugins/find-my-blocks/) | 4000+ | 2024-11-13T09:37:00Z | 6.7.12 | Sin actualizar ≥730 días | OK |
 | [Icon Widget](https://wordpress.org/plugins/icon-widget/) | 4000+ | 2024-04-10T12:35:00Z | 6.5.15 | Sin actualizar ≥730 días | OK |
 | [JetGridBuilder — Grid Builder for Elementor and Gutenberg](https://wordpress.org/plugins/jetgridbuilder/) | 4000+ | 2024-11-29T13:42:00Z | 6.7.12 | Sin actualizar ≥730 días | OK |
+| [PageSpeed Ninja – Cache, Minify, Defer CSS JavaScript, Critical CSS, Optimize Images, Convert WebP](https://wordpress.org/plugins/psn-pagespeed-ninja/) | 4000+ | 2024-09-26T12:19:00Z | 6.6.12 | Sin actualizar ≥730 días | OK |
 | [Reusable Content Blocks](https://wordpress.org/plugins/reusable-content-blocks/) | 4000+ | 2023-01-30T16:53:00Z | 6.1.17 | Sin actualizar ≥730 días | OK |
+| [Turn Rank Math FAQ Block to Accordion](https://wordpress.org/plugins/turn-rank-math-faq-block-to-accordion/) | 4000+ | 2024-05-21T21:17:00Z | 6.5.15 | Sin actualizar ≥730 días | OK |
 | [Animentor – Lottie &amp; Bodymovin for Elementor](https://wordpress.org/plugins/animentor-lottie-bodymovin-elementor/) | 3000+ | 2021-01-29T18:53:00Z | 5.6.24 | Sin actualizar ≥730 días | OK |
 | [Auto Copyright Year Updater](https://wordpress.org/plugins/auto-copyright-year-updater/) | 3000+ | 2024-07-10T20:06:00Z | 6.5.15 | Sin actualizar ≥730 días | OK |
 | [Gutenberg Block for WooCommerce Product Table](https://wordpress.org/plugins/block-for-woo-product-table/) | 3000+ | 2024-11-13T09:40:00Z | 6.7.12 | Sin actualizar ≥730 días | OK |
@@ -300,7 +300,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="communication"></a>
 ## Comunicación
 
-Última consulta: **2026-12-03T07:54:50Z** · Errores: **0**
+Última consulta: **2026-12-04T15:07:44Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -333,7 +333,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="administration"></a>
 ## Administración
 
-Última consulta: **2026-12-03T07:54:50Z** · Errores: **0**
+Última consulta: **2026-12-04T15:07:44Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -362,7 +362,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="other"></a>
 ## Sin clasificar
 
-Última consulta: **2026-12-03T07:54:50Z** · Errores: **0**
+Última consulta: **2026-12-04T15:07:44Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|

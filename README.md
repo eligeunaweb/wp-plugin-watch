@@ -13,7 +13,7 @@ Expanded catalogue: discovery among the first 5,000 popular results, with at lea
 
 <!-- WATCH:START -->
 
-Last run: **2026-12-03T07:54:50Z** · Errors: **0**
+Last run: **2026-12-04T15:07:44Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -48,7 +48,6 @@ Last run: **2026-12-03T07:54:50Z** · Errors: **0**
 | [Breadcrumb Trail](https://wordpress.org/plugins/breadcrumb-trail/) | 10000+ | 2017-11-28T10:50:00Z | 4.8.35 | No updates ≥730 days | OK |
 | [Bulk Post Update Date](https://wordpress.org/plugins/bulk-post-update-date/) | 10000+ | 2024-08-02T19:16:00Z | 6.3.15 | No updates ≥730 days | OK |
 | [Custom Icons for Elementor](https://wordpress.org/plugins/custom-icons-for-elementor/) | 10000+ | 2024-10-28T00:25:00Z | 6.6.12 | No updates ≥730 days | OK |
-| [Cyclone Demo Importer](https://wordpress.org/plugins/cyclone-demo-importer/) | 10000+ | 2024-06-18T09:59:00Z | 6.5.15 | No updates ≥730 days | OK |
 | [Disable Theme and Plugin Auto-Update Emails](https://wordpress.org/plugins/disable-theme-and-plugin-auto-update-emails/) | 10000+ | 2023-10-24T21:49:00Z | 6.4.15 | No updates ≥730 days | OK |
 | [G Meta Keywords](https://wordpress.org/plugins/g-meta-keywords/) | 10000+ | 2019-06-19T09:36:00Z | 5.1.29 | No updates ≥730 days | OK |
 | [Event Tracking for Gravity Forms](https://wordpress.org/plugins/gravity-forms-google-analytics-event-tracking/) | 10000+ | 2024-11-03T23:15:00Z | 6.7.12 | No updates ≥730 days | OK |
@@ -66,6 +65,7 @@ Last run: **2026-12-03T07:54:50Z** · Errors: **0**
 | [WP Test Email](https://wordpress.org/plugins/wp-test-email/) | 10000+ | 2024-07-31T06:18:00Z | 6.6.12 | No updates ≥730 days | OK |
 | [ACF Theme Code for Advanced Custom Fields](https://wordpress.org/plugins/acf-theme-code/) | 9000+ | 2023-11-28T01:28:00Z | 6.4.15 | No updates ≥730 days | OK |
 | [Elementor Blocks for Gutenberg](https://wordpress.org/plugins/block-builder/) | 9000+ | 2024-11-26T16:23:00Z | 6.7.12 | No updates ≥730 days | OK |
+| [Cyclone Demo Importer](https://wordpress.org/plugins/cyclone-demo-importer/) | 9000+ | 2024-06-18T09:59:00Z | 6.5.15 | No updates ≥730 days | OK |
 | [Qty Increment Buttons for WooCommerce](https://wordpress.org/plugins/qty-increment-buttons-for-woocommerce/) | 9000+ | 2020-08-21T12:24:00Z | 5.5.25 | No updates ≥730 days | OK |
 | [Toggle wpautop](https://wordpress.org/plugins/toggle-wpautop/) | 9000+ | 2021-04-07T13:35:00Z | 5.7.22 | No updates ≥730 days | OK |
 | [WP Change Default From Email](https://wordpress.org/plugins/wp-change-default-from-email/) | 9000+ | 2024-06-23T09:13:00Z | 6.5.15 | No updates ≥730 days | OK |
@@ -111,7 +111,6 @@ Last run: **2026-12-03T07:54:50Z** · Errors: **0**
 | [Link Juice Optimizer](https://wordpress.org/plugins/link-juice-optimizer/) | 5000+ | 2024-01-16T18:16:00Z | 6.4.15 | No updates ≥730 days | OK |
 | [Multiple Featured Images](https://wordpress.org/plugins/multiple-featured-images/) | 5000+ | 2020-08-20T08:32:00Z | 5.5.25 | No updates ≥730 days | OK |
 | [Native Lazyload](https://wordpress.org/plugins/native-lazyload/) | 5000+ | 2019-12-06T16:56:00Z | 5.3.28 | No updates ≥730 days | OK |
-| [PageSpeed Ninja – Cache, Minify, Defer CSS JavaScript, Critical CSS, Optimize Images, Convert WebP](https://wordpress.org/plugins/psn-pagespeed-ninja/) | 5000+ | 2024-09-26T12:19:00Z | 6.6.12 | No updates ≥730 days | OK |
 | [Remove noreferrer](https://wordpress.org/plugins/remove-noreferrer/) | 5000+ | 2021-01-04T11:56:00Z | 5.6.24 | No updates ≥730 days | OK |
 | [REST API Meta Support](https://wordpress.org/plugins/rest-api-meta-support/) | 5000+ | 2020-05-29T18:33:00Z | 5.4.26 | No updates ≥730 days | OK |
 | [Sitemap by click5](https://wordpress.org/plugins/sitemap-by-click5/) | 5000+ | 2026-11-27T10:30:00Z | 7.1.5 | Updated within 730 days | OK |
@@ -120,7 +119,6 @@ Last run: **2026-12-03T07:54:50Z** · Errors: **0**
 | [States, Cities, and Places for WooCommerce](https://wordpress.org/plugins/states-cities-and-places-for-woocommerce/) | 5000+ | 2022-02-21T04:46:00Z | 5.9.21 | No updates ≥730 days | OK |
 | [ThemeZee Toolkit](https://wordpress.org/plugins/themezee-toolkit/) | 5000+ | 2021-06-06T17:13:00Z | 5.8.20 | No updates ≥730 days | OK |
 | [Envato Toolkit](https://wordpress.org/plugins/toolkit-for-envato/) | 5000+ | 2021-04-26T18:00:00Z | 5.7.22 | No updates ≥730 days | OK |
-| [Turn Rank Math FAQ Block to Accordion](https://wordpress.org/plugins/turn-rank-math-faq-block-to-accordion/) | 5000+ | 2024-05-21T21:17:00Z | 6.5.15 | No updates ≥730 days | OK |
 | [UserHeat Plugin](https://wordpress.org/plugins/userheat/) | 5000+ | 2024-04-01T07:58:00Z | 5.6.24 | No updates ≥730 days | OK |
 | [WP Comment Policy Checkbox](https://wordpress.org/plugins/wp-comment-policy-checkbox/) | 5000+ | 2024-07-06T10:11:00Z | 6.5.15 | No updates ≥730 days | OK |
 | [Wppao Sitemap](https://wordpress.org/plugins/wppao-sitemap/) | 5000+ | 2020-05-26T09:55:00Z | 5.4.26 | No updates ≥730 days | OK |
@@ -140,8 +138,10 @@ Last run: **2026-12-03T07:54:50Z** · Errors: **0**
 | [Leadster](https://wordpress.org/plugins/leadster-marketing-conversacional/) | 4000+ | 2024-11-26T14:07:00Z | 6.7.12 | No updates ≥730 days | OK |
 | [No CAPTCHA reCAPTCHA](https://wordpress.org/plugins/no-captcha-recaptcha/) | 4000+ | 2020-04-15T16:05:00Z | 5.4.26 | No updates ≥730 days | OK |
 | [Pix por Piggly (para Woocommerce)](https://wordpress.org/plugins/pix-por-piggly/) | 4000+ | 2024-06-23T15:06:00Z | 6.5.15 | No updates ≥730 days | OK |
+| [PageSpeed Ninja – Cache, Minify, Defer CSS JavaScript, Critical CSS, Optimize Images, Convert WebP](https://wordpress.org/plugins/psn-pagespeed-ninja/) | 4000+ | 2024-09-26T12:19:00Z | 6.6.12 | No updates ≥730 days | OK |
 | [Reusable Content Blocks](https://wordpress.org/plugins/reusable-content-blocks/) | 4000+ | 2023-01-30T16:53:00Z | 6.1.17 | No updates ≥730 days | OK |
 | [Rocket Maintenance Mode &amp; Coming Soon Page](https://wordpress.org/plugins/rocket-maintenance-mode/) | 4000+ | 2024-03-18T11:48:00Z | 6.4.15 | No updates ≥730 days | OK |
+| [Turn Rank Math FAQ Block to Accordion](https://wordpress.org/plugins/turn-rank-math-faq-block-to-accordion/) | 4000+ | 2024-05-21T21:17:00Z | 6.5.15 | No updates ≥730 days | OK |
 | [Animentor – Lottie &amp; Bodymovin for Elementor](https://wordpress.org/plugins/animentor-lottie-bodymovin-elementor/) | 3000+ | 2021-01-29T18:53:00Z | 5.6.24 | No updates ≥730 days | OK |
 | [Auto Copyright Year Updater](https://wordpress.org/plugins/auto-copyright-year-updater/) | 3000+ | 2024-07-10T20:06:00Z | 6.5.15 | No updates ≥730 days | OK |
 | [Gutenberg Block for WooCommerce Product Table](https://wordpress.org/plugins/block-for-woo-product-table/) | 3000+ | 2024-11-13T09:40:00Z | 6.7.12 | No updates ≥730 days | OK |
@@ -217,11 +217,11 @@ Last run: **2026-12-03T07:54:50Z** · Errors: **0**
 | [Supreme Maps](https://wordpress.org/plugins/supreme-maps/) | 2000+ | 2024-11-13T01:21:00Z | 6.7.12 | No updates ≥730 days | OK |
 | [Themeflection Numbers – Number Counter and Animated Numbers](https://wordpress.org/plugins/tf-numbers-number-counter-animaton/) | 2000+ | 2024-11-21T07:00:00Z | 6.7.12 | No updates ≥730 days | OK |
 | [The Social Links](https://wordpress.org/plugins/the-social-links/) | 2000+ | 2021-11-09T21:20:00Z | 5.8.20 | No updates ≥730 days | OK |
-| [Export Users With Meta](https://wordpress.org/plugins/user-export-with-their-meta-data/) | 2000+ | 2022-11-19T04:08:00Z | 6.1.17 | No updates ≥730 days | OK |
 | [Webflow Pages](https://wordpress.org/plugins/webflow-pages/) | 2000+ | 2024-11-13T09:22:00Z | 6.6.12 | No updates ≥730 days | OK |
 | [Widgets for WooCommerce Products on Elementor](https://wordpress.org/plugins/woo-products-widgets-for-elementor/) | 2000+ | 2024-10-14T12:14:00Z | 6.6.12 | No updates ≥730 days | OK |
 | [WP and Divi Icons](https://wordpress.org/plugins/wp-and-divi-icons/) | 2000+ | 2024-08-15T22:59:00Z | 6.6.12 | No updates ≥730 days | OK |
 | [WP Mail Debugger](https://wordpress.org/plugins/wp-mail-debugger/) | 2000+ | 2024-07-22T02:23:00Z | 6.6.12 | No updates ≥730 days | OK |
+| [Export Users With Meta](https://wordpress.org/plugins/user-export-with-their-meta-data/) | 1000+ | 2022-11-19T04:08:00Z | 6.1.17 | No updates ≥730 days | OK |
 
 ¹ WordPress.org published figures, not exact counts. Hist.: last known value, not current.
 ² Author declaration; compatibility has not been tested here.

@@ -19,7 +19,7 @@ Categorías automáticas orientativas / Heuristic categories, not reviewed.
 <a id="commerce"></a>
 ## Comercio electrónico
 
-Última consulta: **2026-12-04T15:07:44Z** · Errores: **0**
+Última consulta: **2026-12-05T15:48:59Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -44,7 +44,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="forms"></a>
 ## Formularios
 
-Última consulta: **2026-12-04T15:07:44Z** · Errores: **0**
+Última consulta: **2026-12-05T15:48:59Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -72,7 +72,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="seo"></a>
 ## SEO y analítica
 
-Última consulta: **2026-12-04T15:07:44Z** · Errores: **0**
+Última consulta: **2026-12-05T15:48:59Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -101,7 +101,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="security"></a>
 ## Seguridad y acceso
 
-Última consulta: **2026-12-04T15:07:44Z** · Errores: **0**
+Última consulta: **2026-12-05T15:48:59Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -133,7 +133,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="backup"></a>
 ## Copias y migración
 
-Última consulta: **2026-12-04T15:07:44Z** · Errores: **0**
+Última consulta: **2026-12-05T15:48:59Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -157,7 +157,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="performance"></a>
 ## Rendimiento
 
-Última consulta: **2026-12-04T15:07:44Z** · Errores: **0**
+Última consulta: **2026-12-05T15:48:59Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -178,7 +178,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="media"></a>
 ## Multimedia
 
-Última consulta: **2026-12-04T15:07:44Z** · Errores: **0**
+Última consulta: **2026-12-05T15:48:59Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -223,7 +223,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="design"></a>
 ## Diseño y edición
 
-Última consulta: **2026-12-04T15:07:44Z** · Errores: **0**
+Última consulta: **2026-12-05T15:48:59Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -300,7 +300,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="communication"></a>
 ## Comunicación
 
-Última consulta: **2026-12-04T15:07:44Z** · Errores: **0**
+Última consulta: **2026-12-05T15:48:59Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -333,7 +333,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="administration"></a>
 ## Administración
 
-Última consulta: **2026-12-04T15:07:44Z** · Errores: **0**
+Última consulta: **2026-12-05T15:48:59Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -349,9 +349,9 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 | [Rocket Maintenance Mode &amp; Coming Soon Page](https://wordpress.org/plugins/rocket-maintenance-mode/) | 4000+ | 2024-03-18T11:48:00Z | 6.4.15 | Sin actualizar ≥730 días | OK |
 | [Customize Login Image](https://wordpress.org/plugins/customize-login-image/) | 3000+ | 2023-09-23T06:15:00Z | 6.3.15 | Sin actualizar ≥730 días | OK |
 | [Featured Galleries](https://wordpress.org/plugins/featured-galleries/) | 3000+ | 2018-08-02T22:31:00Z | 4.9.36 | Sin actualizar ≥730 días | OK |
-| [Admin Bar User Switching](https://wordpress.org/plugins/admin-bar-user-switching/) | 2000+ | 2022-05-24T09:29:00Z | 6.0.19 | Sin actualizar ≥730 días | OK |
 | [Ozh&#x27; Admin Drop Down Menu](https://wordpress.org/plugins/ozh-admin-drop-down-menu/) | 2000+ | 2020-06-09T10:14:00Z | 5.4.26 | Sin actualizar ≥730 días | OK |
 | [WP Mail Debugger](https://wordpress.org/plugins/wp-mail-debugger/) | 2000+ | 2024-07-22T02:23:00Z | 6.6.12 | Sin actualizar ≥730 días | OK |
+| [Admin Bar User Switching](https://wordpress.org/plugins/admin-bar-user-switching/) | 1000+ | 2022-05-24T09:29:00Z | 6.0.19 | Sin actualizar ≥730 días | OK |
 
 ¹ Cifras publicadas por WordPress.org, no conteos exactos. Hist.: último valor conocido, no actual.
 ² Declaración del autor; no hemos probado esa compatibilidad.
@@ -362,7 +362,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="other"></a>
 ## Sin clasificar
 
-Última consulta: **2026-12-04T15:07:44Z** · Errores: **0**
+Última consulta: **2026-12-05T15:48:59Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -386,7 +386,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 | [Envato Toolkit](https://wordpress.org/plugins/toolkit-for-envato/) | 5000+ | 2021-04-26T18:00:00Z | 5.7.22 | Sin actualizar ≥730 días | OK |
 | [WP Comment Policy Checkbox](https://wordpress.org/plugins/wp-comment-policy-checkbox/) | 5000+ | 2024-07-06T10:11:00Z | 6.5.15 | Sin actualizar ≥730 días | OK |
 | [ACF Autosize](https://wordpress.org/plugins/acf-autosize/) | 4000+ | 2022-01-28T10:10:00Z | 5.9.21 | Sin actualizar ≥730 días | OK |
-| [Animate on Scroll](https://wordpress.org/plugins/animate-on-scroll/) | 4000+ | 2024-04-08T03:50:00Z | 6.5.15 | Sin actualizar ≥730 días | OK |
+| [Animate on Scroll](https://wordpress.org/plugins/animate-on-scroll/) | 4000+ (hist.) | 2024-04-08T03:50:00Z | 6.5.15 | Cerrado | OK |
 | [Leadster](https://wordpress.org/plugins/leadster-marketing-conversacional/) | 4000+ | 2024-11-26T14:07:00Z | 6.7.12 | Sin actualizar ≥730 días | OK |
 | [CJdropshipping](https://wordpress.org/plugins/cjdropshipping/) | 3000+ | 2022-03-02T07:32:00Z | 5.8.20 | Sin actualizar ≥730 días | OK |
 | [Genesis Dambuster](https://wordpress.org/plugins/genesis-dambuster/) | 3000+ | 2019-03-28T11:27:00Z | 5.1.29 | Sin actualizar ≥730 días | OK |

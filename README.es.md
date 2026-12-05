@@ -13,7 +13,7 @@ Catálogo ampliado: descubrimiento entre los primeros 5.000 resultados populares
 
 <!-- WATCH:START -->
 
-Última consulta: **2026-12-04T15:07:44Z** · Errores: **0**
+Última consulta: **2026-12-05T15:48:59Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -123,7 +123,7 @@ Catálogo ampliado: descubrimiento entre los primeros 5.000 resultados populares
 | [WP Comment Policy Checkbox](https://wordpress.org/plugins/wp-comment-policy-checkbox/) | 5000+ | 2024-07-06T10:11:00Z | 6.5.15 | Sin actualizar ≥730 días | OK |
 | [Wppao Sitemap](https://wordpress.org/plugins/wppao-sitemap/) | 5000+ | 2020-05-26T09:55:00Z | 5.4.26 | Sin actualizar ≥730 días | OK |
 | [ACF Autosize](https://wordpress.org/plugins/acf-autosize/) | 4000+ | 2022-01-28T10:10:00Z | 5.9.21 | Sin actualizar ≥730 días | OK |
-| [Animate on Scroll](https://wordpress.org/plugins/animate-on-scroll/) | 4000+ | 2024-04-08T03:50:00Z | 6.5.15 | Sin actualizar ≥730 días | OK |
+| [Animate on Scroll](https://wordpress.org/plugins/animate-on-scroll/) | 4000+ (hist.) | 2024-04-08T03:50:00Z | 6.5.15 | Cerrado | OK |
 | [BST DSGVO Cookie](https://wordpress.org/plugins/bst-dsgvo-cookie/) | 4000+ | 2021-09-19T17:13:00Z | 5.8.20 | Sin actualizar ≥730 días | OK |
 | [Contact Form 7 Polylang Module](https://wordpress.org/plugins/cf7-polylang/) | 4000+ | 2023-12-13T15:51:00Z | 6.4.15 | Sin actualizar ≥730 días | OK |
 | [chat-me-now](https://wordpress.org/plugins/chat-me-now/) | 4000+ | 2021-05-22T11:44:00Z | 5.7.22 | Sin actualizar ≥730 días | OK |
@@ -169,7 +169,6 @@ Catálogo ampliado: descubrimiento entre los primeros 5.000 resultados populares
 | [Live Visitor Counter](https://wordpress.org/plugins/wp-visitors-widget/) | 3000+ | 2023-06-20T10:26:00Z | 6.2.16 | Sin actualizar ≥730 días | OK |
 | [ACF: Rus-To-Lat](https://wordpress.org/plugins/acf-rus-to-lat/) | 2000+ | 2018-11-19T09:30:00Z | 5.0.0 | Sin actualizar ≥730 días | OK |
 | [Add Polylang support for Customizer](https://wordpress.org/plugins/add-polylang-support-for-customizer/) | 2000+ | 2023-01-04T16:37:00Z | 6.1.17 | Sin actualizar ≥730 días | OK |
-| [Admin Bar User Switching](https://wordpress.org/plugins/admin-bar-user-switching/) | 2000+ | 2022-05-24T09:29:00Z | 6.0.19 | Sin actualizar ≥730 días | OK |
 | [Advanced Post Excerpt](https://wordpress.org/plugins/advanced-post-excerpt/) | 2000+ | 2023-12-18T23:47:00Z | 6.4.15 | Sin actualizar ≥730 días | OK |
 | [Algori Video and Image Slider](https://wordpress.org/plugins/algori-image-video-slider/) | 2000+ | 2022-07-11T13:08:00Z | 6.0.19 | Sin actualizar ≥730 días | OK |
 | [Automatically Paginate Posts](https://wordpress.org/plugins/automatically-paginate-posts/) | 2000+ | 2022-07-01T04:35:00Z | 6.0.19 | Sin actualizar ≥730 días | OK |
@@ -221,6 +220,7 @@ Catálogo ampliado: descubrimiento entre los primeros 5.000 resultados populares
 | [Widgets for WooCommerce Products on Elementor](https://wordpress.org/plugins/woo-products-widgets-for-elementor/) | 2000+ | 2024-10-14T12:14:00Z | 6.6.12 | Sin actualizar ≥730 días | OK |
 | [WP and Divi Icons](https://wordpress.org/plugins/wp-and-divi-icons/) | 2000+ | 2024-08-15T22:59:00Z | 6.6.12 | Sin actualizar ≥730 días | OK |
 | [WP Mail Debugger](https://wordpress.org/plugins/wp-mail-debugger/) | 2000+ | 2024-07-22T02:23:00Z | 6.6.12 | Sin actualizar ≥730 días | OK |
+| [Admin Bar User Switching](https://wordpress.org/plugins/admin-bar-user-switching/) | 1000+ | 2022-05-24T09:29:00Z | 6.0.19 | Sin actualizar ≥730 días | OK |
 | [Export Users With Meta](https://wordpress.org/plugins/user-export-with-their-meta-data/) | 1000+ | 2022-11-19T04:08:00Z | 6.1.17 | Sin actualizar ≥730 días | OK |
 
 ¹ Cifras publicadas por WordPress.org, no conteos exactos. Hist.: último valor conocido, no actual.

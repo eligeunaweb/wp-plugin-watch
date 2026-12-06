@@ -1,5 +1,5 @@
 {
-  "discovered_at": "2026-11-29T15:43:39Z",
+  "discovered_at": "2026-12-06T15:50:37Z",
   "pages_queried": 20,
   "min_installs": 1000,
   "method": "Popular endpoint; 250 per page; >=1000 published installs; >=730 days without updates. Sample only; closed plugins may not appear.",
@@ -568,23 +568,6 @@
       "closure_reason": null
     },
     {
-      "slug": "cyclone-demo-importer",
-      "tags": [
-        "demo data",
-        "one click demo import"
-      ],
-      "name": "Cyclone Demo Importer",
-      "version": "2.9.60",
-      "active_installs": 10000,
-      "last_updated": "2024-06-18T09:59:00Z",
-      "tested": "6.5.15",
-      "requires": "4.9",
-      "requires_php": "5.6",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
       "slug": "disable-theme-and-plugin-auto-update-emails",
       "tags": [
         "email",
@@ -660,6 +643,26 @@
       "tested": "5.3.28",
       "requires": "5.2",
       "requires_php": "5.3",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
+      "slug": "mas-woocommerce-brands",
+      "tags": [
+        "woocommerce",
+        "woocommerce brands",
+        "woocommerce manufacturer",
+        "WooCommerce product",
+        "woocommerce product attribute"
+      ],
+      "name": "MAS Brands for WooCommerce",
+      "version": "1.1.0",
+      "active_installs": 10000,
+      "last_updated": "2024-12-04T16:22:00Z",
+      "tested": "6.4.15",
+      "requires": "5.3",
+      "requires_php": "7.4",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null
@@ -911,6 +914,23 @@
       "closure_reason": null
     },
     {
+      "slug": "cyclone-demo-importer",
+      "tags": [
+        "demo data",
+        "one click demo import"
+      ],
+      "name": "Cyclone Demo Importer",
+      "version": "2.9.60",
+      "active_installs": 9000,
+      "last_updated": "2024-06-18T09:59:00Z",
+      "tested": "6.5.15",
+      "requires": "4.9",
+      "requires_php": "5.6",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
       "slug": "qty-increment-buttons-for-woocommerce",
       "tags": [
         "buttons",
@@ -966,25 +986,6 @@
       "tested": "6.5.15",
       "requires": "2.7",
       "requires_php": "5.2.4",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
-      "slug": "wpsimpletools-disable-comments",
-      "tags": [
-        "comments",
-        "disable comments",
-        "discussion",
-        "remove comments"
-      ],
-      "name": "Disable Comments",
-      "version": "1.0.4",
-      "active_installs": 9000,
-      "last_updated": "2021-04-14T12:52:00Z",
-      "tested": "5.7.22",
-      "requires": "4.0",
-      "requires_php": "5.0.0",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null
@@ -1767,26 +1768,6 @@
       "closure_reason": null
     },
     {
-      "slug": "psn-pagespeed-ninja",
-      "tags": [
-        "convert webp",
-        "defer css javascript",
-        "minify css",
-        "minify javascript",
-        "performance"
-      ],
-      "name": "PageSpeed Ninja – Cache, Minify, Defer CSS JavaScript, Critical CSS, Optimize Images, Convert WebP",
-      "version": "1.4.5",
-      "active_installs": 5000,
-      "last_updated": "2024-09-26T12:19:00Z",
-      "tested": "6.6.12",
-      "requires": "4.6",
-      "requires_php": "5.6",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
       "slug": "remove-noreferrer",
       "tags": [
         "comments",
@@ -1922,26 +1903,6 @@
       "closure_reason": null
     },
     {
-      "slug": "turn-rank-math-faq-block-to-accordion",
-      "tags": [
-        "faq",
-        "rank math",
-        "Rank Math SEO",
-        "Readability",
-        "seo"
-      ],
-      "name": "Turn Rank Math FAQ Block to Accordion",
-      "version": "1.1.0",
-      "active_installs": 5000,
-      "last_updated": "2024-05-21T21:17:00Z",
-      "tested": "6.5.15",
-      "requires": "5.0",
-      "requires_php": "5.3",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
       "slug": "userheat",
       "tags": [
         "analytics",
@@ -1957,6 +1918,25 @@
       "tested": "5.6.24",
       "requires": "4.2",
       "requires_php": "5.4",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
+      "slug": "version-control-for-jquery",
+      "tags": [
+        "control",
+        "jquery",
+        "update",
+        "version"
+      ],
+      "name": "Version Control for jQuery",
+      "version": "4.0.2",
+      "active_installs": 5000,
+      "last_updated": "2024-12-01T07:43:00Z",
+      "tested": "6.7.12",
+      "requires": "5.0",
+      "requires_php": "7.4",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null
@@ -2019,21 +1999,19 @@
       "closure_reason": null
     },
     {
-      "slug": "animate-on-scroll",
+      "slug": "auto-copyright-year-updater",
       "tags": [
-        "animate",
-        "animation",
-        "aos",
-        "scroll",
-        "scroll animation"
+        "copyright",
+        "shortcode",
+        "widget"
       ],
-      "name": "Animate on Scroll",
-      "version": "1.0.7",
+      "name": "Auto Copyright Year Updater",
+      "version": "1.3",
       "active_installs": 4000,
-      "last_updated": "2024-04-08T03:50:00Z",
+      "last_updated": "2024-07-10T20:06:00Z",
       "tested": "6.5.15",
-      "requires": "5.8",
-      "requires_php": "7.4",
+      "requires": "4.6",
+      "requires_php": "7.2",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null
@@ -2158,26 +2136,6 @@
       "closure_reason": null
     },
     {
-      "slug": "find-my-blocks",
-      "tags": [
-        "blocks",
-        "find",
-        "gutenberg",
-        "locator",
-        "search blocks"
-      ],
-      "name": "Find My Blocks – Locate blocks on your site",
-      "version": "4.0.3",
-      "active_installs": 4000,
-      "last_updated": "2024-11-13T09:37:00Z",
-      "tested": "6.7.12",
-      "requires": "5.0",
-      "requires_php": "7.4",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
       "slug": "google-analytics-opt-out",
       "tags": [
         "dsgvo",
@@ -2291,6 +2249,26 @@
       "closure_reason": null
     },
     {
+      "slug": "oa-social-login",
+      "tags": [
+        "Facebook login",
+        "linkedin login",
+        "social login",
+        "tiktok login",
+        "twitter login"
+      ],
+      "name": "Social Login",
+      "version": "5.10.0",
+      "active_installs": 4000,
+      "last_updated": "2024-12-02T15:57:00Z",
+      "tested": "6.7.12",
+      "requires": "3.0",
+      "requires_php": "5.4",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
       "slug": "pix-por-piggly",
       "tags": [
         "e-commerce",
@@ -2306,6 +2284,26 @@
       "tested": "6.5.15",
       "requires": "6.0",
       "requires_php": "8.0",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
+      "slug": "psn-pagespeed-ninja",
+      "tags": [
+        "convert webp",
+        "defer css javascript",
+        "minify css",
+        "minify javascript",
+        "performance"
+      ],
+      "name": "PageSpeed Ninja – Cache, Minify, Defer CSS JavaScript, Critical CSS, Optimize Images, Convert WebP",
+      "version": "1.4.5",
+      "active_installs": 4000,
+      "last_updated": "2024-09-26T12:19:00Z",
+      "tested": "6.6.12",
+      "requires": "4.6",
+      "requires_php": "5.6",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null
@@ -2330,21 +2328,21 @@
       "closure_reason": null
     },
     {
-      "slug": "rocket-maintenance-mode",
+      "slug": "turn-rank-math-faq-block-to-accordion",
       "tags": [
-        "coming soon",
-        "coming soon page",
-        "maintenance",
-        "maintenance mode",
-        "maintenance mode page"
+        "faq",
+        "rank math",
+        "Rank Math SEO",
+        "Readability",
+        "seo"
       ],
-      "name": "Rocket Maintenance Mode & Coming Soon Page",
-      "version": "4.4",
+      "name": "Turn Rank Math FAQ Block to Accordion",
+      "version": "1.1.0",
       "active_installs": 4000,
-      "last_updated": "2024-03-18T11:48:00Z",
-      "tested": "6.4.15",
-      "requires": "3.1",
-      "requires_php": "7.0",
+      "last_updated": "2024-05-21T21:17:00Z",
+      "tested": "6.5.15",
+      "requires": "5.0",
+      "requires_php": "5.3",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null
@@ -2365,24 +2363,6 @@
       "tested": "5.6.24",
       "requires": "5.0",
       "requires_php": "5.6.20",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
-      "slug": "auto-copyright-year-updater",
-      "tags": [
-        "copyright",
-        "shortcode",
-        "widget"
-      ],
-      "name": "Auto Copyright Year Updater",
-      "version": "1.3",
-      "active_installs": 3000,
-      "last_updated": "2024-07-10T20:06:00Z",
-      "tested": "6.5.15",
-      "requires": "4.6",
-      "requires_php": "7.2",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null
@@ -2577,26 +2557,6 @@
       "tested": "6.7.12",
       "requires": "3.9",
       "requires_php": "7.4",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
-      "slug": "lazy-load-optimizer",
-      "tags": [
-        "image lazy load",
-        "lazy load",
-        "Lazy Loading",
-        "lazyload",
-        "Optimize"
-      ],
-      "name": "Lazy Load Optimizer",
-      "version": "1.4.7",
-      "active_installs": 3000,
-      "last_updated": "2021-01-16T23:25:00Z",
-      "tested": "5.6.24",
-      "requires": "4.0",
-      "requires_php": "5.6",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null
@@ -2827,23 +2787,6 @@
       "last_updated": "2023-01-04T16:37:00Z",
       "tested": "6.1.17",
       "requires": "4.7",
-      "requires_php": "5.6",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
-      "slug": "admin-bar-user-switching",
-      "tags": [
-        "user switching",
-        "users"
-      ],
-      "name": "Admin Bar User Switching",
-      "version": "1.4",
-      "active_installs": 2000,
-      "last_updated": "2022-05-24T09:29:00Z",
-      "tested": "6.0.19",
-      "requires": "3.1",
       "requires_php": "5.6",
       "directory_status": "open",
       "closed_date": null,
@@ -3287,6 +3230,26 @@
       "tested": "6.3.15",
       "requires": "4.7",
       "requires_php": "5.2.4",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
+      "slug": "lazy-load-optimizer",
+      "tags": [
+        "image lazy load",
+        "lazy load",
+        "Lazy Loading",
+        "lazyload",
+        "Optimize"
+      ],
+      "name": "Lazy Load Optimizer",
+      "version": "1.4.7",
+      "active_installs": 2000,
+      "last_updated": "2021-01-16T23:25:00Z",
+      "tested": "5.6.24",
+      "requires": "4.0",
+      "requires_php": "5.6",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null
@@ -3744,24 +3707,6 @@
       "closure_reason": null
     },
     {
-      "slug": "user-export-with-their-meta-data",
-      "tags": [
-        "export",
-        "meta",
-        "users"
-      ],
-      "name": "Export Users With Meta",
-      "version": "0.6.10",
-      "active_installs": 2000,
-      "last_updated": "2022-11-19T04:08:00Z",
-      "tested": "6.1.17",
-      "requires": "4.5",
-      "requires_php": "7.4",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
       "slug": "webflow-pages",
       "tags": [
         "visual builder"
@@ -3818,21 +3763,74 @@
       "closure_reason": null
     },
     {
-      "slug": "wp-mail-debugger",
+      "slug": "admin-bar-user-switching",
       "tags": [
-        "debug",
-        "email",
-        "email log",
-        "troubleshooting",
-        "wp-mail"
+        "user switching",
+        "users"
       ],
-      "name": "WP Mail Debugger",
-      "version": "1.1",
-      "active_installs": 2000,
-      "last_updated": "2024-07-22T02:23:00Z",
-      "tested": "6.6.12",
-      "requires": "6.3.0",
-      "requires_php": "7.2.0",
+      "name": "Admin Bar User Switching",
+      "version": "1.4",
+      "active_installs": 1000,
+      "last_updated": "2022-05-24T09:29:00Z",
+      "tested": "6.0.19",
+      "requires": "3.1",
+      "requires_php": "5.6",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
+      "slug": "ilmenite-cookie-consent",
+      "tags": [
+        "cookie banner",
+        "cookie compliance",
+        "cookie notice",
+        "cookies",
+        "eu cookie law"
+      ],
+      "name": "Ilmenite Cookie Consent",
+      "version": "3.3.0",
+      "active_installs": 1000,
+      "last_updated": "2024-02-04T13:44:00Z",
+      "tested": "6.4.15",
+      "requires": "5.0",
+      "requires_php": "7.2",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
+      "slug": "user-export-with-their-meta-data",
+      "tags": [
+        "export",
+        "meta",
+        "users"
+      ],
+      "name": "Export Users With Meta",
+      "version": "0.6.10",
+      "active_installs": 1000,
+      "last_updated": "2022-11-19T04:08:00Z",
+      "tested": "6.1.17",
+      "requires": "4.5",
+      "requires_php": "7.4",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
+      "slug": "wp-category-permalink",
+      "tags": [
+        "category",
+        "permalink",
+        "woocommerce"
+      ],
+      "name": "WP Category Permalink",
+      "version": "3.4.0",
+      "active_installs": 1000,
+      "last_updated": "2018-12-06T03:30:00Z",
+      "tested": "5.0.32",
+      "requires": "3.5",
+      "requires_php": "5.3",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null

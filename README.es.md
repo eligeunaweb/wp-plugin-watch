@@ -13,7 +13,7 @@ Catálogo ampliado: descubrimiento entre los primeros 5.000 resultados populares
 
 <!-- WATCH:START -->
 
-Última consulta: **2026-12-09T21:26:17Z** · Errores: **0**
+Última consulta: **2026-12-10T23:11:59Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -30,7 +30,7 @@ Catálogo ampliado: descubrimiento entre los primeros 5.000 resultados populares
 | [ActiveCampaign Postmark for WordPress](https://wordpress.org/plugins/postmark-approved-wordpress-plugin/) | 50000+ | 2024-11-18T20:01:00Z | 6.7.12 | Sin actualizar ≥730 días | OK |
 | [Easy SSL Plugin for SAKURA Rental Server](https://wordpress.org/plugins/sakura-rs-wp-ssl/) | 50000+ | 2019-11-25T02:46:00Z | 5.3.28 | Sin actualizar ≥730 días | OK |
 | [Disable Google Fonts](https://wordpress.org/plugins/disable-google-fonts/) | 30000+ | 2019-02-24T21:01:00Z | 5.1.29 | Sin actualizar ≥730 días | OK |
-| [Export Media Library](https://wordpress.org/plugins/export-media-library/) | 30000+ | 2023-04-05T15:30:00Z | 6.2.16 | Sin actualizar ≥730 días | OK |
+| [Export Media Library](https://wordpress.org/plugins/export-media-library/) | 30000+ | 2026-12-10T17:23:00Z | 7.2 | Actualizado hace <730 días | OK |
 | [Scripts n Styles](https://wordpress.org/plugins/scripts-n-styles/) | 30000+ | 2023-06-06T19:13:00Z | 6.2.16 | Sin actualizar ≥730 días | OK |
 | [Temporary Login](https://wordpress.org/plugins/temporary-login/) | 30000+ | 2026-12-07T13:32:00Z | 7.1.5 | Actualizado hace <730 días | OK |
 | [Increase Maximum Upload File Size](https://wordpress.org/plugins/upload-max-file-size/) | 30000+ | 2023-08-14T06:49:00Z | 5.8.20 | Sin actualizar ≥730 días | OK |

@@ -19,7 +19,7 @@ Categorías automáticas orientativas / Heuristic categories, not reviewed.
 <a id="commerce"></a>
 ## E-commerce
 
-Last run: **2026-12-09T21:26:17Z** · Errors: **0**
+Last run: **2026-12-10T23:11:59Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -46,7 +46,7 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="forms"></a>
 ## Forms
 
-Last run: **2026-12-09T21:26:17Z** · Errors: **0**
+Last run: **2026-12-10T23:11:59Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -74,7 +74,7 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="seo"></a>
 ## SEO & analytics
 
-Last run: **2026-12-09T21:26:17Z** · Errors: **0**
+Last run: **2026-12-10T23:11:59Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -103,7 +103,7 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="security"></a>
 ## Security & access
 
-Last run: **2026-12-09T21:26:17Z** · Errors: **0**
+Last run: **2026-12-10T23:11:59Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -136,12 +136,12 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="backup"></a>
 ## Backup & migration
 
-Last run: **2026-12-09T21:26:17Z** · Errors: **0**
+Last run: **2026-12-10T23:11:59Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
 | [Add From Server](https://wordpress.org/plugins/add-from-server/) | 50000+ | 2020-12-11T07:32:00Z | 5.5.25 | No updates ≥730 days | OK |
-| [Export Media Library](https://wordpress.org/plugins/export-media-library/) | 30000+ | 2023-04-05T15:30:00Z | 6.2.16 | No updates ≥730 days | OK |
+| [Export Media Library](https://wordpress.org/plugins/export-media-library/) | 30000+ | 2026-12-10T17:23:00Z | 7.2 | Updated within 730 days | OK |
 | [Cyclone Demo Importer](https://wordpress.org/plugins/cyclone-demo-importer/) | 9000+ | 2024-06-18T09:59:00Z | 6.5.15 | No updates ≥730 days | OK |
 | [Template Kit – Export](https://wordpress.org/plugins/template-kit-export/) | 7000+ | 2024-08-01T01:44:00Z | 6.5.15 | No updates ≥730 days | OK |
 | [Duplicate Pages, Posts and CPT](https://wordpress.org/plugins/duplicate-pages-posts/) | 5000+ | 2024-06-13T15:43:00Z | 6.5.15 | No updates ≥730 days | OK |
@@ -160,7 +160,7 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="performance"></a>
 ## Performance
 
-Last run: **2026-12-09T21:26:17Z** · Errors: **0**
+Last run: **2026-12-10T23:11:59Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -181,13 +181,13 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="media"></a>
 ## Media
 
-Last run: **2026-12-09T21:26:17Z** · Errors: **0**
+Last run: **2026-12-10T23:11:59Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
 | [Enhanced Media Library](https://wordpress.org/plugins/enhanced-media-library/) | 60000+ | 2024-07-15T14:07:00Z | 6.5.15 | No updates ≥730 days | OK |
 | [Add From Server](https://wordpress.org/plugins/add-from-server/) | 50000+ | 2020-12-11T07:32:00Z | 5.5.25 | No updates ≥730 days | OK |
-| [Export Media Library](https://wordpress.org/plugins/export-media-library/) | 30000+ | 2023-04-05T15:30:00Z | 6.2.16 | No updates ≥730 days | OK |
+| [Export Media Library](https://wordpress.org/plugins/export-media-library/) | 30000+ | 2026-12-10T17:23:00Z | 7.2 | Updated within 730 days | OK |
 | [Increase Maximum Upload File Size](https://wordpress.org/plugins/upload-max-file-size/) | 30000+ | 2023-08-14T06:49:00Z | 5.8.20 | No updates ≥730 days | OK |
 | [Multiple Post Thumbnails](https://wordpress.org/plugins/multiple-post-thumbnails/) | 10000+ | 2018-11-26T18:32:00Z | 5.0.32 | No updates ≥730 days | OK |
 | [Video User Manuals](https://wordpress.org/plugins/video-user-manuals/) | 10000+ | 2019-06-02T17:27:00Z | 5.1.29 | No updates ≥730 days | OK |
@@ -226,7 +226,7 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="design"></a>
 ## Design & editing
 
-Last run: **2026-12-09T21:26:17Z** · Errors: **0**
+Last run: **2026-12-10T23:11:59Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -303,7 +303,7 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="communication"></a>
 ## Communication
 
-Last run: **2026-12-09T21:26:17Z** · Errors: **0**
+Last run: **2026-12-10T23:11:59Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -337,7 +337,7 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="administration"></a>
 ## Administration
 
-Last run: **2026-12-09T21:26:17Z** · Errors: **0**
+Last run: **2026-12-10T23:11:59Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -366,7 +366,7 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="other"></a>
 ## Unclassified
 
-Last run: **2026-12-09T21:26:17Z** · Errors: **0**
+Last run: **2026-12-10T23:11:59Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|

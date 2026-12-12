@@ -13,7 +13,7 @@ Expanded catalogue: discovery among the first 5,000 popular results, with at lea
 
 <!-- WATCH:START -->
 
-Last run: **2026-12-11T23:46:56Z** · Errors: **0**
+Last run: **2026-12-12T22:30:42Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -21,10 +21,10 @@ Last run: **2026-12-11T23:46:56Z** · Errors: **0**
 | [YARPP – Yet Another Related Posts Plugin](https://wordpress.org/plugins/yet-another-related-posts-plugin/) | 100000+ | 2024-11-11T18:16:00Z | 6.7.12 | No updates ≥730 days | OK |
 | [Disable REST API](https://wordpress.org/plugins/disable-json-api/) | 80000+ | 2026-12-08T05:13:00Z | 7.2 | Updated within 730 days | OK |
 | [Widget CSS Classes](https://wordpress.org/plugins/widget-css-classes/) | 80000+ | 2024-11-12T00:16:00Z | 6.7.12 | No updates ≥730 days | OK |
-| [Facebook Chat Plugin – Live Chat Plugin for WordPress](https://wordpress.org/plugins/facebook-messenger-customer-chat/) | 70000+ | 2022-07-05T23:01:00Z | 5.9.21 | No updates ≥730 days | OK |
 | [Heartbeat Control](https://wordpress.org/plugins/heartbeat-control/) | 70000+ | 2026-12-07T19:53:00Z | 7.2 | Updated within 730 days | OK |
 | [Fixed Widget and Sticky Elements for WordPress](https://wordpress.org/plugins/q2w3-fixed-widget/) | 70000+ | 2023-03-30T07:15:00Z | 6.2.16 | No updates ≥730 days | OK |
 | [Enhanced Media Library](https://wordpress.org/plugins/enhanced-media-library/) | 60000+ | 2024-07-15T14:07:00Z | 6.5.15 | No updates ≥730 days | OK |
+| [Facebook Chat Plugin – Live Chat Plugin for WordPress](https://wordpress.org/plugins/facebook-messenger-customer-chat/) | 60000+ | 2022-07-05T23:01:00Z | 5.9.21 | No updates ≥730 days | OK |
 | [Brazilian Market on WooCommerce](https://wordpress.org/plugins/woocommerce-extra-checkout-fields-for-brazil/) | 60000+ | 2024-02-17T19:14:00Z | 6.4.15 | No updates ≥730 days | OK |
 | [Add From Server](https://wordpress.org/plugins/add-from-server/) | 50000+ | 2020-12-11T07:32:00Z | 5.5.25 | No updates ≥730 days | OK |
 | [ActiveCampaign Postmark for WordPress](https://wordpress.org/plugins/postmark-approved-wordpress-plugin/) | 50000+ | 2024-11-18T20:01:00Z | 6.7.12 | No updates ≥730 days | OK |
@@ -82,7 +82,6 @@ Last run: **2026-12-11T23:46:56Z** · Errors: **0**
 | [Algori PDF Viewer](https://wordpress.org/plugins/algori-pdf-viewer/) | 7000+ | 2024-11-07T12:50:00Z | 6.6.12 | No updates ≥730 days | OK |
 | [CHL-Change HTML Lang](https://wordpress.org/plugins/chl-change-html-lang/) | 7000+ | 2024-05-17T17:46:00Z | 6.6.12 | No updates ≥730 days | OK |
 | [Classic Menu Block](https://wordpress.org/plugins/classic-menu-block/) | 7000+ | 2024-04-24T18:39:00Z | 6.5.15 | No updates ≥730 days | OK |
-| [Delete Me](https://wordpress.org/plugins/delete-me/) | 7000+ | 2024-06-02T14:24:00Z | 6.5.15 | No updates ≥730 days | OK |
 | [Get the Image](https://wordpress.org/plugins/get-the-image/) | 7000+ | 2017-11-28T06:44:00Z | 4.8.35 | No updates ≥730 days | OK |
 | [International Telephone Input for Contact Form 7](https://wordpress.org/plugins/international-telephone-input-for-contact-form-7/) | 7000+ | 2022-02-21T04:53:00Z | 5.9.21 | No updates ≥730 days | OK |
 | [jQuery Manager for WordPress](https://wordpress.org/plugins/jquery-manager/) | 7000+ | 2020-07-20T11:07:00Z | 5.5.25 | No updates ≥730 days | OK |
@@ -94,6 +93,7 @@ Last run: **2026-12-11T23:46:56Z** · Errors: **0**
 | [WP Custom Cursors &#124; WordPress Cursor Plugin](https://wordpress.org/plugins/wp-custom-cursors/) | 7000+ | 2024-03-03T07:00:00Z | 6.4.15 | No updates ≥730 days | OK |
 | [WP Mailto Links – Protect Email Addresses](https://wordpress.org/plugins/wp-mailto-links/) | 7000+ | 2023-09-22T16:55:00Z | 6.2.16 | No updates ≥730 days | OK |
 | [Booster Extension](https://wordpress.org/plugins/booster-extension/) | 6000+ | 2024-04-26T04:40:00Z | 6.5.15 | No updates ≥730 days | OK |
+| [Delete Me](https://wordpress.org/plugins/delete-me/) | 6000+ | 2024-06-02T14:24:00Z | 6.5.15 | No updates ≥730 days | OK |
 | [Easy Add Thumbnail](https://wordpress.org/plugins/easy-add-thumbnail/) | 6000+ | 2023-10-05T16:22:00Z | 6.3.15 | No updates ≥730 days | OK |
 | [Gutenberg Blocks Library &amp; Toolkit – Editor Plus](https://wordpress.org/plugins/editorplus/) | 6000+ | 2023-11-09T08:21:00Z | 6.4.15 | No updates ≥730 days | OK |
 | [FAQ Schema For Pages And Posts](https://wordpress.org/plugins/faq-schema-for-pages-and-posts/) | 6000+ | 2022-02-21T20:46:00Z | 5.9.21 | No updates ≥730 days | OK |

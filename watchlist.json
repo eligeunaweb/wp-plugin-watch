@@ -211,6 +211,10 @@
     "version-control-for-jquery",
     "oa-social-login",
     "ilmenite-cookie-consent",
-    "wp-category-permalink"
+    "wp-category-permalink",
+    "admin-css-mu",
+    "orbisius-child-theme-creator",
+    "hbagency",
+    "linker"
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "discovered_at": "2026-12-06T15:50:37Z",
+  "discovered_at": "2026-12-13T21:58:50Z",
   "pages_queried": 20,
   "min_installs": 1000,
   "method": "Popular endpoint; 250 per page; >=1000 published installs; >=730 days without updates. Sample only; closed plugins may not appear.",
@@ -41,26 +41,6 @@
       "closure_reason": null
     },
     {
-      "slug": "disable-json-api",
-      "tags": [
-        "admin",
-        "api",
-        "JSON",
-        "rest",
-        "rest-api"
-      ],
-      "name": "Disable REST API",
-      "version": "1.8",
-      "active_installs": 80000,
-      "last_updated": "2023-09-14T00:26:00Z",
-      "tested": "6.3.15",
-      "requires": "4.9",
-      "requires_php": "5.6",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
       "slug": "widget-css-classes",
       "tags": [
         "classes",
@@ -76,46 +56,6 @@
       "tested": "6.7.12",
       "requires": "3.3",
       "requires_php": "5.2.4",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
-      "slug": "facebook-messenger-customer-chat",
-      "tags": [
-        "chat",
-        "customer care",
-        "facebook",
-        "messaging",
-        "messenger"
-      ],
-      "name": "Facebook Chat Plugin – Live Chat Plugin for WordPress",
-      "version": "2.5",
-      "active_installs": 70000,
-      "last_updated": "2022-07-05T23:01:00Z",
-      "tested": "5.9.21",
-      "requires": "3.9",
-      "requires_php": "5.2.4",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
-      "slug": "heartbeat-control",
-      "tags": [
-        "admin-ajax",
-        "heartbeat",
-        "heartbeat api",
-        "heartbeat control",
-        "server resources"
-      ],
-      "name": "Heartbeat Control",
-      "version": "2.0.1",
-      "active_installs": 70000,
-      "last_updated": "2023-08-31T13:23:00Z",
-      "tested": "6.3.15",
-      "requires": "3.6",
-      "requires_php": "5.3",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null
@@ -156,6 +96,26 @@
       "tested": "6.5.15",
       "requires": "6.0",
       "requires_php": "5.6",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
+      "slug": "facebook-messenger-customer-chat",
+      "tags": [
+        "chat",
+        "customer care",
+        "facebook",
+        "messaging",
+        "messenger"
+      ],
+      "name": "Facebook Chat Plugin – Live Chat Plugin for WordPress",
+      "version": "2.5",
+      "active_installs": 60000,
+      "last_updated": "2022-07-05T23:01:00Z",
+      "tested": "5.9.21",
+      "requires": "3.9",
+      "requires_php": "5.2.4",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null
@@ -255,26 +215,6 @@
       "closure_reason": null
     },
     {
-      "slug": "export-media-library",
-      "tags": [
-        "download",
-        "download media library",
-        "export",
-        "export media library",
-        "media library"
-      ],
-      "name": "Export Media Library",
-      "version": "4.0.2",
-      "active_installs": 30000,
-      "last_updated": "2023-04-05T15:30:00Z",
-      "tested": "6.2.16",
-      "requires": "4.7.10",
-      "requires_php": "7.4",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
       "slug": "scripts-n-styles",
       "tags": [
         "admin",
@@ -289,25 +229,6 @@
       "last_updated": "2023-06-06T19:13:00Z",
       "tested": "6.2.16",
       "requires": "5.0",
-      "requires_php": "7.4",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
-      "slug": "temporary-login",
-      "tags": [
-        "login",
-        "passwordless login",
-        "temporary access",
-        "temporary login"
-      ],
-      "name": "Temporary Login",
-      "version": "1.3.0",
-      "active_installs": 30000,
-      "last_updated": "2024-11-26T16:13:00Z",
-      "tested": "6.7.12",
-      "requires": "6.2",
       "requires_php": "7.4",
       "directory_status": "open",
       "closed_date": null,
@@ -466,6 +387,26 @@
       "tested": "5.9.21",
       "requires": "5.9",
       "requires_php": "7.3",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
+      "slug": "admin-css-mu",
+      "tags": [
+        "admin",
+        "admin css",
+        "admin interface",
+        "custom admin css",
+        "mu plugin"
+      ],
+      "name": "Admin CSS MU",
+      "version": "2.10",
+      "active_installs": 10000,
+      "last_updated": "2024-12-09T05:54:00Z",
+      "tested": "6.7.12",
+      "requires": "3.0",
+      "requires_php": "7.0",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null
@@ -680,6 +621,26 @@
       "last_updated": "2018-11-26T18:32:00Z",
       "tested": "5.0.32",
       "requires": "2.9.2",
+      "requires_php": "5.6",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
+      "slug": "orbisius-child-theme-creator",
+      "tags": [
+        "child theme",
+        "child themes",
+        "design",
+        "theme creator",
+        "theme generator"
+      ],
+      "name": "Child Theme Creator by Orbisius",
+      "version": "1.5.6",
+      "active_installs": 10000,
+      "last_updated": "2024-12-10T13:25:00Z",
+      "tested": "6.7.12",
+      "requires": "3.4",
       "requires_php": "5.6",
       "directory_status": "open",
       "closed_date": null,
@@ -931,26 +892,6 @@
       "closure_reason": null
     },
     {
-      "slug": "qty-increment-buttons-for-woocommerce",
-      "tags": [
-        "buttons",
-        "increment",
-        "qty",
-        "quantity",
-        "woocommerce"
-      ],
-      "name": "Qty Increment Buttons for WooCommerce",
-      "version": "2.7.5",
-      "active_installs": 9000,
-      "last_updated": "2020-08-21T12:24:00Z",
-      "tested": "5.5.25",
-      "requires": "4.6",
-      "requires_php": "5.4",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
       "slug": "toggle-wpautop",
       "tags": [
         "editor",
@@ -986,6 +927,25 @@
       "tested": "6.5.15",
       "requires": "2.7",
       "requires_php": "5.2.4",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
+      "slug": "wpsimpletools-disable-comments",
+      "tags": [
+        "comments",
+        "disable comments",
+        "discussion",
+        "remove comments"
+      ],
+      "name": "Disable Comments",
+      "version": "1.0.4",
+      "active_installs": 9000,
+      "last_updated": "2021-04-14T12:52:00Z",
+      "tested": "5.7.22",
+      "requires": "4.0",
+      "requires_php": "5.0.0",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null
@@ -1066,6 +1026,26 @@
       "tested": "5.3.28",
       "requires": "5.0.4",
       "requires_php": "5.6",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
+      "slug": "qty-increment-buttons-for-woocommerce",
+      "tags": [
+        "buttons",
+        "increment",
+        "qty",
+        "quantity",
+        "woocommerce"
+      ],
+      "name": "Qty Increment Buttons for WooCommerce",
+      "version": "2.7.5",
+      "active_installs": 8000,
+      "last_updated": "2020-08-21T12:24:00Z",
+      "tested": "5.5.25",
+      "requires": "4.6",
+      "requires_php": "5.4",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null
@@ -1239,6 +1219,26 @@
       "tested": "4.8.35",
       "requires": "3.9",
       "requires_php": "5.2",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
+      "slug": "hbagency",
+      "tags": [
+        "ads",
+        "advertising",
+        "hbagency",
+        "monetize",
+        "revenues"
+      ],
+      "name": "HBAgency",
+      "version": "1.0.5",
+      "active_installs": 7000,
+      "last_updated": "2024-12-10T10:33:00Z",
+      "tested": "6.6.12",
+      "requires": "6.0",
+      "requires_php": "7.3",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null
@@ -1556,26 +1556,6 @@
       "closure_reason": null
     },
     {
-      "slug": "wp-responsive-table",
-      "tags": [
-        "mobile",
-        "responsive",
-        "responsive tables",
-        "table",
-        "tables"
-      ],
-      "name": "WP Responsive Table",
-      "version": "1.2.6",
-      "active_installs": 6000,
-      "last_updated": "2021-01-16T01:04:00Z",
-      "tested": "5.6.24",
-      "requires": "4.0",
-      "requires_php": "5.6",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
       "slug": "allow-webp-image",
       "tags": [
         "allow-webp",
@@ -1588,26 +1568,6 @@
       "tested": "5.9.21",
       "requires": "3.0.1",
       "requires_php": "5.8",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
-      "slug": "call-now-and-chat-buttons",
-      "tags": [
-        "call now",
-        "call us button",
-        "chat button",
-        "Jetzt Anrufen",
-        "whatsapp widget"
-      ],
-      "name": "Call Now and Chat Buttons",
-      "version": "1.2.0",
-      "active_installs": 5000,
-      "last_updated": "2024-11-20T18:20:00Z",
-      "tested": "6.7.12",
-      "requires": "5.0",
-      "requires_php": "4.0",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null
@@ -1962,19 +1922,21 @@
       "closure_reason": null
     },
     {
-      "slug": "wppao-sitemap",
+      "slug": "wp-responsive-table",
       "tags": [
-        "baidu",
-        "seo",
-        "sitemap"
+        "mobile",
+        "responsive",
+        "responsive tables",
+        "table",
+        "tables"
       ],
-      "name": "Wppao Sitemap",
-      "version": "1.2.0",
+      "name": "WP Responsive Table",
+      "version": "1.2.6",
       "active_installs": 5000,
-      "last_updated": "2020-05-26T09:55:00Z",
-      "tested": "5.4.26",
+      "last_updated": "2021-01-16T01:04:00Z",
+      "tested": "5.6.24",
       "requires": "4.0",
-      "requires_php": "7.0",
+      "requires_php": "5.6",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null
@@ -2032,6 +1994,26 @@
       "tested": "5.8.20",
       "requires": "5.0",
       "requires_php": "7.2",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
+      "slug": "call-now-and-chat-buttons",
+      "tags": [
+        "call now",
+        "call us button",
+        "chat button",
+        "Jetzt Anrufen",
+        "whatsapp widget"
+      ],
+      "name": "Call Now and Chat Buttons",
+      "version": "1.2.0",
+      "active_installs": 4000,
+      "last_updated": "2024-11-20T18:20:00Z",
+      "tested": "6.7.12",
+      "requires": "5.0",
+      "requires_php": "4.0",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null
@@ -2136,6 +2118,26 @@
       "closure_reason": null
     },
     {
+      "slug": "find-my-blocks",
+      "tags": [
+        "blocks",
+        "find",
+        "gutenberg",
+        "locator",
+        "search blocks"
+      ],
+      "name": "Find My Blocks – Locate blocks on your site",
+      "version": "4.0.3",
+      "active_installs": 4000,
+      "last_updated": "2024-11-13T09:37:00Z",
+      "tested": "6.7.12",
+      "requires": "5.0",
+      "requires_php": "7.4",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
       "slug": "google-analytics-opt-out",
       "tags": [
         "dsgvo",
@@ -2204,26 +2206,6 @@
       "tested": "6.7.12",
       "requires": "5.4",
       "requires_php": "7.2",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
-      "slug": "leadster-marketing-conversacional",
-      "tags": [
-        "geração de leads",
-        "leads",
-        "leadster",
-        "marketing",
-        "marketing conversacional"
-      ],
-      "name": "Leadster",
-      "version": "1.3.2",
-      "active_installs": 4000,
-      "last_updated": "2024-11-26T14:07:00Z",
-      "tested": "6.7.12",
-      "requires": "5.0",
-      "requires_php": "7.0",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null
@@ -2328,6 +2310,26 @@
       "closure_reason": null
     },
     {
+      "slug": "rocket-maintenance-mode",
+      "tags": [
+        "coming soon",
+        "coming soon page",
+        "maintenance",
+        "maintenance mode",
+        "maintenance mode page"
+      ],
+      "name": "Rocket Maintenance Mode & Coming Soon Page",
+      "version": "4.4",
+      "active_installs": 4000,
+      "last_updated": "2024-03-18T11:48:00Z",
+      "tested": "6.4.15",
+      "requires": "3.1",
+      "requires_php": "7.0",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
       "slug": "turn-rank-math-faq-block-to-accordion",
       "tags": [
         "faq",
@@ -2343,6 +2345,24 @@
       "tested": "6.5.15",
       "requires": "5.0",
       "requires_php": "5.3",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
+      "slug": "wppao-sitemap",
+      "tags": [
+        "baidu",
+        "seo",
+        "sitemap"
+      ],
+      "name": "Wppao Sitemap",
+      "version": "1.2.0",
+      "active_installs": 4000,
+      "last_updated": "2020-05-26T09:55:00Z",
+      "tested": "5.4.26",
+      "requires": "4.0",
+      "requires_php": "7.0",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null
@@ -2557,6 +2577,26 @@
       "tested": "6.7.12",
       "requires": "3.9",
       "requires_php": "7.4",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
+      "slug": "leadster-marketing-conversacional",
+      "tags": [
+        "geração de leads",
+        "leads",
+        "leadster",
+        "marketing",
+        "marketing conversacional"
+      ],
+      "name": "Leadster",
+      "version": "1.3.2",
+      "active_installs": 3000,
+      "last_updated": "2024-11-26T14:07:00Z",
+      "tested": "6.7.12",
+      "requires": "5.0",
+      "requires_php": "7.0",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null
@@ -2980,25 +3020,6 @@
       "closure_reason": null
     },
     {
-      "slug": "disable-recaptcha-cf7",
-      "tags": [
-        "cf7",
-        "contact from 7",
-        "disable recaptcha",
-        "recaptcha"
-      ],
-      "name": "Disable Recaptcha – CF7",
-      "version": "1.2",
-      "active_installs": 2000,
-      "last_updated": "2022-11-18T12:48:00Z",
-      "tested": "6.1.17",
-      "requires": "4.5",
-      "requires_php": "5.6",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
       "slug": "duplicate-term",
       "tags": [
         "clone taxonomy",
@@ -3288,6 +3309,26 @@
       "active_installs": 2000,
       "last_updated": "2023-07-07T17:03:00Z",
       "tested": "6.2.16",
+      "requires": "6.0",
+      "requires_php": "7.0",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
+      "slug": "linker",
+      "tags": [
+        "301",
+        "click tracking",
+        "link shortener",
+        "redirect",
+        "shortlinks"
+      ],
+      "name": "Linker – URL shortener & track outbound link clicks",
+      "version": "1.3.0",
+      "active_installs": 2000,
+      "last_updated": "2024-12-08T15:26:00Z",
+      "tested": "6.7.12",
       "requires": "6.0",
       "requires_php": "7.0",
       "directory_status": "open",
@@ -3774,6 +3815,25 @@
       "last_updated": "2022-05-24T09:29:00Z",
       "tested": "6.0.19",
       "requires": "3.1",
+      "requires_php": "5.6",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
+      "slug": "disable-recaptcha-cf7",
+      "tags": [
+        "cf7",
+        "contact from 7",
+        "disable recaptcha",
+        "recaptcha"
+      ],
+      "name": "Disable Recaptcha – CF7",
+      "version": "1.2",
+      "active_installs": 1000,
+      "last_updated": "2022-11-18T12:48:00Z",
+      "tested": "6.1.17",
+      "requires": "4.5",
       "requires_php": "5.6",
       "directory_status": "open",
       "closed_date": null,

@@ -13,7 +13,7 @@ Expanded catalogue: discovery among the first 5,000 popular results, with at lea
 
 <!-- WATCH:START -->
 
-Last run: **2026-12-13T21:59:16Z** · Errors: **0**
+Last run: **2026-12-15T02:17:41Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -101,7 +101,7 @@ Last run: **2026-12-13T21:59:16Z** · Errors: **0**
 | [Gutenberg Blocks Library &amp; Toolkit – Editor Plus](https://wordpress.org/plugins/editorplus/) | 6000+ | 2023-11-09T08:21:00Z | 6.4.15 | No updates ≥730 days | OK |
 | [FAQ Schema For Pages And Posts](https://wordpress.org/plugins/faq-schema-for-pages-and-posts/) | 6000+ | 2022-02-21T20:46:00Z | 5.9.21 | No updates ≥730 days | OK |
 | [Simple Iframe](https://wordpress.org/plugins/simple-iframe/) | 6000+ | 2024-06-09T19:35:00Z | 6.6.0 | No updates ≥730 days | OK |
-| [Ultimate 410 Gone Status Code](https://wordpress.org/plugins/ultimate-410/) | 6000+ | 2024-08-15T07:46:00Z | 6.6.12 | No updates ≥730 days | OK |
+| [Ultimate 410 Gone Status Code](https://wordpress.org/plugins/ultimate-410/) | 6000+ | 2026-12-14T04:12:00Z | 7.2 | Updated within 730 days | OK |
 | [Who Stole the Text Justify Button ?!](https://wordpress.org/plugins/who-stole-the-text-justify-button/) | 6000+ | 2019-10-23T07:46:00Z | 5.3.28 | No updates ≥730 days | OK |
 | [Allow Webp image](https://wordpress.org/plugins/allow-webp-image/) | 5000+ | 2022-01-31T06:48:00Z | 5.9.21 | No updates ≥730 days | OK |
 | [Čeština: zalomení řádků](https://wordpress.org/plugins/cestina-zalomeni-radku/) | 5000+ | 2023-03-27T12:31:00Z | 6.1.17 | No updates ≥730 days | OK |
@@ -117,7 +117,6 @@ Last run: **2026-12-13T21:59:16Z** · Errors: **0**
 | [Seed Social](https://wordpress.org/plugins/seed-social/) | 5000+ | 2026-11-20T13:46:00Z | 7.1.5 | Updated within 730 days | OK |
 | [Sitemap by click5](https://wordpress.org/plugins/sitemap-by-click5/) | 5000+ | 2026-11-27T10:30:00Z | 7.1.5 | Updated within 730 days | OK |
 | [SoundCloud Shortcode](https://wordpress.org/plugins/soundcloud-shortcode/) | 5000+ | 2024-03-28T10:37:00Z | 6.4.15 | No updates ≥730 days | OK |
-| [Sparkle Demo Importer](https://wordpress.org/plugins/sparkle-demo-importer/) | 5000+ | 2024-06-20T05:11:00Z | 6.2.16 | No updates ≥730 days | OK |
 | [States, Cities, and Places for WooCommerce](https://wordpress.org/plugins/states-cities-and-places-for-woocommerce/) | 5000+ | 2022-02-21T04:46:00Z | 5.9.21 | No updates ≥730 days | OK |
 | [ThemeZee Toolkit](https://wordpress.org/plugins/themezee-toolkit/) | 5000+ | 2021-06-06T17:13:00Z | 5.8.20 | No updates ≥730 days | OK |
 | [Envato Toolkit](https://wordpress.org/plugins/toolkit-for-envato/) | 5000+ | 2021-04-26T18:00:00Z | 5.7.22 | No updates ≥730 days | OK |
@@ -146,6 +145,7 @@ Last run: **2026-12-13T21:59:16Z** · Errors: **0**
 | [PageSpeed Ninja – Cache, Minify, Defer CSS JavaScript, Critical CSS, Optimize Images, Convert WebP](https://wordpress.org/plugins/psn-pagespeed-ninja/) | 4000+ | 2024-09-26T12:19:00Z | 6.6.12 | No updates ≥730 days | OK |
 | [Reusable Content Blocks](https://wordpress.org/plugins/reusable-content-blocks/) | 4000+ | 2023-01-30T16:53:00Z | 6.1.17 | No updates ≥730 days | OK |
 | [Rocket Maintenance Mode &amp; Coming Soon Page](https://wordpress.org/plugins/rocket-maintenance-mode/) | 4000+ | 2024-03-18T11:48:00Z | 6.4.15 | No updates ≥730 days | OK |
+| [Sparkle Demo Importer](https://wordpress.org/plugins/sparkle-demo-importer/) | 4000+ | 2024-06-20T05:11:00Z | 6.2.16 | No updates ≥730 days | OK |
 | [Turn Rank Math FAQ Block to Accordion](https://wordpress.org/plugins/turn-rank-math-faq-block-to-accordion/) | 4000+ | 2024-05-21T21:17:00Z | 6.5.15 | No updates ≥730 days | OK |
 | [Wppao Sitemap](https://wordpress.org/plugins/wppao-sitemap/) | 4000+ | 2020-05-26T09:55:00Z | 5.4.26 | No updates ≥730 days | OK |
 | [Animentor – Lottie &amp; Bodymovin for Elementor](https://wordpress.org/plugins/animentor-lottie-bodymovin-elementor/) | 3000+ | 2021-01-29T18:53:00Z | 5.6.24 | No updates ≥730 days | OK |

@@ -19,7 +19,7 @@ Categorías automáticas orientativas / Heuristic categories, not reviewed.
 <a id="commerce"></a>
 ## Comercio electrónico
 
-Última consulta: **2026-12-15T02:17:41Z** · Errores: **0**
+Última consulta: **2026-12-16T02:29:29Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -46,7 +46,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="forms"></a>
 ## Formularios
 
-Última consulta: **2026-12-15T02:17:41Z** · Errores: **0**
+Última consulta: **2026-12-16T02:29:29Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -74,7 +74,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="seo"></a>
 ## SEO y analítica
 
-Última consulta: **2026-12-15T02:17:41Z** · Errores: **0**
+Última consulta: **2026-12-16T02:29:29Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -104,7 +104,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="security"></a>
 ## Seguridad y acceso
 
-Última consulta: **2026-12-15T02:17:41Z** · Errores: **0**
+Última consulta: **2026-12-16T02:29:29Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -137,7 +137,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="backup"></a>
 ## Copias y migración
 
-Última consulta: **2026-12-15T02:17:41Z** · Errores: **0**
+Última consulta: **2026-12-16T02:29:29Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -161,7 +161,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="performance"></a>
 ## Rendimiento
 
-Última consulta: **2026-12-15T02:17:41Z** · Errores: **0**
+Última consulta: **2026-12-16T02:29:29Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -182,7 +182,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="media"></a>
 ## Multimedia
 
-Última consulta: **2026-12-15T02:17:41Z** · Errores: **0**
+Última consulta: **2026-12-16T02:29:29Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -227,7 +227,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="design"></a>
 ## Diseño y edición
 
-Última consulta: **2026-12-15T02:17:41Z** · Errores: **0**
+Última consulta: **2026-12-16T02:29:29Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -306,7 +306,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="communication"></a>
 ## Comunicación
 
-Última consulta: **2026-12-15T02:17:41Z** · Errores: **0**
+Última consulta: **2026-12-16T02:29:29Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -340,7 +340,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="administration"></a>
 ## Administración
 
-Última consulta: **2026-12-15T02:17:41Z** · Errores: **0**
+Última consulta: **2026-12-16T02:29:29Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -370,7 +370,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="other"></a>
 ## Sin clasificar
 
-Última consulta: **2026-12-15T02:17:41Z** · Errores: **0**
+Última consulta: **2026-12-16T02:29:29Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -380,12 +380,12 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 | [Disable Comments](https://wordpress.org/plugins/wpsimpletools-disable-comments/) | 9000+ | 2021-04-14T12:52:00Z | 5.7.22 | Sin actualizar ≥730 días | OK |
 | [Bulk Move](https://wordpress.org/plugins/bulk-move/) | 8000+ | 2024-01-28T17:08:00Z | 6.4.15 | Sin actualizar ≥730 días | OK |
 | [Simple Post Type Permalinks](https://wordpress.org/plugins/simple-post-type-permalinks/) | 8000+ | 2019-06-04T22:43:00Z | 5.2.31 | Sin actualizar ≥730 días | OK |
-| [Delete Me](https://wordpress.org/plugins/delete-me/) | 7000+ | 2024-06-02T14:24:00Z | 6.5.15 | Sin actualizar ≥730 días | OK |
 | [HBAgency](https://wordpress.org/plugins/hbagency/) | 7000+ | 2024-12-10T10:33:00Z | 6.6.12 | Sin actualizar ≥730 días | OK |
 | [jQuery Manager for WordPress](https://wordpress.org/plugins/jquery-manager/) | 7000+ | 2020-07-20T11:07:00Z | 5.5.25 | Sin actualizar ≥730 días | OK |
 | [Remove &amp; Disable XML-RPC Pingback](https://wordpress.org/plugins/remove-xmlrpc-pingback-ping/) | 7000+ | 2023-07-24T23:03:00Z | 6.3.15 | Sin actualizar ≥730 días | OK |
 | [ReOrder Posts within Categories](https://wordpress.org/plugins/reorder-post-within-categories/) | 7000+ | 2023-12-08T08:12:00Z | 6.3.0 | Sin actualizar ≥730 días | OK |
 | [WP Custom Cursors &#124; WordPress Cursor Plugin](https://wordpress.org/plugins/wp-custom-cursors/) | 7000+ | 2024-03-03T07:00:00Z | 6.4.15 | Sin actualizar ≥730 días | OK |
+| [Delete Me](https://wordpress.org/plugins/delete-me/) | 6000+ | 2024-06-02T14:24:00Z | 6.5.15 | Sin actualizar ≥730 días | OK |
 | [Ultimate 410 Gone Status Code](https://wordpress.org/plugins/ultimate-410/) | 6000+ | 2026-12-14T04:12:00Z | 7.2 | Actualizado hace <730 días | OK |
 | [Who Stole the Text Justify Button ?!](https://wordpress.org/plugins/who-stole-the-text-justify-button/) | 6000+ | 2019-10-23T07:46:00Z | 5.3.28 | Sin actualizar ≥730 días | OK |
 | [Čeština: zalomení řádků](https://wordpress.org/plugins/cestina-zalomeni-radku/) | 5000+ | 2023-03-27T12:31:00Z | 6.1.17 | Sin actualizar ≥730 días | OK |

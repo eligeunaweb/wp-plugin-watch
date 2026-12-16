@@ -13,7 +13,7 @@ Catálogo ampliado: descubrimiento entre los primeros 5.000 resultados populares
 
 <!-- WATCH:START -->
 
-Última consulta: **2026-12-15T02:17:41Z** · Errores: **0**
+Última consulta: **2026-12-16T02:29:29Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -84,7 +84,6 @@ Catálogo ampliado: descubrimiento entre los primeros 5.000 resultados populares
 | [Algori PDF Viewer](https://wordpress.org/plugins/algori-pdf-viewer/) | 7000+ | 2024-11-07T12:50:00Z | 6.6.12 | Sin actualizar ≥730 días | OK |
 | [CHL-Change HTML Lang](https://wordpress.org/plugins/chl-change-html-lang/) | 7000+ | 2024-05-17T17:46:00Z | 6.6.12 | Sin actualizar ≥730 días | OK |
 | [Classic Menu Block](https://wordpress.org/plugins/classic-menu-block/) | 7000+ | 2024-04-24T18:39:00Z | 6.5.15 | Sin actualizar ≥730 días | OK |
-| [Delete Me](https://wordpress.org/plugins/delete-me/) | 7000+ | 2024-06-02T14:24:00Z | 6.5.15 | Sin actualizar ≥730 días | OK |
 | [Get the Image](https://wordpress.org/plugins/get-the-image/) | 7000+ | 2017-11-28T06:44:00Z | 4.8.35 | Sin actualizar ≥730 días | OK |
 | [HBAgency](https://wordpress.org/plugins/hbagency/) | 7000+ | 2024-12-10T10:33:00Z | 6.6.12 | Sin actualizar ≥730 días | OK |
 | [International Telephone Input for Contact Form 7](https://wordpress.org/plugins/international-telephone-input-for-contact-form-7/) | 7000+ | 2022-02-21T04:53:00Z | 5.9.21 | Sin actualizar ≥730 días | OK |
@@ -97,6 +96,7 @@ Catálogo ampliado: descubrimiento entre los primeros 5.000 resultados populares
 | [WP Custom Cursors &#124; WordPress Cursor Plugin](https://wordpress.org/plugins/wp-custom-cursors/) | 7000+ | 2024-03-03T07:00:00Z | 6.4.15 | Sin actualizar ≥730 días | OK |
 | [WP Mailto Links – Protect Email Addresses](https://wordpress.org/plugins/wp-mailto-links/) | 7000+ | 2023-09-22T16:55:00Z | 6.2.16 | Sin actualizar ≥730 días | OK |
 | [Booster Extension](https://wordpress.org/plugins/booster-extension/) | 6000+ | 2024-04-26T04:40:00Z | 6.5.15 | Sin actualizar ≥730 días | OK |
+| [Delete Me](https://wordpress.org/plugins/delete-me/) | 6000+ | 2024-06-02T14:24:00Z | 6.5.15 | Sin actualizar ≥730 días | OK |
 | [Easy Add Thumbnail](https://wordpress.org/plugins/easy-add-thumbnail/) | 6000+ | 2023-10-05T16:22:00Z | 6.3.15 | Sin actualizar ≥730 días | OK |
 | [Gutenberg Blocks Library &amp; Toolkit – Editor Plus](https://wordpress.org/plugins/editorplus/) | 6000+ | 2023-11-09T08:21:00Z | 6.4.15 | Sin actualizar ≥730 días | OK |
 | [FAQ Schema For Pages And Posts](https://wordpress.org/plugins/faq-schema-for-pages-and-posts/) | 6000+ | 2022-02-21T20:46:00Z | 5.9.21 | Sin actualizar ≥730 días | OK |

@@ -13,7 +13,7 @@ Expanded catalogue: discovery among the first 5,000 popular results, with at lea
 
 <!-- WATCH:START -->
 
-Last run: **2026-12-16T02:29:29Z** · Errors: **0**
+Last run: **2026-12-16T17:25:55Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -112,7 +112,6 @@ Last run: **2026-12-16T02:29:29Z** · Errors: **0**
 | [Link Juice Optimizer](https://wordpress.org/plugins/link-juice-optimizer/) | 5000+ | 2024-01-16T18:16:00Z | 6.4.15 | No updates ≥730 days | OK |
 | [Multiple Featured Images](https://wordpress.org/plugins/multiple-featured-images/) | 5000+ | 2020-08-20T08:32:00Z | 5.5.25 | No updates ≥730 days | OK |
 | [Native Lazyload](https://wordpress.org/plugins/native-lazyload/) | 5000+ | 2019-12-06T16:56:00Z | 5.3.28 | No updates ≥730 days | OK |
-| [Remove noreferrer](https://wordpress.org/plugins/remove-noreferrer/) | 5000+ | 2021-01-04T11:56:00Z | 5.6.24 | No updates ≥730 days | OK |
 | [REST API Meta Support](https://wordpress.org/plugins/rest-api-meta-support/) | 5000+ | 2020-05-29T18:33:00Z | 5.4.26 | No updates ≥730 days | OK |
 | [Seed Social](https://wordpress.org/plugins/seed-social/) | 5000+ | 2026-11-20T13:46:00Z | 7.1.5 | Updated within 730 days | OK |
 | [Sitemap by click5](https://wordpress.org/plugins/sitemap-by-click5/) | 5000+ | 2026-11-27T10:30:00Z | 7.1.5 | Updated within 730 days | OK |
@@ -143,6 +142,7 @@ Last run: **2026-12-16T02:29:29Z** · Errors: **0**
 | [Social Login](https://wordpress.org/plugins/oa-social-login/) | 4000+ | 2024-12-02T15:57:00Z | 6.7.12 | No updates ≥730 days | OK |
 | [Pix por Piggly (para Woocommerce)](https://wordpress.org/plugins/pix-por-piggly/) | 4000+ | 2024-06-23T15:06:00Z | 6.5.15 | No updates ≥730 days | OK |
 | [PageSpeed Ninja – Cache, Minify, Defer CSS JavaScript, Critical CSS, Optimize Images, Convert WebP](https://wordpress.org/plugins/psn-pagespeed-ninja/) | 4000+ | 2024-09-26T12:19:00Z | 6.6.12 | No updates ≥730 days | OK |
+| [Remove noreferrer](https://wordpress.org/plugins/remove-noreferrer/) | 4000+ | 2021-01-04T11:56:00Z | 5.6.24 | No updates ≥730 days | OK |
 | [Reusable Content Blocks](https://wordpress.org/plugins/reusable-content-blocks/) | 4000+ | 2023-01-30T16:53:00Z | 6.1.17 | No updates ≥730 days | OK |
 | [Rocket Maintenance Mode &amp; Coming Soon Page](https://wordpress.org/plugins/rocket-maintenance-mode/) | 4000+ | 2024-03-18T11:48:00Z | 6.4.15 | No updates ≥730 days | OK |
 | [Sparkle Demo Importer](https://wordpress.org/plugins/sparkle-demo-importer/) | 4000+ | 2024-06-20T05:11:00Z | 6.2.16 | No updates ≥730 days | OK |

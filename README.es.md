@@ -13,7 +13,7 @@ Catálogo ampliado: descubrimiento entre los primeros 5.000 resultados populares
 
 <!-- WATCH:START -->
 
-Última consulta: **2026-12-16T17:25:55Z** · Errores: **0**
+Última consulta: **2026-12-17T13:32:01Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|

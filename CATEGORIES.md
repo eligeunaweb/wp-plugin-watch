@@ -19,7 +19,7 @@ Categorías automáticas orientativas / Heuristic categories, not reviewed.
 <a id="commerce"></a>
 ## Comercio electrónico
 
-Última consulta: **2026-12-17T13:32:01Z** · Errores: **0**
+Última consulta: **2026-12-18T13:04:44Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -46,7 +46,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="forms"></a>
 ## Formularios
 
-Última consulta: **2026-12-17T13:32:01Z** · Errores: **0**
+Última consulta: **2026-12-18T13:04:44Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -74,7 +74,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="seo"></a>
 ## SEO y analítica
 
-Última consulta: **2026-12-17T13:32:01Z** · Errores: **0**
+Última consulta: **2026-12-18T13:04:44Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -104,7 +104,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="security"></a>
 ## Seguridad y acceso
 
-Última consulta: **2026-12-17T13:32:01Z** · Errores: **0**
+Última consulta: **2026-12-18T13:04:44Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -137,7 +137,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="backup"></a>
 ## Copias y migración
 
-Última consulta: **2026-12-17T13:32:01Z** · Errores: **0**
+Última consulta: **2026-12-18T13:04:44Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -161,7 +161,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="performance"></a>
 ## Rendimiento
 
-Última consulta: **2026-12-17T13:32:01Z** · Errores: **0**
+Última consulta: **2026-12-18T13:04:44Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -182,7 +182,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="media"></a>
 ## Multimedia
 
-Última consulta: **2026-12-17T13:32:01Z** · Errores: **0**
+Última consulta: **2026-12-18T13:04:44Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -192,9 +192,9 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 | [Increase Maximum Upload File Size](https://wordpress.org/plugins/upload-max-file-size/) | 30000+ | 2023-08-14T06:49:00Z | 5.8.20 | Sin actualizar ≥730 días | OK |
 | [Multiple Post Thumbnails](https://wordpress.org/plugins/multiple-post-thumbnails/) | 10000+ | 2018-11-26T18:32:00Z | 5.0.32 | Sin actualizar ≥730 días | OK |
 | [Video User Manuals](https://wordpress.org/plugins/video-user-manuals/) | 10000+ | 2019-06-02T17:27:00Z | 5.1.29 | Sin actualizar ≥730 días | OK |
-| [Max upload filesize](https://wordpress.org/plugins/max-upload-filesize/) | 8000+ | 2019-12-07T17:15:00Z | 5.3.28 | Sin actualizar ≥730 días | OK |
 | [Taxonomy Images](https://wordpress.org/plugins/taxonomy-images/) | 8000+ | 2024-02-15T18:12:00Z | 6.4.15 | Sin actualizar ≥730 días | OK |
 | [Get the Image](https://wordpress.org/plugins/get-the-image/) | 7000+ | 2017-11-28T06:44:00Z | 4.8.35 | Sin actualizar ≥730 días | OK |
+| [Max upload filesize](https://wordpress.org/plugins/max-upload-filesize/) | 7000+ | 2019-12-07T17:15:00Z | 5.3.28 | Sin actualizar ≥730 días | OK |
 | [Easy Add Thumbnail](https://wordpress.org/plugins/easy-add-thumbnail/) | 6000+ | 2023-10-05T16:22:00Z | 6.3.15 | Sin actualizar ≥730 días | OK |
 | [Allow Webp image](https://wordpress.org/plugins/allow-webp-image/) | 5000+ | 2022-01-31T06:48:00Z | 5.9.21 | Sin actualizar ≥730 días | OK |
 | [Custom links in Elementor Image Carousel](https://wordpress.org/plugins/custom-links-in-elementor-image-carousel/) | 5000+ | 2022-11-09T21:57:00Z | 6.1.17 | Sin actualizar ≥730 días | OK |
@@ -227,7 +227,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="design"></a>
 ## Diseño y edición
 
-Última consulta: **2026-12-17T13:32:01Z** · Errores: **0**
+Última consulta: **2026-12-18T13:04:44Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -306,7 +306,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="communication"></a>
 ## Comunicación
 
-Última consulta: **2026-12-17T13:32:01Z** · Errores: **0**
+Última consulta: **2026-12-18T13:04:44Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -340,7 +340,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="administration"></a>
 ## Administración
 
-Última consulta: **2026-12-17T13:32:01Z** · Errores: **0**
+Última consulta: **2026-12-18T13:04:44Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -370,7 +370,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="other"></a>
 ## Sin clasificar
 
-Última consulta: **2026-12-17T13:32:01Z** · Errores: **0**
+Última consulta: **2026-12-18T13:04:44Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|

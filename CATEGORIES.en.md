@@ -19,7 +19,7 @@ Categorías automáticas orientativas / Heuristic categories, not reviewed.
 <a id="commerce"></a>
 ## E-commerce
 
-Last run: **2026-12-17T13:32:01Z** · Errors: **0**
+Last run: **2026-12-18T13:04:44Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -46,7 +46,7 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="forms"></a>
 ## Forms
 
-Last run: **2026-12-17T13:32:01Z** · Errors: **0**
+Last run: **2026-12-18T13:04:44Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -74,7 +74,7 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="seo"></a>
 ## SEO & analytics
 
-Last run: **2026-12-17T13:32:01Z** · Errors: **0**
+Last run: **2026-12-18T13:04:44Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -104,7 +104,7 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="security"></a>
 ## Security & access
 
-Last run: **2026-12-17T13:32:01Z** · Errors: **0**
+Last run: **2026-12-18T13:04:44Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -137,7 +137,7 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="backup"></a>
 ## Backup & migration
 
-Last run: **2026-12-17T13:32:01Z** · Errors: **0**
+Last run: **2026-12-18T13:04:44Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -161,7 +161,7 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="performance"></a>
 ## Performance
 
-Last run: **2026-12-17T13:32:01Z** · Errors: **0**
+Last run: **2026-12-18T13:04:44Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -182,7 +182,7 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="media"></a>
 ## Media
 
-Last run: **2026-12-17T13:32:01Z** · Errors: **0**
+Last run: **2026-12-18T13:04:44Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -192,9 +192,9 @@ Last run: **2026-12-17T13:32:01Z** · Errors: **0**
 | [Increase Maximum Upload File Size](https://wordpress.org/plugins/upload-max-file-size/) | 30000+ | 2023-08-14T06:49:00Z | 5.8.20 | No updates ≥730 days | OK |
 | [Multiple Post Thumbnails](https://wordpress.org/plugins/multiple-post-thumbnails/) | 10000+ | 2018-11-26T18:32:00Z | 5.0.32 | No updates ≥730 days | OK |
 | [Video User Manuals](https://wordpress.org/plugins/video-user-manuals/) | 10000+ | 2019-06-02T17:27:00Z | 5.1.29 | No updates ≥730 days | OK |
-| [Max upload filesize](https://wordpress.org/plugins/max-upload-filesize/) | 8000+ | 2019-12-07T17:15:00Z | 5.3.28 | No updates ≥730 days | OK |
 | [Taxonomy Images](https://wordpress.org/plugins/taxonomy-images/) | 8000+ | 2024-02-15T18:12:00Z | 6.4.15 | No updates ≥730 days | OK |
 | [Get the Image](https://wordpress.org/plugins/get-the-image/) | 7000+ | 2017-11-28T06:44:00Z | 4.8.35 | No updates ≥730 days | OK |
+| [Max upload filesize](https://wordpress.org/plugins/max-upload-filesize/) | 7000+ | 2019-12-07T17:15:00Z | 5.3.28 | No updates ≥730 days | OK |
 | [Easy Add Thumbnail](https://wordpress.org/plugins/easy-add-thumbnail/) | 6000+ | 2023-10-05T16:22:00Z | 6.3.15 | No updates ≥730 days | OK |
 | [Allow Webp image](https://wordpress.org/plugins/allow-webp-image/) | 5000+ | 2022-01-31T06:48:00Z | 5.9.21 | No updates ≥730 days | OK |
 | [Custom links in Elementor Image Carousel](https://wordpress.org/plugins/custom-links-in-elementor-image-carousel/) | 5000+ | 2022-11-09T21:57:00Z | 6.1.17 | No updates ≥730 days | OK |
@@ -227,7 +227,7 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="design"></a>
 ## Design & editing
 
-Last run: **2026-12-17T13:32:01Z** · Errors: **0**
+Last run: **2026-12-18T13:04:44Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -306,7 +306,7 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="communication"></a>
 ## Communication
 
-Last run: **2026-12-17T13:32:01Z** · Errors: **0**
+Last run: **2026-12-18T13:04:44Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -340,7 +340,7 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="administration"></a>
 ## Administration
 
-Last run: **2026-12-17T13:32:01Z** · Errors: **0**
+Last run: **2026-12-18T13:04:44Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -370,7 +370,7 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="other"></a>
 ## Unclassified
 
-Last run: **2026-12-17T13:32:01Z** · Errors: **0**
+Last run: **2026-12-18T13:04:44Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|

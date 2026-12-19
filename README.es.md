@@ -13,7 +13,7 @@ Catálogo ampliado: descubrimiento entre los primeros 5.000 resultados populares
 
 <!-- WATCH:START -->
 
-Última consulta: **2026-12-18T13:04:44Z** · Errores: **0**
+Última consulta: **2026-12-19T12:35:18Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -31,7 +31,6 @@ Catálogo ampliado: descubrimiento entre los primeros 5.000 resultados populares
 | [Easy SSL Plugin for SAKURA Rental Server](https://wordpress.org/plugins/sakura-rs-wp-ssl/) | 50000+ | 2019-11-25T02:46:00Z | 5.3.28 | Sin actualizar ≥730 días | OK |
 | [Disable Google Fonts](https://wordpress.org/plugins/disable-google-fonts/) | 30000+ | 2019-02-24T21:01:00Z | 5.1.29 | Sin actualizar ≥730 días | OK |
 | [Export Media Library](https://wordpress.org/plugins/export-media-library/) | 30000+ | 2026-12-10T17:23:00Z | 7.2 | Actualizado hace <730 días | OK |
-| [Scripts n Styles](https://wordpress.org/plugins/scripts-n-styles/) | 30000+ | 2023-06-06T19:13:00Z | 6.2.16 | Sin actualizar ≥730 días | OK |
 | [Temporary Login](https://wordpress.org/plugins/temporary-login/) | 30000+ | 2026-12-07T13:32:00Z | 7.1.5 | Actualizado hace <730 días | OK |
 | [Increase Maximum Upload File Size](https://wordpress.org/plugins/upload-max-file-size/) | 30000+ | 2023-08-14T06:49:00Z | 5.8.20 | Sin actualizar ≥730 días | OK |
 | [Gutenberg Block Editor Toolkit – EditorsKit](https://wordpress.org/plugins/block-options/) | 20000+ (hist.) | 2024-05-28T12:30:00Z | 6.5.14 | Cerrado | OK |
@@ -39,6 +38,7 @@ Catálogo ampliado: descubrimiento entre los primeros 5.000 resultados populares
 | [Hide Admin Notices](https://wordpress.org/plugins/hide-admin-notices/) | 20000+ | 2024-02-18T17:52:00Z | 6.4.15 | Sin actualizar ≥730 días | OK |
 | [JetSticky For Elementor](https://wordpress.org/plugins/jetsticky-for-elementor/) | 20000+ | 2023-08-24T07:53:00Z | 6.3.15 | Sin actualizar ≥730 días | OK |
 | [Material Design Icons for Page Builders](https://wordpress.org/plugins/material-design-icons-for-elementor/) | 20000+ | 2024-03-20T12:40:00Z | 6.5.15 | Sin actualizar ≥730 días | OK |
+| [Scripts n Styles](https://wordpress.org/plugins/scripts-n-styles/) | 20000+ | 2023-06-06T19:13:00Z | 6.2.16 | Sin actualizar ≥730 días | OK |
 | [Self-Hosted Google Fonts](https://wordpress.org/plugins/selfhost-google-fonts/) | 20000+ | 2018-06-15T05:34:00Z | 4.9.36 | Sin actualizar ≥730 días | OK |
 | [Transients Manager](https://wordpress.org/plugins/transients-manager/) | 20000+ | 2024-10-18T17:06:00Z | 6.6.12 | Sin actualizar ≥730 días | OK |
 | [Ultimate Member – reCAPTCHA](https://wordpress.org/plugins/um-recaptcha/) | 20000+ | 2026-11-25T12:28:00Z | 7.1.5 | Actualizado hace <730 días | OK |
@@ -139,7 +139,7 @@ Catálogo ampliado: descubrimiento entre los primeros 5.000 resultados populares
 | [Icon Widget](https://wordpress.org/plugins/icon-widget/) | 4000+ | 2024-04-10T12:35:00Z | 6.5.15 | Sin actualizar ≥730 días | OK |
 | [JetGridBuilder — Grid Builder for Elementor and Gutenberg](https://wordpress.org/plugins/jetgridbuilder/) | 4000+ | 2024-11-29T13:42:00Z | 6.7.12 | Sin actualizar ≥730 días | OK |
 | [No CAPTCHA reCAPTCHA](https://wordpress.org/plugins/no-captcha-recaptcha/) | 4000+ | 2020-04-15T16:05:00Z | 5.4.26 | Sin actualizar ≥730 días | OK |
-| [Social Login](https://wordpress.org/plugins/oa-social-login/) | 4000+ | 2024-12-02T15:57:00Z | 6.7.12 | Sin actualizar ≥730 días | OK |
+| [Social Login](https://wordpress.org/plugins/oa-social-login/) | 4000+ (hist.) | 2024-12-02T15:57:00Z | 6.7.12 | Cerrado | OK |
 | [Pix por Piggly (para Woocommerce)](https://wordpress.org/plugins/pix-por-piggly/) | 4000+ | 2024-06-23T15:06:00Z | 6.5.15 | Sin actualizar ≥730 días | OK |
 | [PageSpeed Ninja – Cache, Minify, Defer CSS JavaScript, Critical CSS, Optimize Images, Convert WebP](https://wordpress.org/plugins/psn-pagespeed-ninja/) | 4000+ | 2024-09-26T12:19:00Z | 6.6.12 | Sin actualizar ≥730 días | OK |
 | [Remove noreferrer](https://wordpress.org/plugins/remove-noreferrer/) | 4000+ | 2021-01-04T11:56:00Z | 5.6.24 | Sin actualizar ≥730 días | OK |

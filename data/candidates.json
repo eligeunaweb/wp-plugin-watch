@@ -1,5 +1,5 @@
 {
-  "discovered_at": "2026-12-13T21:58:50Z",
+  "discovered_at": "2026-12-20T12:41:19Z",
   "pages_queried": 20,
   "min_installs": 1000,
   "method": "Popular endpoint; 250 per page; >=1000 published installs; >=730 days without updates. Sample only; closed plugins may not appear.",
@@ -215,26 +215,6 @@
       "closure_reason": null
     },
     {
-      "slug": "scripts-n-styles",
-      "tags": [
-        "admin",
-        "code",
-        "css",
-        "custom",
-        "javascript"
-      ],
-      "name": "Scripts n Styles",
-      "version": "3.5.8",
-      "active_installs": 30000,
-      "last_updated": "2023-06-06T19:13:00Z",
-      "tested": "6.2.16",
-      "requires": "5.0",
-      "requires_php": "7.4",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
       "slug": "upload-max-file-size",
       "tags": [
         "increase file size limit",
@@ -330,6 +310,26 @@
       "tested": "6.5.15",
       "requires": "4.7",
       "requires_php": "5.6",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
+      "slug": "scripts-n-styles",
+      "tags": [
+        "admin",
+        "code",
+        "css",
+        "custom",
+        "javascript"
+      ],
+      "name": "Scripts n Styles",
+      "version": "3.5.8",
+      "active_installs": 20000,
+      "last_updated": "2023-06-06T19:13:00Z",
+      "tested": "6.2.16",
+      "requires": "5.0",
+      "requires_php": "7.4",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null
@@ -932,25 +932,6 @@
       "closure_reason": null
     },
     {
-      "slug": "wpsimpletools-disable-comments",
-      "tags": [
-        "comments",
-        "disable comments",
-        "discussion",
-        "remove comments"
-      ],
-      "name": "Disable Comments",
-      "version": "1.0.4",
-      "active_installs": 9000,
-      "last_updated": "2021-04-14T12:52:00Z",
-      "tested": "5.7.22",
-      "requires": "4.0",
-      "requires_php": "5.0.0",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
       "slug": "ah-display-widgets",
       "tags": [
         "display widgets",
@@ -1006,26 +987,6 @@
       "tested": "6.4.15",
       "requires": "2.7",
       "requires_php": "5.3",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
-      "slug": "max-upload-filesize",
-      "tags": [
-        "filesize",
-        "filesize limit",
-        "increase upload filesize",
-        "max filesize",
-        "upload"
-      ],
-      "name": "Max upload filesize",
-      "version": "1.1.0",
-      "active_installs": 8000,
-      "last_updated": "2019-12-07T17:15:00Z",
-      "tested": "5.3.28",
-      "requires": "5.0.4",
-      "requires_php": "5.6",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null
@@ -1110,6 +1071,25 @@
       "closure_reason": null
     },
     {
+      "slug": "wpsimpletools-disable-comments",
+      "tags": [
+        "comments",
+        "disable comments",
+        "discussion",
+        "remove comments"
+      ],
+      "name": "Disable Comments",
+      "version": "1.0.4",
+      "active_installs": 8000,
+      "last_updated": "2021-04-14T12:52:00Z",
+      "tested": "5.7.22",
+      "requires": "4.0",
+      "requires_php": "5.0.0",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
       "slug": "ajax-cart-autoupdate-for-woocommerce",
       "tags": [
         "ajax",
@@ -1181,26 +1161,6 @@
       "tested": "6.5.15",
       "requires": "5.9",
       "requires_php": "5.6",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
-      "slug": "delete-me",
-      "tags": [
-        "delete",
-        "GDPR",
-        "multisite",
-        "unsubscribe",
-        "user management"
-      ],
-      "name": "Delete Me",
-      "version": "3.2",
-      "active_installs": 7000,
-      "last_updated": "2024-06-02T14:24:00Z",
-      "tested": "6.5.15",
-      "requires": "3.7",
-      "requires_php": "5.2.4",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null
@@ -1278,6 +1238,26 @@
       "last_updated": "2020-07-20T11:07:00Z",
       "tested": "5.5.25",
       "requires": "4.9",
+      "requires_php": "5.6",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
+      "slug": "max-upload-filesize",
+      "tags": [
+        "filesize",
+        "filesize limit",
+        "increase upload filesize",
+        "max filesize",
+        "upload"
+      ],
+      "name": "Max upload filesize",
+      "version": "1.1.0",
+      "active_installs": 7000,
+      "last_updated": "2019-12-07T17:15:00Z",
+      "tested": "5.3.28",
+      "requires": "5.0.4",
       "requires_php": "5.6",
       "directory_status": "open",
       "closed_date": null,
@@ -1441,6 +1421,26 @@
       "closure_reason": null
     },
     {
+      "slug": "delete-me",
+      "tags": [
+        "delete",
+        "GDPR",
+        "multisite",
+        "unsubscribe",
+        "user management"
+      ],
+      "name": "Delete Me",
+      "version": "3.2",
+      "active_installs": 6000,
+      "last_updated": "2024-06-02T14:24:00Z",
+      "tested": "6.5.15",
+      "requires": "3.7",
+      "requires_php": "5.2.4",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
       "slug": "easy-add-thumbnail",
       "tags": [
         "automatic feature image",
@@ -1514,23 +1514,6 @@
       "tested": "6.6.0",
       "requires": "5.0.0",
       "requires_php": "7.4.0",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
-      "slug": "ultimate-410",
-      "tags": [
-        "410",
-        "http-status"
-      ],
-      "name": "Ultimate 410 Gone Status Code",
-      "version": "1.1.7",
-      "active_installs": 6000,
-      "last_updated": "2024-08-15T07:46:00Z",
-      "tested": "6.6.12",
-      "requires": "5.1",
-      "requires_php": "7.0",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null
@@ -1688,26 +1671,6 @@
       "closure_reason": null
     },
     {
-      "slug": "multiple-featured-images",
-      "tags": [
-        "custom post type",
-        "featured image",
-        "multiple featured image",
-        "multiple featured images",
-        "post thumbnail"
-      ],
-      "name": "Multiple Featured Images",
-      "version": "0.5.0",
-      "active_installs": 5000,
-      "last_updated": "2020-08-20T08:32:00Z",
-      "tested": "5.5.25",
-      "requires": "3.5",
-      "requires_php": "5.6",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
       "slug": "native-lazyload",
       "tags": [
         "lazy",
@@ -1723,26 +1686,6 @@
       "tested": "5.3.28",
       "requires": "4.7",
       "requires_php": "7.0",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
-      "slug": "remove-noreferrer",
-      "tags": [
-        "comments",
-        "noreferrer",
-        "page",
-        "post",
-        "widgets"
-      ],
-      "name": "Remove noreferrer",
-      "version": "2.0.0",
-      "active_installs": 5000,
-      "last_updated": "2021-01-04T11:56:00Z",
-      "tested": "5.6.24",
-      "requires": "5.1",
-      "requires_php": "5.6",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null
@@ -1777,26 +1720,6 @@
       "last_updated": "2024-03-28T10:37:00Z",
       "tested": "6.4.15",
       "requires": "3.1.0",
-      "requires_php": "5.6",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
-      "slug": "sparkle-demo-importer",
-      "tags": [
-        "demo data",
-        "demo importer",
-        "importer",
-        "sparkle demo",
-        "sparkle demo data"
-      ],
-      "name": "Sparkle Demo Importer",
-      "version": "1.4.8",
-      "active_installs": 5000,
-      "last_updated": "2024-06-20T05:11:00Z",
-      "tested": "6.2.16",
-      "requires": "4.0",
       "requires_php": "5.6",
       "directory_status": "open",
       "closed_date": null,
@@ -2211,6 +2134,26 @@
       "closure_reason": null
     },
     {
+      "slug": "multiple-featured-images",
+      "tags": [
+        "custom post type",
+        "featured image",
+        "multiple featured image",
+        "multiple featured images",
+        "post thumbnail"
+      ],
+      "name": "Multiple Featured Images",
+      "version": "0.5.0",
+      "active_installs": 4000,
+      "last_updated": "2020-08-20T08:32:00Z",
+      "tested": "5.5.25",
+      "requires": "3.5",
+      "requires_php": "5.6",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
       "slug": "no-captcha-recaptcha",
       "tags": [
         "comment form",
@@ -2225,26 +2168,6 @@
       "last_updated": "2020-04-15T16:05:00Z",
       "tested": "5.4.26",
       "requires": "4.0",
-      "requires_php": "5.4",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
-      "slug": "oa-social-login",
-      "tags": [
-        "Facebook login",
-        "linkedin login",
-        "social login",
-        "tiktok login",
-        "twitter login"
-      ],
-      "name": "Social Login",
-      "version": "5.10.0",
-      "active_installs": 4000,
-      "last_updated": "2024-12-02T15:57:00Z",
-      "tested": "6.7.12",
-      "requires": "3.0",
       "requires_php": "5.4",
       "directory_status": "open",
       "closed_date": null,
@@ -2291,6 +2214,26 @@
       "closure_reason": null
     },
     {
+      "slug": "remove-noreferrer",
+      "tags": [
+        "comments",
+        "noreferrer",
+        "page",
+        "post",
+        "widgets"
+      ],
+      "name": "Remove noreferrer",
+      "version": "2.0.0",
+      "active_installs": 4000,
+      "last_updated": "2021-01-04T11:56:00Z",
+      "tested": "5.6.24",
+      "requires": "5.1",
+      "requires_php": "5.6",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
       "slug": "reusable-content-blocks",
       "tags": [
         "reusable content blocks",
@@ -2325,6 +2268,26 @@
       "tested": "6.4.15",
       "requires": "3.1",
       "requires_php": "7.0",
+      "directory_status": "open",
+      "closed_date": null,
+      "closure_reason": null
+    },
+    {
+      "slug": "sparkle-demo-importer",
+      "tags": [
+        "demo data",
+        "demo importer",
+        "importer",
+        "sparkle demo",
+        "sparkle demo data"
+      ],
+      "name": "Sparkle Demo Importer",
+      "version": "1.4.8",
+      "active_installs": 4000,
+      "last_updated": "2024-06-20T05:11:00Z",
+      "tested": "6.2.16",
+      "requires": "4.0",
+      "requires_php": "5.6",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null
@@ -3804,42 +3767,6 @@
       "closure_reason": null
     },
     {
-      "slug": "admin-bar-user-switching",
-      "tags": [
-        "user switching",
-        "users"
-      ],
-      "name": "Admin Bar User Switching",
-      "version": "1.4",
-      "active_installs": 1000,
-      "last_updated": "2022-05-24T09:29:00Z",
-      "tested": "6.0.19",
-      "requires": "3.1",
-      "requires_php": "5.6",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
-      "slug": "disable-recaptcha-cf7",
-      "tags": [
-        "cf7",
-        "contact from 7",
-        "disable recaptcha",
-        "recaptcha"
-      ],
-      "name": "Disable Recaptcha – CF7",
-      "version": "1.2",
-      "active_installs": 1000,
-      "last_updated": "2022-11-18T12:48:00Z",
-      "tested": "6.1.17",
-      "requires": "4.5",
-      "requires_php": "5.6",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
       "slug": "ilmenite-cookie-consent",
       "tags": [
         "cookie banner",
@@ -3855,24 +3782,6 @@
       "tested": "6.4.15",
       "requires": "5.0",
       "requires_php": "7.2",
-      "directory_status": "open",
-      "closed_date": null,
-      "closure_reason": null
-    },
-    {
-      "slug": "user-export-with-their-meta-data",
-      "tags": [
-        "export",
-        "meta",
-        "users"
-      ],
-      "name": "Export Users With Meta",
-      "version": "0.6.10",
-      "active_installs": 1000,
-      "last_updated": "2022-11-19T04:08:00Z",
-      "tested": "6.1.17",
-      "requires": "4.5",
-      "requires_php": "7.4",
       "directory_status": "open",
       "closed_date": null,
       "closure_reason": null

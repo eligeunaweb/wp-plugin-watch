@@ -13,7 +13,7 @@ Catálogo ampliado: descubrimiento entre los primeros 5.000 resultados populares
 
 <!-- WATCH:START -->
 
-Última consulta: **2026-12-20T12:41:45Z** · Errores: **0**
+Última consulta: **2026-12-21T15:51:50Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -86,7 +86,6 @@ Catálogo ampliado: descubrimiento entre los primeros 5.000 resultados populares
 | [Get the Image](https://wordpress.org/plugins/get-the-image/) | 7000+ | 2017-11-28T06:44:00Z | 4.8.35 | Sin actualizar ≥730 días | OK |
 | [HBAgency](https://wordpress.org/plugins/hbagency/) | 7000+ | 2024-12-10T10:33:00Z | 6.6.12 | Sin actualizar ≥730 días | OK |
 | [International Telephone Input for Contact Form 7](https://wordpress.org/plugins/international-telephone-input-for-contact-form-7/) | 7000+ | 2022-02-21T04:53:00Z | 5.9.21 | Sin actualizar ≥730 días | OK |
-| [jQuery Manager for WordPress](https://wordpress.org/plugins/jquery-manager/) | 7000+ | 2020-07-20T11:07:00Z | 5.5.25 | Sin actualizar ≥730 días | OK |
 | [Max upload filesize](https://wordpress.org/plugins/max-upload-filesize/) | 7000+ | 2019-12-07T17:15:00Z | 5.3.28 | Sin actualizar ≥730 días | OK |
 | [Remove &amp; Disable XML-RPC Pingback](https://wordpress.org/plugins/remove-xmlrpc-pingback-ping/) | 7000+ | 2023-07-24T23:03:00Z | 6.3.15 | Sin actualizar ≥730 días | OK |
 | [ReOrder Posts within Categories](https://wordpress.org/plugins/reorder-post-within-categories/) | 7000+ | 2023-12-08T08:12:00Z | 6.3.0 | Sin actualizar ≥730 días | OK |
@@ -100,13 +99,13 @@ Catálogo ampliado: descubrimiento entre los primeros 5.000 resultados populares
 | [Easy Add Thumbnail](https://wordpress.org/plugins/easy-add-thumbnail/) | 6000+ | 2023-10-05T16:22:00Z | 6.3.15 | Sin actualizar ≥730 días | OK |
 | [Gutenberg Blocks Library &amp; Toolkit – Editor Plus](https://wordpress.org/plugins/editorplus/) | 6000+ | 2023-11-09T08:21:00Z | 6.4.15 | Sin actualizar ≥730 días | OK |
 | [FAQ Schema For Pages And Posts](https://wordpress.org/plugins/faq-schema-for-pages-and-posts/) | 6000+ | 2022-02-21T20:46:00Z | 5.9.21 | Sin actualizar ≥730 días | OK |
+| [jQuery Manager for WordPress](https://wordpress.org/plugins/jquery-manager/) | 6000+ | 2020-07-20T11:07:00Z | 5.5.25 | Sin actualizar ≥730 días | OK |
 | [Simple Iframe](https://wordpress.org/plugins/simple-iframe/) | 6000+ | 2024-06-09T19:35:00Z | 6.6.0 | Sin actualizar ≥730 días | OK |
 | [Ultimate 410 Gone Status Code](https://wordpress.org/plugins/ultimate-410/) | 6000+ | 2026-12-14T04:12:00Z | 7.2 | Actualizado hace <730 días | OK |
 | [Who Stole the Text Justify Button ?!](https://wordpress.org/plugins/who-stole-the-text-justify-button/) | 6000+ | 2019-10-23T07:46:00Z | 5.3.28 | Sin actualizar ≥730 días | OK |
 | [Allow Webp image](https://wordpress.org/plugins/allow-webp-image/) | 5000+ | 2022-01-31T06:48:00Z | 5.9.21 | Sin actualizar ≥730 días | OK |
 | [Čeština: zalomení řádků](https://wordpress.org/plugins/cestina-zalomeni-radku/) | 5000+ | 2023-03-27T12:31:00Z | 6.1.17 | Sin actualizar ≥730 días | OK |
-| [Custom links in Elementor Image Carousel](https://wordpress.org/plugins/custom-links-in-elementor-image-carousel/) | 5000+ | 2022-11-09T21:57:00Z | 6.1.17 | Sin actualizar ≥730 días | OK |
-| [DCO Comment Attachment](https://wordpress.org/plugins/dco-comment-attachment/) | 5000+ | 2022-10-02T22:41:00Z | 6.0.19 | Sin actualizar ≥730 días | OK |
+| [DCO Comment Attachment](https://wordpress.org/plugins/dco-comment-attachment/) | 5000+ (hist.) | 2022-10-02T22:41:00Z | 6.0.19 | Cerrado | OK |
 | [Duplicate Pages, Posts and CPT](https://wordpress.org/plugins/duplicate-pages-posts/) | 5000+ | 2024-06-13T15:43:00Z | 6.5.15 | Sin actualizar ≥730 días | OK |
 | [Embed Google Fonts](https://wordpress.org/plugins/embed-google-fonts/) | 5000+ | 2024-05-02T08:28:00Z | 6.5.15 | Sin actualizar ≥730 días | OK |
 | [Link Juice Optimizer](https://wordpress.org/plugins/link-juice-optimizer/) | 5000+ | 2024-01-16T18:16:00Z | 6.4.15 | Sin actualizar ≥730 días | OK |
@@ -129,6 +128,7 @@ Catálogo ampliado: descubrimiento entre los primeros 5.000 resultados populares
 | [Call Now and Chat Buttons](https://wordpress.org/plugins/call-now-and-chat-buttons/) | 4000+ | 2024-11-20T18:20:00Z | 6.7.12 | Sin actualizar ≥730 días | OK |
 | [Contact Form 7 Polylang Module](https://wordpress.org/plugins/cf7-polylang/) | 4000+ | 2023-12-13T15:51:00Z | 6.4.15 | Sin actualizar ≥730 días | OK |
 | [chat-me-now](https://wordpress.org/plugins/chat-me-now/) | 4000+ | 2021-05-22T11:44:00Z | 5.7.22 | Sin actualizar ≥730 días | OK |
+| [Custom links in Elementor Image Carousel](https://wordpress.org/plugins/custom-links-in-elementor-image-carousel/) | 4000+ | 2022-11-09T21:57:00Z | 6.1.17 | Sin actualizar ≥730 días | OK |
 | [DCO Insert Analytics Code](https://wordpress.org/plugins/dco-insert-analytics-code/) | 4000+ | 2021-07-28T12:29:00Z | 5.8.20 | Sin actualizar ≥730 días | OK |
 | [Disable New User Notification Emails](https://wordpress.org/plugins/disable-new-user-notifications/) | 4000+ | 2021-07-19T04:46:00Z | 5.8.20 | Sin actualizar ≥730 días | OK |
 | [Embed Code – Headers &amp; Footers by DesignBombs](https://wordpress.org/plugins/embed-code/) | 4000+ | 2021-08-04T08:03:00Z | 5.8.20 | Sin actualizar ≥730 días | OK |
@@ -212,7 +212,6 @@ Catálogo ampliado: descubrimiento entre los primeros 5.000 resultados populares
 | [Post Carousel for DV Builder](https://wordpress.org/plugins/post-carousel-for-dv-builder/) | 2000+ | 2021-03-10T12:08:00Z | 5.7.22 | Sin actualizar ≥730 días | OK |
 | [Print Bangla News](https://wordpress.org/plugins/print-bangla-news/) | 2000+ | 2023-01-18T15:04:00Z | 6.0.19 | Sin actualizar ≥730 días | OK |
 | [RSS Featured Image](https://wordpress.org/plugins/rss-featured-image/) | 2000+ | 2023-10-12T00:02:00Z | 6.3.15 | Sin actualizar ≥730 días | OK |
-| [Brilliant Web-to-Lead for Salesforce](https://wordpress.org/plugins/salesforce-wordpress-to-lead/) | 2000+ | 2022-02-24T19:37:00Z | 5.9.21 | Sin actualizar ≥730 días | OK |
 | [Select and Multi-Select Field for Contact Form 7](https://wordpress.org/plugins/select-multiselect-field-contact-form-7/) | 2000+ | 2019-12-07T06:23:00Z | 5.3.28 | Sin actualizar ≥730 días | OK |
 | [Send Images to RSS](https://wordpress.org/plugins/send-images-rss/) | 2000+ | 2020-08-31T21:43:00Z | 5.5.25 | Sin actualizar ≥730 días | OK |
 | [Serial Number for Contact Form 7](https://wordpress.org/plugins/serial-number-for-contact-form-7/) | 2000+ | 2023-06-20T03:47:00Z | 6.2.16 | Sin actualizar ≥730 días | OK |
@@ -228,6 +227,7 @@ Catálogo ampliado: descubrimiento entre los primeros 5.000 resultados populares
 | [Admin Bar User Switching](https://wordpress.org/plugins/admin-bar-user-switching/) | 1000+ | 2022-05-24T09:29:00Z | 6.0.19 | Sin actualizar ≥730 días | OK |
 | [Disable Recaptcha – CF7](https://wordpress.org/plugins/disable-recaptcha-cf7/) | 1000+ | 2022-11-18T12:48:00Z | 6.1.17 | Sin actualizar ≥730 días | OK |
 | [Ilmenite Cookie Consent](https://wordpress.org/plugins/ilmenite-cookie-consent/) | 1000+ | 2024-02-04T13:44:00Z | 6.4.15 | Sin actualizar ≥730 días | OK |
+| [Brilliant Web-to-Lead for Salesforce](https://wordpress.org/plugins/salesforce-wordpress-to-lead/) | 1000+ | 2022-02-24T19:37:00Z | 5.9.21 | Sin actualizar ≥730 días | OK |
 | [Export Users With Meta](https://wordpress.org/plugins/user-export-with-their-meta-data/) | 1000+ | 2022-11-19T04:08:00Z | 6.1.17 | Sin actualizar ≥730 días | OK |
 | [WP Category Permalink](https://wordpress.org/plugins/wp-category-permalink/) | 1000+ | 2018-12-06T03:30:00Z | 5.0.32 | Sin actualizar ≥730 días | OK |
 | [WP Mail Debugger](https://wordpress.org/plugins/wp-mail-debugger/) | 1000+ | 2024-07-22T02:23:00Z | 6.6.12 | Sin actualizar ≥730 días | OK |

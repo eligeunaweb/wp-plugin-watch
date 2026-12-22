@@ -13,13 +13,13 @@ Expanded catalogue: discovery among the first 5,000 popular results, with at lea
 
 <!-- WATCH:START -->
 
-Last run: **2026-12-21T15:51:50Z** · Errors: **0**
+Last run: **2026-12-22T14:25:10Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
 | [Health Check &amp; Troubleshooting](https://wordpress.org/plugins/health-check/) | 200000+ | 2024-07-25T21:43:00Z | 6.6.12 | No updates ≥730 days | OK |
 | [YARPP – Yet Another Related Posts Plugin](https://wordpress.org/plugins/yet-another-related-posts-plugin/) | 100000+ | 2024-11-11T18:16:00Z | 6.7.12 | No updates ≥730 days | OK |
-| [Disable REST API](https://wordpress.org/plugins/disable-json-api/) | 80000+ | 2026-12-08T05:13:00Z | 7.2 | Updated within 730 days | OK |
+| [Disable REST API](https://wordpress.org/plugins/disable-json-api/) | 80000+ | 2026-12-21T19:37:00Z | 7.2 | Updated within 730 days | OK |
 | [Widget CSS Classes](https://wordpress.org/plugins/widget-css-classes/) | 80000+ | 2024-11-12T00:16:00Z | 6.7.12 | No updates ≥730 days | OK |
 | [Heartbeat Control](https://wordpress.org/plugins/heartbeat-control/) | 70000+ | 2026-12-07T19:53:00Z | 7.2 | Updated within 730 days | OK |
 | [Fixed Widget and Sticky Elements for WordPress](https://wordpress.org/plugins/q2w3-fixed-widget/) | 70000+ | 2023-03-30T07:15:00Z | 6.2.16 | No updates ≥730 days | OK |
@@ -30,7 +30,7 @@ Last run: **2026-12-21T15:51:50Z** · Errors: **0**
 | [ActiveCampaign Postmark for WordPress](https://wordpress.org/plugins/postmark-approved-wordpress-plugin/) | 50000+ | 2024-11-18T20:01:00Z | 6.7.12 | No updates ≥730 days | OK |
 | [Easy SSL Plugin for SAKURA Rental Server](https://wordpress.org/plugins/sakura-rs-wp-ssl/) | 50000+ | 2019-11-25T02:46:00Z | 5.3.28 | No updates ≥730 days | OK |
 | [Disable Google Fonts](https://wordpress.org/plugins/disable-google-fonts/) | 30000+ | 2019-02-24T21:01:00Z | 5.1.29 | No updates ≥730 days | OK |
-| [Export Media Library](https://wordpress.org/plugins/export-media-library/) | 30000+ | 2026-12-10T17:23:00Z | 7.2 | Updated within 730 days | OK |
+| [Export Media Library](https://wordpress.org/plugins/export-media-library/) | 30000+ | 2026-12-21T21:40:00Z | 7.2 | Updated within 730 days | OK |
 | [Temporary Login](https://wordpress.org/plugins/temporary-login/) | 30000+ | 2026-12-07T13:32:00Z | 7.1.5 | Updated within 730 days | OK |
 | [Increase Maximum Upload File Size](https://wordpress.org/plugins/upload-max-file-size/) | 30000+ | 2023-08-14T06:49:00Z | 5.8.20 | No updates ≥730 days | OK |
 | [Gutenberg Block Editor Toolkit – EditorsKit](https://wordpress.org/plugins/block-options/) | 20000+ (hist.) | 2024-05-28T12:30:00Z | 6.5.14 | Closed | OK |

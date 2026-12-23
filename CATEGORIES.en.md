@@ -4,10 +4,10 @@
 
 Categorías automáticas orientativas / Heuristic categories, not reviewed.
 
-- [E-commerce (13)](#commerce)
+- [E-commerce (14)](#commerce)
 - [Forms (14)](#forms)
 - [SEO & analytics (16)](#seo)
-- [Security & access (19)](#security)
+- [Security & access (20)](#security)
 - [Backup & migration (10)](#backup)
 - [Performance (7)](#performance)
 - [Media (31)](#media)
@@ -19,12 +19,12 @@ Categorías automáticas orientativas / Heuristic categories, not reviewed.
 <a id="commerce"></a>
 ## E-commerce
 
-Last run: **2026-12-22T14:25:10Z** · Errors: **0**
+Last run: **2026-12-23T14:06:14Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
 | [Brazilian Market on WooCommerce](https://wordpress.org/plugins/woocommerce-extra-checkout-fields-for-brazil/) | 60000+ | 2024-02-17T19:14:00Z | 6.4.15 | No updates ≥730 days | OK |
-| [MAS Brands for WooCommerce](https://wordpress.org/plugins/mas-woocommerce-brands/) | 10000+ | 2024-12-04T16:22:00Z | 6.4.15 | No updates ≥730 days | OK |
+| [MAS Brands for WooCommerce](https://wordpress.org/plugins/mas-woocommerce-brands/) | 10000+ | 2026-12-23T08:48:00Z | 7.2 | Updated within 730 days | OK |
 | [Search by SKU for Woocommerce](https://wordpress.org/plugins/search-by-sku-for-woocommerce/) | 10000+ | 2021-07-16T14:46:00Z | 5.7.22 | No updates ≥730 days | OK |
 | [Qty Increment Buttons for WooCommerce](https://wordpress.org/plugins/qty-increment-buttons-for-woocommerce/) | 8000+ | 2020-08-21T12:24:00Z | 5.5.25 | No updates ≥730 days | OK |
 | [Ajax Cart AutoUpdate for WooCommerce](https://wordpress.org/plugins/ajax-cart-autoupdate-for-woocommerce/) | 7000+ | 2021-03-30T21:37:00Z | 5.7.22 | No updates ≥730 days | OK |
@@ -35,6 +35,7 @@ Last run: **2026-12-22T14:25:10Z** · Errors: **0**
 | [Custom Buttons for WooCommerce – Add To Cart Button for Product Types](https://wordpress.org/plugins/button-customizer-for-woocommerce/) | 2000+ | 2024-04-05T10:07:00Z | 6.5.15 | No updates ≥730 days | OK |
 | [Custom Currency for WooCommerce](https://wordpress.org/plugins/custom-currency-for-woocommerce/) | 2000+ | 2023-01-04T14:08:00Z | 6.1.0 | No updates ≥730 days | OK |
 | [Widgets for WooCommerce Products on Elementor](https://wordpress.org/plugins/woo-products-widgets-for-elementor/) | 2000+ | 2024-10-14T12:14:00Z | 6.6.12 | No updates ≥730 days | OK |
+| [Admin Bar User Switching – Switch User &amp; Login as User](https://wordpress.org/plugins/admin-bar-user-switching/) | 1000+ | 2026-12-23T12:38:00Z | 7.2 | Updated within 730 days | OK |
 | [WP Category Permalink](https://wordpress.org/plugins/wp-category-permalink/) | 1000+ | 2018-12-06T03:30:00Z | 5.0.32 | No updates ≥730 days | OK |
 
 ¹ WordPress.org published figures, not exact counts. Hist.: last known value, not current.
@@ -46,7 +47,7 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="forms"></a>
 ## Forms
 
-Last run: **2026-12-22T14:25:10Z** · Errors: **0**
+Last run: **2026-12-23T14:06:14Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -74,11 +75,11 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="seo"></a>
 ## SEO & analytics
 
-Last run: **2026-12-22T14:25:10Z** · Errors: **0**
+Last run: **2026-12-23T14:06:14Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
-| [YARPP – Yet Another Related Posts Plugin](https://wordpress.org/plugins/yet-another-related-posts-plugin/) | 100000+ | 2024-11-11T18:16:00Z | 6.7.12 | No updates ≥730 days | OK |
+| [YARPP – Yet Another Related Posts Plugin](https://wordpress.org/plugins/yet-another-related-posts-plugin/) | 100000+ | 2026-12-23T08:48:00Z | 7.2 | Updated within 730 days | OK |
 | [Bulk Post Update Date](https://wordpress.org/plugins/bulk-post-update-date/) | 10000+ | 2024-08-02T19:16:00Z | 6.3.15 | No updates ≥730 days | OK |
 | [Event Tracking for Gravity Forms](https://wordpress.org/plugins/gravity-forms-google-analytics-event-tracking/) | 10000+ | 2024-11-03T23:15:00Z | 6.7.12 | No updates ≥730 days | OK |
 | [Related Posts Flatsome](https://wordpress.org/plugins/related-posts-flatsome/) | 10000+ | 2022-08-22T14:34:00Z | 6.0.19 | No updates ≥730 days | OK |
@@ -104,7 +105,7 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="security"></a>
 ## Security & access
 
-Last run: **2026-12-22T14:25:10Z** · Errors: **0**
+Last run: **2026-12-23T14:06:14Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -126,6 +127,7 @@ Last run: **2026-12-22T14:25:10Z** · Errors: **0**
 | [Content Security Policy Manager](https://wordpress.org/plugins/csp-manager/) | 2000+ | 2022-08-09T17:33:00Z | 6.1.17 | No updates ≥730 days | OK |
 | [G-Forms hCaptcha](https://wordpress.org/plugins/gf-hcaptcha/) | 2000+ | 2022-07-15T13:53:00Z | 6.0.19 | No updates ≥730 days | OK |
 | [HTACCESS IP Blocker](https://wordpress.org/plugins/htaccess-ip-blocker/) | 2000+ | 2020-07-21T19:07:00Z | 5.4.26 | No updates ≥730 days | OK |
+| [Admin Bar User Switching – Switch User &amp; Login as User](https://wordpress.org/plugins/admin-bar-user-switching/) | 1000+ | 2026-12-23T12:38:00Z | 7.2 | Updated within 730 days | OK |
 | [Disable Recaptcha – CF7](https://wordpress.org/plugins/disable-recaptcha-cf7/) | 1000+ | 2022-11-18T12:48:00Z | 6.1.17 | No updates ≥730 days | OK |
 
 ¹ WordPress.org published figures, not exact counts. Hist.: last known value, not current.
@@ -137,7 +139,7 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="backup"></a>
 ## Backup & migration
 
-Last run: **2026-12-22T14:25:10Z** · Errors: **0**
+Last run: **2026-12-23T14:06:14Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -145,7 +147,7 @@ Last run: **2026-12-22T14:25:10Z** · Errors: **0**
 | [Export Media Library](https://wordpress.org/plugins/export-media-library/) | 30000+ | 2026-12-21T21:40:00Z | 7.2 | Updated within 730 days | OK |
 | [Cyclone Demo Importer](https://wordpress.org/plugins/cyclone-demo-importer/) | 9000+ | 2024-06-18T09:59:00Z | 6.5.15 | No updates ≥730 days | OK |
 | [Template Kit – Export](https://wordpress.org/plugins/template-kit-export/) | 7000+ | 2024-08-01T01:44:00Z | 6.5.15 | No updates ≥730 days | OK |
-| [Duplicate Pages, Posts and CPT](https://wordpress.org/plugins/duplicate-pages-posts/) | 5000+ | 2024-06-13T15:43:00Z | 6.5.15 | No updates ≥730 days | OK |
+| [Duplicate Pages, Posts and CPT](https://wordpress.org/plugins/duplicate-pages-posts/) | 5000+ | 2026-12-22T16:46:00Z | 7.2 | Updated within 730 days | OK |
 | [Sparkle Demo Importer](https://wordpress.org/plugins/sparkle-demo-importer/) | 4000+ | 2024-06-20T05:11:00Z | 6.2.16 | No updates ≥730 days | OK |
 | [Duplicate Taxonomy Term](https://wordpress.org/plugins/duplicate-term/) | 2000+ | 2023-04-09T12:22:00Z | 6.2.16 | No updates ≥730 days | OK |
 | [EnvoThemes Demo Import](https://wordpress.org/plugins/envothemes-demo-import/) | 2000+ | 2022-12-09T12:24:00Z | 6.1.17 | No updates ≥730 days | OK |
@@ -161,7 +163,7 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="performance"></a>
 ## Performance
 
-Last run: **2026-12-22T14:25:10Z** · Errors: **0**
+Last run: **2026-12-23T14:06:14Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -182,7 +184,7 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="media"></a>
 ## Media
 
-Last run: **2026-12-22T14:25:10Z** · Errors: **0**
+Last run: **2026-12-23T14:06:14Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -227,7 +229,7 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="design"></a>
 ## Design & editing
 
-Last run: **2026-12-22T14:25:10Z** · Errors: **0**
+Last run: **2026-12-23T14:06:14Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -254,12 +256,12 @@ Last run: **2026-12-22T14:25:10Z** · Errors: **0**
 | [Elementor Blocks for Gutenberg](https://wordpress.org/plugins/block-builder/) | 9000+ | 2024-11-26T16:23:00Z | 6.7.12 | No updates ≥730 days | OK |
 | [Toggle wpautop](https://wordpress.org/plugins/toggle-wpautop/) | 9000+ | 2021-04-07T13:35:00Z | 5.7.22 | No updates ≥730 days | OK |
 | [AH Display Widgets](https://wordpress.org/plugins/ah-display-widgets/) | 8000+ | 2018-10-29T18:53:00Z | 5.0.32 | No updates ≥730 days | OK |
-| [Sinatra Core](https://wordpress.org/plugins/sinatra-core/) | 8000+ | 2023-08-30T18:02:00Z | 6.3.15 | No updates ≥730 days | OK |
 | [Algori PDF Viewer](https://wordpress.org/plugins/algori-pdf-viewer/) | 7000+ | 2024-11-07T12:50:00Z | 6.6.12 | No updates ≥730 days | OK |
 | [Classic Menu Block](https://wordpress.org/plugins/classic-menu-block/) | 7000+ | 2024-04-24T18:39:00Z | 6.5.15 | No updates ≥730 days | OK |
+| [Sinatra Core](https://wordpress.org/plugins/sinatra-core/) | 7000+ | 2023-08-30T18:02:00Z | 6.3.15 | No updates ≥730 days | OK |
 | [Template Kit – Export](https://wordpress.org/plugins/template-kit-export/) | 7000+ | 2024-08-01T01:44:00Z | 6.5.15 | No updates ≥730 days | OK |
-| [Gutenberg Blocks Library &amp; Toolkit – Editor Plus](https://wordpress.org/plugins/editorplus/) | 6000+ | 2023-11-09T08:21:00Z | 6.4.15 | No updates ≥730 days | OK |
 | [Simple Iframe](https://wordpress.org/plugins/simple-iframe/) | 6000+ | 2024-06-09T19:35:00Z | 6.6.0 | No updates ≥730 days | OK |
+| [Gutenberg Blocks Library &amp; Toolkit – Editor Plus](https://wordpress.org/plugins/editorplus/) | 5000+ | 2023-11-09T08:21:00Z | 6.4.15 | No updates ≥730 days | OK |
 | [Embed Google Fonts](https://wordpress.org/plugins/embed-google-fonts/) | 5000+ | 2024-05-02T08:28:00Z | 6.5.15 | No updates ≥730 days | OK |
 | [ThemeZee Toolkit](https://wordpress.org/plugins/themezee-toolkit/) | 5000+ | 2021-06-06T17:13:00Z | 5.8.20 | No updates ≥730 days | OK |
 | [Auto Copyright Year Updater](https://wordpress.org/plugins/auto-copyright-year-updater/) | 4000+ | 2024-07-10T20:06:00Z | 6.5.15 | No updates ≥730 days | OK |
@@ -306,7 +308,7 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="communication"></a>
 ## Communication
 
-Last run: **2026-12-22T14:25:10Z** · Errors: **0**
+Last run: **2026-12-23T14:06:14Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -340,7 +342,7 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="administration"></a>
 ## Administration
 
-Last run: **2026-12-22T14:25:10Z** · Errors: **0**
+Last run: **2026-12-23T14:06:14Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -357,7 +359,7 @@ Last run: **2026-12-22T14:25:10Z** · Errors: **0**
 | [Customize Login Image](https://wordpress.org/plugins/customize-login-image/) | 3000+ | 2023-09-23T06:15:00Z | 6.3.15 | No updates ≥730 days | OK |
 | [Featured Galleries](https://wordpress.org/plugins/featured-galleries/) | 3000+ | 2018-08-02T22:31:00Z | 4.9.36 | No updates ≥730 days | OK |
 | [Ozh&#x27; Admin Drop Down Menu](https://wordpress.org/plugins/ozh-admin-drop-down-menu/) | 2000+ | 2020-06-09T10:14:00Z | 5.4.26 | No updates ≥730 days | OK |
-| [Admin Bar User Switching](https://wordpress.org/plugins/admin-bar-user-switching/) | 1000+ | 2022-05-24T09:29:00Z | 6.0.19 | No updates ≥730 days | OK |
+| [Admin Bar User Switching – Switch User &amp; Login as User](https://wordpress.org/plugins/admin-bar-user-switching/) | 1000+ | 2026-12-23T12:38:00Z | 7.2 | Updated within 730 days | OK |
 | [Ilmenite Cookie Consent](https://wordpress.org/plugins/ilmenite-cookie-consent/) | 1000+ | 2024-02-04T13:44:00Z | 6.4.15 | No updates ≥730 days | OK |
 | [WP Mail Debugger](https://wordpress.org/plugins/wp-mail-debugger/) | 1000+ | 2024-07-22T02:23:00Z | 6.6.12 | No updates ≥730 days | OK |
 
@@ -370,7 +372,7 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="other"></a>
 ## Unclassified
 
-Last run: **2026-12-22T14:25:10Z** · Errors: **0**
+Last run: **2026-12-23T14:06:14Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|

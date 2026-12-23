@@ -13,12 +13,12 @@ Expanded catalogue: discovery among the first 5,000 popular results, with at lea
 
 <!-- WATCH:START -->
 
-Last run: **2026-12-22T14:25:10Z** · Errors: **0**
+Last run: **2026-12-23T14:06:14Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
 | [Health Check &amp; Troubleshooting](https://wordpress.org/plugins/health-check/) | 200000+ | 2024-07-25T21:43:00Z | 6.6.12 | No updates ≥730 days | OK |
-| [YARPP – Yet Another Related Posts Plugin](https://wordpress.org/plugins/yet-another-related-posts-plugin/) | 100000+ | 2024-11-11T18:16:00Z | 6.7.12 | No updates ≥730 days | OK |
+| [YARPP – Yet Another Related Posts Plugin](https://wordpress.org/plugins/yet-another-related-posts-plugin/) | 100000+ | 2026-12-23T08:48:00Z | 7.2 | Updated within 730 days | OK |
 | [Disable REST API](https://wordpress.org/plugins/disable-json-api/) | 80000+ | 2026-12-21T19:37:00Z | 7.2 | Updated within 730 days | OK |
 | [Widget CSS Classes](https://wordpress.org/plugins/widget-css-classes/) | 80000+ | 2024-11-12T00:16:00Z | 6.7.12 | No updates ≥730 days | OK |
 | [Heartbeat Control](https://wordpress.org/plugins/heartbeat-control/) | 70000+ | 2026-12-07T19:53:00Z | 7.2 | Updated within 730 days | OK |
@@ -53,7 +53,7 @@ Last run: **2026-12-22T14:25:10Z** · Errors: **0**
 | [G Meta Keywords](https://wordpress.org/plugins/g-meta-keywords/) | 10000+ | 2019-06-19T09:36:00Z | 5.1.29 | No updates ≥730 days | OK |
 | [Event Tracking for Gravity Forms](https://wordpress.org/plugins/gravity-forms-google-analytics-event-tracking/) | 10000+ | 2024-11-03T23:15:00Z | 6.7.12 | No updates ≥730 days | OK |
 | [Central Color Palette](https://wordpress.org/plugins/kt-tinymce-color-grid/) | 10000+ | 2023-08-16T13:35:00Z | 5.3.28 | No updates ≥730 days | OK |
-| [MAS Brands for WooCommerce](https://wordpress.org/plugins/mas-woocommerce-brands/) | 10000+ | 2024-12-04T16:22:00Z | 6.4.15 | No updates ≥730 days | OK |
+| [MAS Brands for WooCommerce](https://wordpress.org/plugins/mas-woocommerce-brands/) | 10000+ | 2026-12-23T08:48:00Z | 7.2 | Updated within 730 days | OK |
 | [Multiple Post Thumbnails](https://wordpress.org/plugins/multiple-post-thumbnails/) | 10000+ | 2018-11-26T18:32:00Z | 5.0.32 | No updates ≥730 days | OK |
 | [Child Theme Creator by Orbisius](https://wordpress.org/plugins/orbisius-child-theme-creator/) | 10000+ | 2024-12-10T13:25:00Z | 6.7.12 | No updates ≥730 days | OK |
 | [Related Posts Flatsome](https://wordpress.org/plugins/related-posts-flatsome/) | 10000+ | 2022-08-22T14:34:00Z | 6.0.19 | No updates ≥730 days | OK |
@@ -76,7 +76,6 @@ Last run: **2026-12-22T14:25:10Z** · Errors: **0**
 | [Delete Pending Comments](https://wordpress.org/plugins/delete-pending-comments/) | 8000+ | 2024-01-28T17:10:00Z | 6.4.15 | No updates ≥730 days | OK |
 | [Qty Increment Buttons for WooCommerce](https://wordpress.org/plugins/qty-increment-buttons-for-woocommerce/) | 8000+ | 2020-08-21T12:24:00Z | 5.5.25 | No updates ≥730 days | OK |
 | [Simple Post Type Permalinks](https://wordpress.org/plugins/simple-post-type-permalinks/) | 8000+ | 2019-06-04T22:43:00Z | 5.2.31 | No updates ≥730 days | OK |
-| [Sinatra Core](https://wordpress.org/plugins/sinatra-core/) | 8000+ | 2023-08-30T18:02:00Z | 6.3.15 | No updates ≥730 days | OK |
 | [Taxonomy Images](https://wordpress.org/plugins/taxonomy-images/) | 8000+ | 2024-02-15T18:12:00Z | 6.4.15 | No updates ≥730 days | OK |
 | [Disable Comments](https://wordpress.org/plugins/wpsimpletools-disable-comments/) | 8000+ | 2021-04-14T12:52:00Z | 5.7.22 | No updates ≥730 days | OK |
 | [Ajax Cart AutoUpdate for WooCommerce](https://wordpress.org/plugins/ajax-cart-autoupdate-for-woocommerce/) | 7000+ | 2021-03-30T21:37:00Z | 5.7.22 | No updates ≥730 days | OK |
@@ -90,6 +89,7 @@ Last run: **2026-12-22T14:25:10Z** · Errors: **0**
 | [Remove &amp; Disable XML-RPC Pingback](https://wordpress.org/plugins/remove-xmlrpc-pingback-ping/) | 7000+ | 2023-07-24T23:03:00Z | 6.3.15 | No updates ≥730 days | OK |
 | [ReOrder Posts within Categories](https://wordpress.org/plugins/reorder-post-within-categories/) | 7000+ | 2023-12-08T08:12:00Z | 6.3.0 | No updates ≥730 days | OK |
 | [WP REST API – OAuth 1.0a Server](https://wordpress.org/plugins/rest-api-oauth1/) | 7000+ | 2024-08-05T10:18:00Z | 6.6.12 | No updates ≥730 days | OK |
+| [Sinatra Core](https://wordpress.org/plugins/sinatra-core/) | 7000+ | 2023-08-30T18:02:00Z | 6.3.15 | No updates ≥730 days | OK |
 | [Sold Out Badge for WooCommerce](https://wordpress.org/plugins/sold-out-badge-for-woocommerce/) | 7000+ | 2023-05-30T19:26:00Z | 6.2.16 | No updates ≥730 days | OK |
 | [Template Kit – Export](https://wordpress.org/plugins/template-kit-export/) | 7000+ | 2024-08-01T01:44:00Z | 6.5.15 | No updates ≥730 days | OK |
 | [WP Custom Cursors &#124; WordPress Cursor Plugin](https://wordpress.org/plugins/wp-custom-cursors/) | 7000+ | 2024-03-03T07:00:00Z | 6.4.15 | No updates ≥730 days | OK |
@@ -97,7 +97,6 @@ Last run: **2026-12-22T14:25:10Z** · Errors: **0**
 | [Booster Extension](https://wordpress.org/plugins/booster-extension/) | 6000+ | 2024-04-26T04:40:00Z | 6.5.15 | No updates ≥730 days | OK |
 | [Delete Me](https://wordpress.org/plugins/delete-me/) | 6000+ | 2024-06-02T14:24:00Z | 6.5.15 | No updates ≥730 days | OK |
 | [Easy Add Thumbnail](https://wordpress.org/plugins/easy-add-thumbnail/) | 6000+ | 2023-10-05T16:22:00Z | 6.3.15 | No updates ≥730 days | OK |
-| [Gutenberg Blocks Library &amp; Toolkit – Editor Plus](https://wordpress.org/plugins/editorplus/) | 6000+ | 2023-11-09T08:21:00Z | 6.4.15 | No updates ≥730 days | OK |
 | [FAQ Schema For Pages And Posts](https://wordpress.org/plugins/faq-schema-for-pages-and-posts/) | 6000+ | 2022-02-21T20:46:00Z | 5.9.21 | No updates ≥730 days | OK |
 | [jQuery Manager for WordPress](https://wordpress.org/plugins/jquery-manager/) | 6000+ | 2020-07-20T11:07:00Z | 5.5.25 | No updates ≥730 days | OK |
 | [Simple Iframe](https://wordpress.org/plugins/simple-iframe/) | 6000+ | 2024-06-09T19:35:00Z | 6.6.0 | No updates ≥730 days | OK |
@@ -106,7 +105,8 @@ Last run: **2026-12-22T14:25:10Z** · Errors: **0**
 | [Allow Webp image](https://wordpress.org/plugins/allow-webp-image/) | 5000+ | 2022-01-31T06:48:00Z | 5.9.21 | No updates ≥730 days | OK |
 | [Čeština: zalomení řádků](https://wordpress.org/plugins/cestina-zalomeni-radku/) | 5000+ | 2023-03-27T12:31:00Z | 6.1.17 | No updates ≥730 days | OK |
 | [DCO Comment Attachment](https://wordpress.org/plugins/dco-comment-attachment/) | 5000+ (hist.) | 2022-10-02T22:41:00Z | 6.0.19 | Closed | OK |
-| [Duplicate Pages, Posts and CPT](https://wordpress.org/plugins/duplicate-pages-posts/) | 5000+ | 2024-06-13T15:43:00Z | 6.5.15 | No updates ≥730 days | OK |
+| [Duplicate Pages, Posts and CPT](https://wordpress.org/plugins/duplicate-pages-posts/) | 5000+ | 2026-12-22T16:46:00Z | 7.2 | Updated within 730 days | OK |
+| [Gutenberg Blocks Library &amp; Toolkit – Editor Plus](https://wordpress.org/plugins/editorplus/) | 5000+ | 2023-11-09T08:21:00Z | 6.4.15 | No updates ≥730 days | OK |
 | [Embed Google Fonts](https://wordpress.org/plugins/embed-google-fonts/) | 5000+ | 2024-05-02T08:28:00Z | 6.5.15 | No updates ≥730 days | OK |
 | [Link Juice Optimizer](https://wordpress.org/plugins/link-juice-optimizer/) | 5000+ | 2024-01-16T18:16:00Z | 6.4.15 | No updates ≥730 days | OK |
 | [Native Lazyload](https://wordpress.org/plugins/native-lazyload/) | 5000+ | 2019-12-06T16:56:00Z | 5.3.28 | No updates ≥730 days | OK |
@@ -224,7 +224,7 @@ Last run: **2026-12-22T14:25:10Z** · Errors: **0**
 | [Webflow Pages](https://wordpress.org/plugins/webflow-pages/) | 2000+ | 2024-11-13T09:22:00Z | 6.6.12 | No updates ≥730 days | OK |
 | [Widgets for WooCommerce Products on Elementor](https://wordpress.org/plugins/woo-products-widgets-for-elementor/) | 2000+ | 2024-10-14T12:14:00Z | 6.6.12 | No updates ≥730 days | OK |
 | [WP and Divi Icons](https://wordpress.org/plugins/wp-and-divi-icons/) | 2000+ | 2024-08-15T22:59:00Z | 6.6.12 | No updates ≥730 days | OK |
-| [Admin Bar User Switching](https://wordpress.org/plugins/admin-bar-user-switching/) | 1000+ | 2022-05-24T09:29:00Z | 6.0.19 | No updates ≥730 days | OK |
+| [Admin Bar User Switching – Switch User &amp; Login as User](https://wordpress.org/plugins/admin-bar-user-switching/) | 1000+ | 2026-12-23T12:38:00Z | 7.2 | Updated within 730 days | OK |
 | [Disable Recaptcha – CF7](https://wordpress.org/plugins/disable-recaptcha-cf7/) | 1000+ | 2022-11-18T12:48:00Z | 6.1.17 | No updates ≥730 days | OK |
 | [Ilmenite Cookie Consent](https://wordpress.org/plugins/ilmenite-cookie-consent/) | 1000+ | 2024-02-04T13:44:00Z | 6.4.15 | No updates ≥730 days | OK |
 | [Brilliant Web-to-Lead for Salesforce](https://wordpress.org/plugins/salesforce-wordpress-to-lead/) | 1000+ | 2022-02-24T19:37:00Z | 5.9.21 | No updates ≥730 days | OK |

@@ -19,7 +19,7 @@ Categorías automáticas orientativas / Heuristic categories, not reviewed.
 <a id="commerce"></a>
 ## E-commerce
 
-Last run: **2026-12-23T14:06:14Z** · Errors: **0**
+Last run: **2026-12-24T14:08:38Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -47,7 +47,7 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="forms"></a>
 ## Forms
 
-Last run: **2026-12-23T14:06:14Z** · Errors: **0**
+Last run: **2026-12-24T14:08:38Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -75,7 +75,7 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="seo"></a>
 ## SEO & analytics
 
-Last run: **2026-12-23T14:06:14Z** · Errors: **0**
+Last run: **2026-12-24T14:08:38Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -105,7 +105,7 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="security"></a>
 ## Security & access
 
-Last run: **2026-12-23T14:06:14Z** · Errors: **0**
+Last run: **2026-12-24T14:08:38Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -139,15 +139,15 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="backup"></a>
 ## Backup & migration
 
-Last run: **2026-12-23T14:06:14Z** · Errors: **0**
+Last run: **2026-12-24T14:08:38Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
 | [Add From Server](https://wordpress.org/plugins/add-from-server/) | 50000+ | 2020-12-11T07:32:00Z | 5.5.25 | No updates ≥730 days | OK |
-| [Export Media Library](https://wordpress.org/plugins/export-media-library/) | 30000+ | 2026-12-21T21:40:00Z | 7.2 | Updated within 730 days | OK |
+| [Export Media Library](https://wordpress.org/plugins/export-media-library/) | 30000+ | 2026-12-23T17:03:00Z | 7.2 | Updated within 730 days | OK |
 | [Cyclone Demo Importer](https://wordpress.org/plugins/cyclone-demo-importer/) | 9000+ | 2024-06-18T09:59:00Z | 6.5.15 | No updates ≥730 days | OK |
 | [Template Kit – Export](https://wordpress.org/plugins/template-kit-export/) | 7000+ | 2024-08-01T01:44:00Z | 6.5.15 | No updates ≥730 days | OK |
-| [Duplicate Pages, Posts and CPT](https://wordpress.org/plugins/duplicate-pages-posts/) | 5000+ | 2026-12-22T16:46:00Z | 7.2 | Updated within 730 days | OK |
+| [Duplicate Pages, Posts and CPT](https://wordpress.org/plugins/duplicate-pages-posts/) | 5000+ | 2026-12-23T19:14:00Z | 7.2 | Updated within 730 days | OK |
 | [Sparkle Demo Importer](https://wordpress.org/plugins/sparkle-demo-importer/) | 4000+ | 2024-06-20T05:11:00Z | 6.2.16 | No updates ≥730 days | OK |
 | [Duplicate Taxonomy Term](https://wordpress.org/plugins/duplicate-term/) | 2000+ | 2023-04-09T12:22:00Z | 6.2.16 | No updates ≥730 days | OK |
 | [EnvoThemes Demo Import](https://wordpress.org/plugins/envothemes-demo-import/) | 2000+ | 2022-12-09T12:24:00Z | 6.1.17 | No updates ≥730 days | OK |
@@ -163,7 +163,7 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="performance"></a>
 ## Performance
 
-Last run: **2026-12-23T14:06:14Z** · Errors: **0**
+Last run: **2026-12-24T14:08:38Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -184,13 +184,13 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="media"></a>
 ## Media
 
-Last run: **2026-12-23T14:06:14Z** · Errors: **0**
+Last run: **2026-12-24T14:08:38Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
 | [Enhanced Media Library](https://wordpress.org/plugins/enhanced-media-library/) | 60000+ | 2024-07-15T14:07:00Z | 6.5.15 | No updates ≥730 days | OK |
 | [Add From Server](https://wordpress.org/plugins/add-from-server/) | 50000+ | 2020-12-11T07:32:00Z | 5.5.25 | No updates ≥730 days | OK |
-| [Export Media Library](https://wordpress.org/plugins/export-media-library/) | 30000+ | 2026-12-21T21:40:00Z | 7.2 | Updated within 730 days | OK |
+| [Export Media Library](https://wordpress.org/plugins/export-media-library/) | 30000+ | 2026-12-23T17:03:00Z | 7.2 | Updated within 730 days | OK |
 | [Increase Maximum Upload File Size](https://wordpress.org/plugins/upload-max-file-size/) | 30000+ | 2023-08-14T06:49:00Z | 5.8.20 | No updates ≥730 days | OK |
 | [Multiple Post Thumbnails](https://wordpress.org/plugins/multiple-post-thumbnails/) | 10000+ | 2018-11-26T18:32:00Z | 5.0.32 | No updates ≥730 days | OK |
 | [Video User Manuals](https://wordpress.org/plugins/video-user-manuals/) | 10000+ | 2019-06-02T17:27:00Z | 5.1.29 | No updates ≥730 days | OK |
@@ -229,12 +229,12 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="design"></a>
 ## Design & editing
 
-Last run: **2026-12-23T14:06:14Z** · Errors: **0**
+Last run: **2026-12-24T14:08:38Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
-| [Widget CSS Classes](https://wordpress.org/plugins/widget-css-classes/) | 80000+ | 2024-11-12T00:16:00Z | 6.7.12 | No updates ≥730 days | OK |
 | [Fixed Widget and Sticky Elements for WordPress](https://wordpress.org/plugins/q2w3-fixed-widget/) | 70000+ | 2023-03-30T07:15:00Z | 6.2.16 | No updates ≥730 days | OK |
+| [Widget CSS Classes](https://wordpress.org/plugins/widget-css-classes/) | 70000+ | 2024-11-12T00:16:00Z | 6.7.12 | No updates ≥730 days | OK |
 | [Disable Google Fonts](https://wordpress.org/plugins/disable-google-fonts/) | 30000+ | 2019-02-24T21:01:00Z | 5.1.29 | No updates ≥730 days | OK |
 | [Gutenberg Block Editor Toolkit – EditorsKit](https://wordpress.org/plugins/block-options/) | 20000+ (hist.) | 2024-05-28T12:30:00Z | 6.5.14 | Closed | OK |
 | [Change WordPress Login Logo](https://wordpress.org/plugins/change-login-logo/) | 20000+ | 2024-07-31T06:16:00Z | 6.6.12 | No updates ≥730 days | OK |
@@ -256,10 +256,10 @@ Last run: **2026-12-23T14:06:14Z** · Errors: **0**
 | [Elementor Blocks for Gutenberg](https://wordpress.org/plugins/block-builder/) | 9000+ | 2024-11-26T16:23:00Z | 6.7.12 | No updates ≥730 days | OK |
 | [Toggle wpautop](https://wordpress.org/plugins/toggle-wpautop/) | 9000+ | 2021-04-07T13:35:00Z | 5.7.22 | No updates ≥730 days | OK |
 | [AH Display Widgets](https://wordpress.org/plugins/ah-display-widgets/) | 8000+ | 2018-10-29T18:53:00Z | 5.0.32 | No updates ≥730 days | OK |
-| [Algori PDF Viewer](https://wordpress.org/plugins/algori-pdf-viewer/) | 7000+ | 2024-11-07T12:50:00Z | 6.6.12 | No updates ≥730 days | OK |
 | [Classic Menu Block](https://wordpress.org/plugins/classic-menu-block/) | 7000+ | 2024-04-24T18:39:00Z | 6.5.15 | No updates ≥730 days | OK |
 | [Sinatra Core](https://wordpress.org/plugins/sinatra-core/) | 7000+ | 2023-08-30T18:02:00Z | 6.3.15 | No updates ≥730 days | OK |
 | [Template Kit – Export](https://wordpress.org/plugins/template-kit-export/) | 7000+ | 2024-08-01T01:44:00Z | 6.5.15 | No updates ≥730 days | OK |
+| [Algori PDF Viewer](https://wordpress.org/plugins/algori-pdf-viewer/) | 6000+ | 2024-11-07T12:50:00Z | 6.6.12 | No updates ≥730 days | OK |
 | [Simple Iframe](https://wordpress.org/plugins/simple-iframe/) | 6000+ | 2024-06-09T19:35:00Z | 6.6.0 | No updates ≥730 days | OK |
 | [Gutenberg Blocks Library &amp; Toolkit – Editor Plus](https://wordpress.org/plugins/editorplus/) | 5000+ | 2023-11-09T08:21:00Z | 6.4.15 | No updates ≥730 days | OK |
 | [Embed Google Fonts](https://wordpress.org/plugins/embed-google-fonts/) | 5000+ | 2024-05-02T08:28:00Z | 6.5.15 | No updates ≥730 days | OK |
@@ -272,7 +272,7 @@ Last run: **2026-12-23T14:06:14Z** · Errors: **0**
 | [Icon Widget](https://wordpress.org/plugins/icon-widget/) | 4000+ | 2024-04-10T12:35:00Z | 6.5.15 | No updates ≥730 days | OK |
 | [JetGridBuilder — Grid Builder for Elementor and Gutenberg](https://wordpress.org/plugins/jetgridbuilder/) | 4000+ | 2024-11-29T13:42:00Z | 6.7.12 | No updates ≥730 days | OK |
 | [PageSpeed Ninja – Cache, Minify, Defer CSS JavaScript, Critical CSS, Optimize Images, Convert WebP](https://wordpress.org/plugins/psn-pagespeed-ninja/) | 4000+ | 2024-09-26T12:19:00Z | 6.6.12 | No updates ≥730 days | OK |
-| [Remove noreferrer](https://wordpress.org/plugins/remove-noreferrer/) | 4000+ | 2021-01-04T11:56:00Z | 5.6.24 | No updates ≥730 days | OK |
+| [Remove Noreferrer](https://wordpress.org/plugins/remove-noreferrer/) | 4000+ | 2026-12-24T13:12:00Z | 7.2 | Updated within 730 days | OK |
 | [Reusable Content Blocks](https://wordpress.org/plugins/reusable-content-blocks/) | 4000+ | 2023-01-30T16:53:00Z | 6.1.17 | No updates ≥730 days | OK |
 | [Turn Rank Math FAQ Block to Accordion](https://wordpress.org/plugins/turn-rank-math-faq-block-to-accordion/) | 4000+ | 2024-05-21T21:17:00Z | 6.5.15 | No updates ≥730 days | OK |
 | [Animentor – Lottie &amp; Bodymovin for Elementor](https://wordpress.org/plugins/animentor-lottie-bodymovin-elementor/) | 3000+ | 2021-01-29T18:53:00Z | 5.6.24 | No updates ≥730 days | OK |
@@ -308,7 +308,7 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="communication"></a>
 ## Communication
 
-Last run: **2026-12-23T14:06:14Z** · Errors: **0**
+Last run: **2026-12-24T14:08:38Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -342,7 +342,7 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="administration"></a>
 ## Administration
 
-Last run: **2026-12-23T14:06:14Z** · Errors: **0**
+Last run: **2026-12-24T14:08:38Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -372,7 +372,7 @@ Full metadata, verification dates and public closure reasons: [JSON](data/plugin
 <a id="other"></a>
 ## Unclassified
 
-Last run: **2026-12-23T14:06:14Z** · Errors: **0**
+Last run: **2026-12-24T14:08:38Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|

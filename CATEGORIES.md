@@ -19,11 +19,11 @@ Categorías automáticas orientativas / Heuristic categories, not reviewed.
 <a id="commerce"></a>
 ## Comercio electrónico
 
-Última consulta: **2026-12-25T14:06:29Z** · Errores: **0**
+Última consulta: **2026-12-26T13:29:34Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
-| [Brazilian Market on WooCommerce](https://wordpress.org/plugins/woocommerce-extra-checkout-fields-for-brazil/) | 60000+ | 2024-02-17T19:14:00Z | 6.4.15 | Sin actualizar ≥730 días | OK |
+| [Brazilian Market on WooCommerce](https://wordpress.org/plugins/woocommerce-extra-checkout-fields-for-brazil/) | 60000+ | 2026-12-26T05:13:00Z | 7.2 | Actualizado hace <730 días | OK |
 | [MAS Brands for WooCommerce](https://wordpress.org/plugins/mas-woocommerce-brands/) | 10000+ | 2026-12-23T08:48:00Z | 7.2 | Actualizado hace <730 días | OK |
 | [Search by SKU for Woocommerce](https://wordpress.org/plugins/search-by-sku-for-woocommerce/) | 10000+ | 2021-07-16T14:46:00Z | 5.7.22 | Sin actualizar ≥730 días | OK |
 | [Qty Increment Buttons for WooCommerce](https://wordpress.org/plugins/qty-increment-buttons-for-woocommerce/) | 8000+ | 2020-08-21T12:24:00Z | 5.5.25 | Sin actualizar ≥730 días | OK |
@@ -47,7 +47,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="forms"></a>
 ## Formularios
 
-Última consulta: **2026-12-25T14:06:29Z** · Errores: **0**
+Última consulta: **2026-12-26T13:29:34Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -75,7 +75,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="seo"></a>
 ## SEO y analítica
 
-Última consulta: **2026-12-25T14:06:29Z** · Errores: **0**
+Última consulta: **2026-12-26T13:29:34Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -105,7 +105,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="security"></a>
 ## Seguridad y acceso
 
-Última consulta: **2026-12-25T14:06:29Z** · Errores: **0**
+Última consulta: **2026-12-26T13:29:34Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -139,7 +139,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="backup"></a>
 ## Copias y migración
 
-Última consulta: **2026-12-25T14:06:29Z** · Errores: **0**
+Última consulta: **2026-12-26T13:29:34Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -163,7 +163,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="performance"></a>
 ## Rendimiento
 
-Última consulta: **2026-12-25T14:06:29Z** · Errores: **0**
+Última consulta: **2026-12-26T13:29:34Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -184,7 +184,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="media"></a>
 ## Multimedia
 
-Última consulta: **2026-12-25T14:06:29Z** · Errores: **0**
+Última consulta: **2026-12-26T13:29:34Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -229,7 +229,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="design"></a>
 ## Diseño y edición
 
-Última consulta: **2026-12-25T14:06:29Z** · Errores: **0**
+Última consulta: **2026-12-26T13:29:34Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -254,8 +254,8 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 | [WP Font Awesome](https://wordpress.org/plugins/wp-font-awesome/) | 10000+ | 2024-07-09T06:56:00Z | 6.6.12 | Sin actualizar ≥730 días | OK |
 | [WP Tab Widget](https://wordpress.org/plugins/wp-tab-widget/) | 10000+ | 2022-01-26T08:12:00Z | 5.9.21 | Sin actualizar ≥730 días | OK |
 | [Toggle wpautop](https://wordpress.org/plugins/toggle-wpautop/) | 9000+ | 2021-04-07T13:35:00Z | 5.7.22 | Sin actualizar ≥730 días | OK |
-| [AH Display Widgets](https://wordpress.org/plugins/ah-display-widgets/) | 8000+ | 2018-10-29T18:53:00Z | 5.0.32 | Sin actualizar ≥730 días | OK |
 | [Elementor Blocks for Gutenberg](https://wordpress.org/plugins/block-builder/) | 8000+ | 2024-11-26T16:23:00Z | 6.7.12 | Sin actualizar ≥730 días | OK |
+| [AH Display Widgets](https://wordpress.org/plugins/ah-display-widgets/) | 7000+ | 2018-10-29T18:53:00Z | 5.0.32 | Sin actualizar ≥730 días | OK |
 | [Classic Menu Block](https://wordpress.org/plugins/classic-menu-block/) | 7000+ | 2024-04-24T18:39:00Z | 6.5.15 | Sin actualizar ≥730 días | OK |
 | [Sinatra Core](https://wordpress.org/plugins/sinatra-core/) | 7000+ | 2023-08-30T18:02:00Z | 6.3.15 | Sin actualizar ≥730 días | OK |
 | [Template Kit – Export](https://wordpress.org/plugins/template-kit-export/) | 7000+ | 2024-08-01T01:44:00Z | 6.5.15 | Sin actualizar ≥730 días | OK |
@@ -308,7 +308,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="communication"></a>
 ## Comunicación
 
-Última consulta: **2026-12-25T14:06:29Z** · Errores: **0**
+Última consulta: **2026-12-26T13:29:34Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -342,7 +342,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="administration"></a>
 ## Administración
 
-Última consulta: **2026-12-25T14:06:29Z** · Errores: **0**
+Última consulta: **2026-12-26T13:29:34Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -372,7 +372,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 <a id="other"></a>
 ## Sin clasificar
 
-Última consulta: **2026-12-25T14:06:29Z** · Errores: **0**
+Última consulta: **2026-12-26T13:29:34Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -407,7 +407,6 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 | [Subtitles](https://wordpress.org/plugins/subtitles/) | 3000+ | 2017-08-29T03:15:00Z | 4.8.35 | Sin actualizar ≥730 días | OK |
 | [Travel Agency Companion – Create Tour &amp; Travel Website Using WP Travel Engine](https://wordpress.org/plugins/travel-agency-companion/) | 3000+ | 2024-11-21T11:17:00Z | 6.7.12 | Sin actualizar ≥730 días | OK |
 | [Ultimate Member – Online Users](https://wordpress.org/plugins/um-online/) | 3000+ | 2026-11-25T12:28:00Z | 7.1.5 | Actualizado hace <730 días | OK |
-| [WPGatsby](https://wordpress.org/plugins/wp-gatsby/) | 3000+ | 2022-05-04T18:24:00Z | 5.9.21 | Sin actualizar ≥730 días | OK |
 | [ACF: Rus-To-Lat](https://wordpress.org/plugins/acf-rus-to-lat/) | 2000+ | 2018-11-19T09:30:00Z | 5.0.0 | Sin actualizar ≥730 días | OK |
 | [Add Polylang support for Customizer](https://wordpress.org/plugins/add-polylang-support-for-customizer/) | 2000+ | 2023-01-04T16:37:00Z | 6.1.17 | Sin actualizar ≥730 días | OK |
 | [Advanced Post Excerpt](https://wordpress.org/plugins/advanced-post-excerpt/) | 2000+ | 2023-12-18T23:47:00Z | 6.4.15 | Sin actualizar ≥730 días | OK |
@@ -424,6 +423,7 @@ Datos completos, fechas de verificación y motivos públicos de cierre: [JSON](d
 | [Themeflection Numbers – Number Counter and Animated Numbers](https://wordpress.org/plugins/tf-numbers-number-counter-animaton/) | 2000+ | 2024-11-21T07:00:00Z | 6.7.12 | Sin actualizar ≥730 días | OK |
 | [Webflow Pages](https://wordpress.org/plugins/webflow-pages/) | 2000+ | 2024-11-13T09:22:00Z | 6.6.12 | Sin actualizar ≥730 días | OK |
 | [WP and Divi Icons](https://wordpress.org/plugins/wp-and-divi-icons/) | 2000+ | 2024-08-15T22:59:00Z | 6.6.12 | Sin actualizar ≥730 días | OK |
+| [WPGatsby](https://wordpress.org/plugins/wp-gatsby/) | 2000+ | 2022-05-04T18:24:00Z | 5.9.21 | Sin actualizar ≥730 días | OK |
 
 ¹ Cifras publicadas por WordPress.org, no conteos exactos. Hist.: último valor conocido, no actual.
 ² Declaración del autor; no hemos probado esa compatibilidad.

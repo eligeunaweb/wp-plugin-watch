@@ -13,7 +13,7 @@ Expanded catalogue: discovery among the first 5,000 popular results, with at lea
 
 <!-- WATCH:START -->
 
-Last run: **2026-12-26T13:29:34Z** · Errors: **0**
+Last run: **2026-12-27T13:43:01Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -69,13 +69,13 @@ Last run: **2026-12-26T13:29:34Z** · Errors: **0**
 | [ACF Theme Code for Advanced Custom Fields](https://wordpress.org/plugins/acf-theme-code/) | 9000+ | 2023-11-28T01:28:00Z | 6.4.15 | No updates ≥730 days | OK |
 | [Cyclone Demo Importer](https://wordpress.org/plugins/cyclone-demo-importer/) | 9000+ | 2024-06-18T09:59:00Z | 6.5.15 | No updates ≥730 days | OK |
 | [Toggle wpautop](https://wordpress.org/plugins/toggle-wpautop/) | 9000+ | 2021-04-07T13:35:00Z | 5.7.22 | No updates ≥730 days | OK |
-| [WP Change Default From Email](https://wordpress.org/plugins/wp-change-default-from-email/) | 9000+ | 2024-06-23T09:13:00Z | 6.5.15 | No updates ≥730 days | OK |
 | [Elementor Blocks for Gutenberg](https://wordpress.org/plugins/block-builder/) | 8000+ | 2024-11-26T16:23:00Z | 6.7.12 | No updates ≥730 days | OK |
 | [Bulk Move](https://wordpress.org/plugins/bulk-move/) | 8000+ | 2024-01-28T17:08:00Z | 6.4.15 | No updates ≥730 days | OK |
 | [Delete Pending Comments](https://wordpress.org/plugins/delete-pending-comments/) | 8000+ | 2024-01-28T17:10:00Z | 6.4.15 | No updates ≥730 days | OK |
 | [Qty Increment Buttons for WooCommerce](https://wordpress.org/plugins/qty-increment-buttons-for-woocommerce/) | 8000+ | 2020-08-21T12:24:00Z | 5.5.25 | No updates ≥730 days | OK |
 | [Simple Post Type Permalinks](https://wordpress.org/plugins/simple-post-type-permalinks/) | 8000+ | 2019-06-04T22:43:00Z | 5.2.31 | No updates ≥730 days | OK |
 | [Taxonomy Images](https://wordpress.org/plugins/taxonomy-images/) | 8000+ | 2024-02-15T18:12:00Z | 6.4.15 | No updates ≥730 days | OK |
+| [WP Change Default From Email](https://wordpress.org/plugins/wp-change-default-from-email/) | 8000+ | 2024-06-23T09:13:00Z | 6.5.15 | No updates ≥730 days | OK |
 | [Disable Comments](https://wordpress.org/plugins/wpsimpletools-disable-comments/) | 8000+ | 2021-04-14T12:52:00Z | 5.7.22 | No updates ≥730 days | OK |
 | [AH Display Widgets](https://wordpress.org/plugins/ah-display-widgets/) | 7000+ | 2018-10-29T18:53:00Z | 5.0.32 | No updates ≥730 days | OK |
 | [Ajax Cart AutoUpdate for WooCommerce](https://wordpress.org/plugins/ajax-cart-autoupdate-for-woocommerce/) | 7000+ | 2021-03-30T21:37:00Z | 5.7.22 | No updates ≥730 days | OK |
@@ -144,11 +144,12 @@ Last run: **2026-12-26T13:29:34Z** · Errors: **0**
 | [PageSpeed Ninja – Cache, Minify, Defer CSS JavaScript, Critical CSS, Optimize Images, Convert WebP](https://wordpress.org/plugins/psn-pagespeed-ninja/) | 4000+ | 2024-09-26T12:19:00Z | 6.6.12 | No updates ≥730 days | OK |
 | [Remove Noreferrer](https://wordpress.org/plugins/remove-noreferrer/) | 4000+ | 2026-12-24T13:12:00Z | 7.2 | Updated within 730 days | OK |
 | [Reusable Content Blocks](https://wordpress.org/plugins/reusable-content-blocks/) | 4000+ | 2023-01-30T16:53:00Z | 6.1.17 | No updates ≥730 days | OK |
-| [Rocket Maintenance Mode &amp; Coming Soon Page](https://wordpress.org/plugins/rocket-maintenance-mode/) | 4000+ | 2024-03-18T11:48:00Z | 6.4.15 | No updates ≥730 days | OK |
 | [Sparkle Demo Importer](https://wordpress.org/plugins/sparkle-demo-importer/) | 4000+ | 2024-06-20T05:11:00Z | 6.2.16 | No updates ≥730 days | OK |
 | [Turn Rank Math FAQ Block to Accordion](https://wordpress.org/plugins/turn-rank-math-faq-block-to-accordion/) | 4000+ | 2024-05-21T21:17:00Z | 6.5.15 | No updates ≥730 days | OK |
 | [Wppao Sitemap](https://wordpress.org/plugins/wppao-sitemap/) | 4000+ | 2020-05-26T09:55:00Z | 5.4.26 | No updates ≥730 days | OK |
+| [Algori 360 Image](https://wordpress.org/plugins/360-image/) | 3000+ | 2024-12-24T08:50:00Z | 6.7.12 | No updates ≥730 days | OK |
 | [Animentor – Lottie &amp; Bodymovin for Elementor](https://wordpress.org/plugins/animentor-lottie-bodymovin-elementor/) | 3000+ | 2021-01-29T18:53:00Z | 5.6.24 | No updates ≥730 days | OK |
+| [Before + After Images for Divi](https://wordpress.org/plugins/before-after-images-for-divi/) | 3000+ | 2024-12-21T19:45:00Z | 6.6.12 | No updates ≥730 days | OK |
 | [Gutenberg Block for WooCommerce Product Table](https://wordpress.org/plugins/block-for-woo-product-table/) | 3000+ | 2024-11-13T09:40:00Z | 6.7.12 | No updates ≥730 days | OK |
 | [Block Navigation](https://wordpress.org/plugins/block-navigation/) | 3000+ | 2022-05-19T18:46:00Z | 6.0.19 | No updates ≥730 days | OK |
 | [Block Slider – Responsive Image Slider, Video Slider &amp; Post Slider](https://wordpress.org/plugins/block-slider/) | 3000+ | 2024-02-21T09:46:00Z | 6.4.15 | No updates ≥730 days | OK |
@@ -161,6 +162,7 @@ Last run: **2026-12-26T13:29:34Z** · Errors: **0**
 | [Image Optimizer by 10web – Image Optimizer and Compression plugin](https://wordpress.org/plugins/image-optimizer-wd/) | 3000+ | 2024-11-13T12:02:00Z | 6.7.12 | No updates ≥730 days | OK |
 | [Leadster](https://wordpress.org/plugins/leadster-marketing-conversacional/) | 3000+ | 2024-11-26T14:07:00Z | 6.7.12 | No updates ≥730 days | OK |
 | [oEmbed Plus](https://wordpress.org/plugins/oembed-plus/) | 3000+ | 2021-07-15T10:24:00Z | 5.6.24 | No updates ≥730 days | OK |
+| [Rocket Maintenance Mode &amp; Coming Soon Page](https://wordpress.org/plugins/rocket-maintenance-mode/) | 3000+ | 2024-03-18T11:48:00Z | 6.4.15 | No updates ≥730 days | OK |
 | [Save with keyboard](https://wordpress.org/plugins/save-with-keyboard/) | 3000+ | 2018-11-03T08:57:00Z | 5.0.32 | No updates ≥730 days | OK |
 | [Security Headers](https://wordpress.org/plugins/security-headers/) | 3000+ | 2019-02-26T16:39:00Z | 5.1.29 | No updates ≥730 days | OK |
 | [Matterport Shortcode](https://wordpress.org/plugins/shortcode-gallery-for-matterport-showcase/) | 3000+ | 2024-06-06T18:46:00Z | 6.5.15 | No updates ≥730 days | OK |

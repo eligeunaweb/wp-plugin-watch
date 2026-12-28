@@ -13,7 +13,7 @@ Expanded catalogue: discovery among the first 5,000 popular results, with at lea
 
 <!-- WATCH:START -->
 
-Last run: **2026-12-27T13:43:01Z** · Errors: **0**
+Last run: **2026-12-28T16:59:49Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -71,7 +71,6 @@ Last run: **2026-12-27T13:43:01Z** · Errors: **0**
 | [Toggle wpautop](https://wordpress.org/plugins/toggle-wpautop/) | 9000+ | 2021-04-07T13:35:00Z | 5.7.22 | No updates ≥730 days | OK |
 | [Elementor Blocks for Gutenberg](https://wordpress.org/plugins/block-builder/) | 8000+ | 2024-11-26T16:23:00Z | 6.7.12 | No updates ≥730 days | OK |
 | [Bulk Move](https://wordpress.org/plugins/bulk-move/) | 8000+ | 2024-01-28T17:08:00Z | 6.4.15 | No updates ≥730 days | OK |
-| [Delete Pending Comments](https://wordpress.org/plugins/delete-pending-comments/) | 8000+ | 2024-01-28T17:10:00Z | 6.4.15 | No updates ≥730 days | OK |
 | [Qty Increment Buttons for WooCommerce](https://wordpress.org/plugins/qty-increment-buttons-for-woocommerce/) | 8000+ | 2020-08-21T12:24:00Z | 5.5.25 | No updates ≥730 days | OK |
 | [Simple Post Type Permalinks](https://wordpress.org/plugins/simple-post-type-permalinks/) | 8000+ | 2019-06-04T22:43:00Z | 5.2.31 | No updates ≥730 days | OK |
 | [Taxonomy Images](https://wordpress.org/plugins/taxonomy-images/) | 8000+ | 2024-02-15T18:12:00Z | 6.4.15 | No updates ≥730 days | OK |
@@ -81,6 +80,7 @@ Last run: **2026-12-27T13:43:01Z** · Errors: **0**
 | [Ajax Cart AutoUpdate for WooCommerce](https://wordpress.org/plugins/ajax-cart-autoupdate-for-woocommerce/) | 7000+ | 2021-03-30T21:37:00Z | 5.7.22 | No updates ≥730 days | OK |
 | [CHL-Change HTML Lang](https://wordpress.org/plugins/chl-change-html-lang/) | 7000+ | 2024-05-17T17:46:00Z | 6.6.12 | No updates ≥730 days | OK |
 | [Classic Menu Block](https://wordpress.org/plugins/classic-menu-block/) | 7000+ | 2024-04-24T18:39:00Z | 6.5.15 | No updates ≥730 days | OK |
+| [Delete Pending Comments](https://wordpress.org/plugins/delete-pending-comments/) | 7000+ | 2024-01-28T17:10:00Z | 6.4.15 | No updates ≥730 days | OK |
 | [Get the Image](https://wordpress.org/plugins/get-the-image/) | 7000+ | 2017-11-28T06:44:00Z | 4.8.35 | No updates ≥730 days | OK |
 | [HBAgency](https://wordpress.org/plugins/hbagency/) | 7000+ | 2024-12-10T10:33:00Z | 6.6.12 | No updates ≥730 days | OK |
 | [International Telephone Input for Contact Form 7](https://wordpress.org/plugins/international-telephone-input-for-contact-form-7/) | 7000+ | 2022-02-21T04:53:00Z | 5.9.21 | No updates ≥730 days | OK |
@@ -105,7 +105,6 @@ Last run: **2026-12-27T13:43:01Z** · Errors: **0**
 | [Allow Webp image](https://wordpress.org/plugins/allow-webp-image/) | 5000+ | 2022-01-31T06:48:00Z | 5.9.21 | No updates ≥730 days | OK |
 | [Čeština: zalomení řádků](https://wordpress.org/plugins/cestina-zalomeni-radku/) | 5000+ | 2023-03-27T12:31:00Z | 6.1.17 | No updates ≥730 days | OK |
 | [DCO Comment Attachment](https://wordpress.org/plugins/dco-comment-attachment/) | 5000+ (hist.) | 2022-10-02T22:41:00Z | 6.0.19 | Closed | OK |
-| [Duplicate Pages, Posts and CPT](https://wordpress.org/plugins/duplicate-pages-posts/) | 5000+ | 2026-12-23T19:14:00Z | 7.2 | Updated within 730 days | OK |
 | [Gutenberg Blocks Library &amp; Toolkit – Editor Plus](https://wordpress.org/plugins/editorplus/) | 5000+ | 2023-11-09T08:21:00Z | 6.4.15 | No updates ≥730 days | OK |
 | [Embed Google Fonts](https://wordpress.org/plugins/embed-google-fonts/) | 5000+ | 2024-05-02T08:28:00Z | 6.5.15 | No updates ≥730 days | OK |
 | [Link Juice Optimizer](https://wordpress.org/plugins/link-juice-optimizer/) | 5000+ | 2024-01-16T18:16:00Z | 6.4.15 | No updates ≥730 days | OK |
@@ -131,6 +130,7 @@ Last run: **2026-12-27T13:43:01Z** · Errors: **0**
 | [Custom links in Elementor Image Carousel](https://wordpress.org/plugins/custom-links-in-elementor-image-carousel/) | 4000+ | 2022-11-09T21:57:00Z | 6.1.17 | No updates ≥730 days | OK |
 | [DCO Insert Analytics Code](https://wordpress.org/plugins/dco-insert-analytics-code/) | 4000+ | 2021-07-28T12:29:00Z | 5.8.20 | No updates ≥730 days | OK |
 | [Disable New User Notification Emails](https://wordpress.org/plugins/disable-new-user-notifications/) | 4000+ | 2021-07-19T04:46:00Z | 5.8.20 | No updates ≥730 days | OK |
+| [Duplicate Pages, Posts and CPT](https://wordpress.org/plugins/duplicate-pages-posts/) | 4000+ | 2026-12-23T19:14:00Z | 7.2 | Updated within 730 days | OK |
 | [Embed Code – Headers &amp; Footers by DesignBombs](https://wordpress.org/plugins/embed-code/) | 4000+ | 2021-08-04T08:03:00Z | 5.8.20 | No updates ≥730 days | OK |
 | [Find My Blocks – Locate blocks on your site](https://wordpress.org/plugins/find-my-blocks/) | 4000+ | 2024-11-13T09:37:00Z | 6.7.12 | No updates ≥730 days | OK |
 | [Google Analytics Opt-Out](https://wordpress.org/plugins/google-analytics-opt-out/) | 4000+ | 2023-06-30T12:37:00Z | 6.2.16 | No updates ≥730 days | OK |

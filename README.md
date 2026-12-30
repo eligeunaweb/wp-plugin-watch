@@ -13,7 +13,7 @@ Expanded catalogue: discovery among the first 5,000 popular results, with at lea
 
 <!-- WATCH:START -->
 
-Last run: **2026-12-29T15:15:29Z** · Errors: **0**
+Last run: **2026-12-30T14:33:52Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -85,7 +85,7 @@ Last run: **2026-12-29T15:15:29Z** · Errors: **0**
 | [HBAgency](https://wordpress.org/plugins/hbagency/) | 7000+ | 2024-12-10T10:33:00Z | 6.6.12 | No updates ≥730 days | OK |
 | [International Telephone Input for Contact Form 7](https://wordpress.org/plugins/international-telephone-input-for-contact-form-7/) | 7000+ | 2022-02-21T04:53:00Z | 5.9.21 | No updates ≥730 days | OK |
 | [Max upload filesize](https://wordpress.org/plugins/max-upload-filesize/) | 7000+ | 2019-12-07T17:15:00Z | 5.3.28 | No updates ≥730 days | OK |
-| [Remove &amp; Disable XML-RPC Pingback](https://wordpress.org/plugins/remove-xmlrpc-pingback-ping/) | 7000+ | 2023-07-24T23:03:00Z | 6.3.15 | No updates ≥730 days | OK |
+| [Remove &amp; Disable XML-RPC Pingback](https://wordpress.org/plugins/remove-xmlrpc-pingback-ping/) | 7000+ | 2026-12-29T17:07:00Z | 7.2 | Updated within 730 days | OK |
 | [ReOrder Posts within Categories](https://wordpress.org/plugins/reorder-post-within-categories/) | 7000+ | 2023-12-08T08:12:00Z | 6.3.0 | No updates ≥730 days | OK |
 | [WP REST API – OAuth 1.0a Server](https://wordpress.org/plugins/rest-api-oauth1/) | 7000+ | 2024-08-05T10:18:00Z | 6.6.12 | No updates ≥730 days | OK |
 | [Sinatra Core](https://wordpress.org/plugins/sinatra-core/) | 7000+ | 2023-08-30T18:02:00Z | 6.3.15 | No updates ≥730 days | OK |
@@ -166,7 +166,6 @@ Last run: **2026-12-29T15:15:29Z** · Errors: **0**
 | [Save with keyboard](https://wordpress.org/plugins/save-with-keyboard/) | 3000+ | 2018-11-03T08:57:00Z | 5.0.32 | No updates ≥730 days | OK |
 | [Security Headers](https://wordpress.org/plugins/security-headers/) | 3000+ | 2019-02-26T16:39:00Z | 5.1.29 | No updates ≥730 days | OK |
 | [Matterport Shortcode](https://wordpress.org/plugins/shortcode-gallery-for-matterport-showcase/) | 3000+ | 2024-06-06T18:46:00Z | 6.5.15 | No updates ≥730 days | OK |
-| [Popular Brand Icons – Simple Icons](https://wordpress.org/plugins/simple-icons/) | 3000+ | 2023-11-20T20:08:00Z | 6.3.15 | No updates ≥730 days | OK |
 | [Simple Keyword to Link](https://wordpress.org/plugins/simple-keyword-to-link/) | 3000+ | 2024-08-21T13:07:00Z | 6.6.12 | No updates ≥730 days | OK |
 | [Static 404](https://wordpress.org/plugins/static-404/) | 3000+ | 2026-11-19T22:11:00Z | 7.1.5 | Updated within 730 days | OK |
 | [Subtitles](https://wordpress.org/plugins/subtitles/) | 3000+ | 2017-08-29T03:15:00Z | 4.8.35 | No updates ≥730 days | OK |
@@ -215,6 +214,7 @@ Last run: **2026-12-29T15:15:29Z** · Errors: **0**
 | [Select and Multi-Select Field for Contact Form 7](https://wordpress.org/plugins/select-multiselect-field-contact-form-7/) | 2000+ | 2019-12-07T06:23:00Z | 5.3.28 | No updates ≥730 days | OK |
 | [Send Images to RSS](https://wordpress.org/plugins/send-images-rss/) | 2000+ | 2020-08-31T21:43:00Z | 5.5.25 | No updates ≥730 days | OK |
 | [Serial Number for Contact Form 7](https://wordpress.org/plugins/serial-number-for-contact-form-7/) | 2000+ | 2023-06-20T03:47:00Z | 6.2.16 | No updates ≥730 days | OK |
+| [Popular Brand Icons – Simple Icons](https://wordpress.org/plugins/simple-icons/) | 2000+ | 2023-11-20T20:08:00Z | 6.3.15 | No updates ≥730 days | OK |
 | [Sp*tify Play Button for WordPress](https://wordpress.org/plugins/spotify-play-button-for-wordpress/) | 2000+ | 2024-11-18T14:27:00Z | 6.7.12 | No updates ≥730 days | OK |
 | [SrbTransLatin – Serbian Latinisation](https://wordpress.org/plugins/srbtranslatin/) | 2000+ | 2023-12-13T10:09:00Z | 6.3.15 | No updates ≥730 days | OK |
 | [StylizedX – Variation Switcher Dark Mode for Full Site Editing (FSE) Themes](https://wordpress.org/plugins/stylizedx/) | 2000+ | 2024-01-23T06:34:00Z | 6.4.15 | No updates ≥730 days | OK |

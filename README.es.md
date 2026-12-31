@@ -13,7 +13,7 @@ Catálogo ampliado: descubrimiento entre los primeros 5.000 resultados populares
 
 <!-- WATCH:START -->
 
-Última consulta: **2026-12-30T14:33:52Z** · Errores: **0**
+Última consulta: **2026-12-31T14:45:02Z** · Errores: **0**
 
 | Plugin | Instalaciones¹ | Última actualización | WP probado² | Estado³ | Consulta |
 |---|---:|---|---|---|---|
@@ -38,7 +38,7 @@ Catálogo ampliado: descubrimiento entre los primeros 5.000 resultados populares
 | [Hide Admin Notices](https://wordpress.org/plugins/hide-admin-notices/) | 20000+ | 2024-02-18T17:52:00Z | 6.4.15 | Sin actualizar ≥730 días | OK |
 | [JetSticky For Elementor](https://wordpress.org/plugins/jetsticky-for-elementor/) | 20000+ | 2023-08-24T07:53:00Z | 6.3.15 | Sin actualizar ≥730 días | OK |
 | [Material Design Icons for Page Builders](https://wordpress.org/plugins/material-design-icons-for-elementor/) | 20000+ | 2024-03-20T12:40:00Z | 6.5.15 | Sin actualizar ≥730 días | OK |
-| [Scripts n Styles](https://wordpress.org/plugins/scripts-n-styles/) | 20000+ | 2023-06-06T19:13:00Z | 6.2.16 | Sin actualizar ≥730 días | OK |
+| [Scripts n Styles](https://wordpress.org/plugins/scripts-n-styles/) | 20000+ | 2026-12-30T20:09:00Z | 7.2 | Actualizado hace <730 días | OK |
 | [Self-Hosted Google Fonts](https://wordpress.org/plugins/selfhost-google-fonts/) | 20000+ | 2018-06-15T05:34:00Z | 4.9.36 | Sin actualizar ≥730 días | OK |
 | [Transients Manager](https://wordpress.org/plugins/transients-manager/) | 20000+ | 2024-10-18T17:06:00Z | 6.6.12 | Sin actualizar ≥730 días | OK |
 | [Ultimate Member – reCAPTCHA](https://wordpress.org/plugins/um-recaptcha/) | 20000+ | 2026-11-25T12:28:00Z | 7.1.5 | Actualizado hace <730 días | OK |
@@ -68,12 +68,12 @@ Catálogo ampliado: descubrimiento entre los primeros 5.000 resultados populares
 | [WP Test Email](https://wordpress.org/plugins/wp-test-email/) | 10000+ | 2024-07-31T06:18:00Z | 6.6.12 | Sin actualizar ≥730 días | OK |
 | [ACF Theme Code for Advanced Custom Fields](https://wordpress.org/plugins/acf-theme-code/) | 9000+ | 2023-11-28T01:28:00Z | 6.4.15 | Sin actualizar ≥730 días | OK |
 | [Cyclone Demo Importer](https://wordpress.org/plugins/cyclone-demo-importer/) | 9000+ | 2024-06-18T09:59:00Z | 6.5.15 | Sin actualizar ≥730 días | OK |
-| [Toggle wpautop](https://wordpress.org/plugins/toggle-wpautop/) | 9000+ | 2021-04-07T13:35:00Z | 5.7.22 | Sin actualizar ≥730 días | OK |
 | [Elementor Blocks for Gutenberg](https://wordpress.org/plugins/block-builder/) | 8000+ | 2024-11-26T16:23:00Z | 6.7.12 | Sin actualizar ≥730 días | OK |
 | [Bulk Move](https://wordpress.org/plugins/bulk-move/) | 8000+ | 2024-01-28T17:08:00Z | 6.4.15 | Sin actualizar ≥730 días | OK |
 | [Qty Increment Buttons for WooCommerce](https://wordpress.org/plugins/qty-increment-buttons-for-woocommerce/) | 8000+ | 2020-08-21T12:24:00Z | 5.5.25 | Sin actualizar ≥730 días | OK |
 | [Simple Post Type Permalinks](https://wordpress.org/plugins/simple-post-type-permalinks/) | 8000+ | 2019-06-04T22:43:00Z | 5.2.31 | Sin actualizar ≥730 días | OK |
 | [Taxonomy Images](https://wordpress.org/plugins/taxonomy-images/) | 8000+ | 2024-02-15T18:12:00Z | 6.4.15 | Sin actualizar ≥730 días | OK |
+| [Toggle wpautop](https://wordpress.org/plugins/toggle-wpautop/) | 8000+ | 2021-04-07T13:35:00Z | 5.7.22 | Sin actualizar ≥730 días | OK |
 | [WP Change Default From Email](https://wordpress.org/plugins/wp-change-default-from-email/) | 8000+ | 2024-06-23T09:13:00Z | 6.5.15 | Sin actualizar ≥730 días | OK |
 | [Disable Comments](https://wordpress.org/plugins/wpsimpletools-disable-comments/) | 8000+ | 2021-04-14T12:52:00Z | 5.7.22 | Sin actualizar ≥730 días | OK |
 | [AH Display Widgets](https://wordpress.org/plugins/ah-display-widgets/) | 7000+ | 2018-10-29T18:53:00Z | 5.0.32 | Sin actualizar ≥730 días | OK |

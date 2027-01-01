@@ -13,7 +13,7 @@ Expanded catalogue: discovery among the first 5,000 popular results, with at lea
 
 <!-- WATCH:START -->
 
-Last run: **2026-12-31T14:45:02Z** · Errors: **0**
+Last run: **2027-01-01T15:11:40Z** · Errors: **0**
 
 | Plugin | Installs¹ | Last updated | WP tested² | Status³ | Check |
 |---|---:|---|---|---|---|
@@ -86,7 +86,6 @@ Last run: **2026-12-31T14:45:02Z** · Errors: **0**
 | [International Telephone Input for Contact Form 7](https://wordpress.org/plugins/international-telephone-input-for-contact-form-7/) | 7000+ | 2022-02-21T04:53:00Z | 5.9.21 | No updates ≥730 days | OK |
 | [Max upload filesize](https://wordpress.org/plugins/max-upload-filesize/) | 7000+ | 2019-12-07T17:15:00Z | 5.3.28 | No updates ≥730 days | OK |
 | [Remove &amp; Disable XML-RPC Pingback](https://wordpress.org/plugins/remove-xmlrpc-pingback-ping/) | 7000+ | 2026-12-29T17:07:00Z | 7.2 | Updated within 730 days | OK |
-| [ReOrder Posts within Categories](https://wordpress.org/plugins/reorder-post-within-categories/) | 7000+ | 2023-12-08T08:12:00Z | 6.3.0 | No updates ≥730 days | OK |
 | [WP REST API – OAuth 1.0a Server](https://wordpress.org/plugins/rest-api-oauth1/) | 7000+ | 2024-08-05T10:18:00Z | 6.6.12 | No updates ≥730 days | OK |
 | [Sinatra Core](https://wordpress.org/plugins/sinatra-core/) | 7000+ | 2023-08-30T18:02:00Z | 6.3.15 | No updates ≥730 days | OK |
 | [Sold Out Badge for WooCommerce](https://wordpress.org/plugins/sold-out-badge-for-woocommerce/) | 7000+ | 2023-05-30T19:26:00Z | 6.2.16 | No updates ≥730 days | OK |
@@ -99,6 +98,7 @@ Last run: **2026-12-31T14:45:02Z** · Errors: **0**
 | [Easy Add Thumbnail](https://wordpress.org/plugins/easy-add-thumbnail/) | 6000+ | 2023-10-05T16:22:00Z | 6.3.15 | No updates ≥730 days | OK |
 | [FAQ Schema For Pages And Posts](https://wordpress.org/plugins/faq-schema-for-pages-and-posts/) | 6000+ | 2022-02-21T20:46:00Z | 5.9.21 | No updates ≥730 days | OK |
 | [jQuery Manager for WordPress](https://wordpress.org/plugins/jquery-manager/) | 6000+ | 2020-07-20T11:07:00Z | 5.5.25 | No updates ≥730 days | OK |
+| [ReOrder Posts within Categories](https://wordpress.org/plugins/reorder-post-within-categories/) | 6000+ | 2023-12-08T08:12:00Z | 6.3.0 | No updates ≥730 days | OK |
 | [Ultimate 410 Gone Status Code](https://wordpress.org/plugins/ultimate-410/) | 6000+ | 2026-12-14T04:12:00Z | 7.2 | Updated within 730 days | OK |
 | [Who Stole the Text Justify Button ?!](https://wordpress.org/plugins/who-stole-the-text-justify-button/) | 6000+ | 2019-10-23T07:46:00Z | 5.3.28 | No updates ≥730 days | OK |
 | [Allow Webp image](https://wordpress.org/plugins/allow-webp-image/) | 5000+ | 2022-01-31T06:48:00Z | 5.9.21 | No updates ≥730 days | OK |
@@ -112,7 +112,6 @@ Last run: **2026-12-31T14:45:02Z** · Errors: **0**
 | [Seed Social](https://wordpress.org/plugins/seed-social/) | 5000+ | 2026-11-20T13:46:00Z | 7.1.5 | Updated within 730 days | OK |
 | [Simple Iframe](https://wordpress.org/plugins/simple-iframe/) | 5000+ | 2024-06-09T19:35:00Z | 6.6.0 | No updates ≥730 days | OK |
 | [Sitemap by click5](https://wordpress.org/plugins/sitemap-by-click5/) | 5000+ | 2026-11-27T10:30:00Z | 7.1.5 | Updated within 730 days | OK |
-| [SoundCloud Shortcode](https://wordpress.org/plugins/soundcloud-shortcode/) | 5000+ | 2024-03-28T10:37:00Z | 6.4.15 | No updates ≥730 days | OK |
 | [States, Cities, and Places for WooCommerce](https://wordpress.org/plugins/states-cities-and-places-for-woocommerce/) | 5000+ | 2022-02-21T04:46:00Z | 5.9.21 | No updates ≥730 days | OK |
 | [ThemeZee Toolkit](https://wordpress.org/plugins/themezee-toolkit/) | 5000+ | 2021-06-06T17:13:00Z | 5.8.20 | No updates ≥730 days | OK |
 | [Envato Toolkit](https://wordpress.org/plugins/toolkit-for-envato/) | 5000+ | 2021-04-26T18:00:00Z | 5.7.22 | No updates ≥730 days | OK |
@@ -144,6 +143,7 @@ Last run: **2026-12-31T14:45:02Z** · Errors: **0**
 | [PageSpeed Ninja – Cache, Minify, Defer CSS JavaScript, Critical CSS, Optimize Images, Convert WebP](https://wordpress.org/plugins/psn-pagespeed-ninja/) | 4000+ | 2024-09-26T12:19:00Z | 6.6.12 | No updates ≥730 days | OK |
 | [Remove Noreferrer](https://wordpress.org/plugins/remove-noreferrer/) | 4000+ | 2026-12-24T13:12:00Z | 7.2 | Updated within 730 days | OK |
 | [Reusable Content Blocks](https://wordpress.org/plugins/reusable-content-blocks/) | 4000+ | 2023-01-30T16:53:00Z | 6.1.17 | No updates ≥730 days | OK |
+| [SoundCloud Shortcode](https://wordpress.org/plugins/soundcloud-shortcode/) | 4000+ | 2024-03-28T10:37:00Z | 6.4.15 | No updates ≥730 days | OK |
 | [Sparkle Demo Importer](https://wordpress.org/plugins/sparkle-demo-importer/) | 4000+ | 2024-06-20T05:11:00Z | 6.2.16 | No updates ≥730 days | OK |
 | [Turn Rank Math FAQ Block to Accordion](https://wordpress.org/plugins/turn-rank-math-faq-block-to-accordion/) | 4000+ | 2024-05-21T21:17:00Z | 6.5.15 | No updates ≥730 days | OK |
 | [Wppao Sitemap](https://wordpress.org/plugins/wppao-sitemap/) | 4000+ | 2020-05-26T09:55:00Z | 5.4.26 | No updates ≥730 days | OK |
